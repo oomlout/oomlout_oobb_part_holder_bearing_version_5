@@ -1,0 +1,197 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "hub": {
+      "key": "hub",
+      "id": "oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws",
+      "name": "Hub piece",
+      "quantity": 2
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "name": "6704 bearing",
+      "quantity": 1,
+      "md5": "7edd1090264a248f9e6140547bebe5c5",
+      "md5_6_alpha": "4y780",
+      "short_url": "https://oom.lt/a/4y780",
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl": "7a670d16fae71764ba30fd9199d8011907b7f9e380683fd9e3e5f9d3d62576e0",
+    "parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/working.yaml": "f0b7c68c00b0f351ccd399dce9ef9356b06c18d77f9a9ed5c3f13b57cabdf4d6",
+    "assembly.py": "2cada8e74f58e17f2a6dd68f46617a7305cb67c9f81666f9dbfd580db9463a25",
+    "working_scad.py": "b8c73600d9a74ade8859744a6a49d9c6b4b2eaf452eb53064b16eb9e18fdc5b6",
+    "render_parts.py": "6b0311ac356a2dee7c0dadbfe23b5edf02509e8eb47a0767c7157101dc993b03",
+    "oomp_bom.py": "fcfb5ff190e144cf74292ea800829de5541530c3d93e86a4c68a22b6e5945756",
+    "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
+    "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
+    "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+    "working_books.py": "0c920a22c5f0ec41198219eb32ac025673d5a22a8b224770836be1e30a87ff06",
+    "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "source_file/oomlt_links_verified.json": "b5e22dd65a0676a4a6ef61c768c98d093337154aaca05ef10b80374797d50340",
+    "source_file/bearing_links_verified.json": "49567375362f7db1eda0b365d1ac1f3a818c83eb5483f91112e52271663e959a",
+    "source_file/assembly_oomp_remote_checks.json": "079a9ca2efa6d10ef00b383ac756713a417d29f9b3149fe182052a2b662b907e",
+    "components/bearing_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
+    "components/bearing_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/bearing_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/bearing_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/bearing_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/bearing_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/bearing_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
+    "components/bearing_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "hub"
+  ],
+  "configuration_title": "6704 bearing holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Lay the lower printed pieces with their bearing seats facing up. Load any shown captive nuts.",
+      "action": "Lay the lower printed pieces with their bearing seats facing up. Load any shown captive nuts.",
+      "loose_parts": {
+        "hub": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Seat the shown bearing rings in their matching printed pieces.",
+      "action": "Seat the shown bearing rings in their matching printed pieces.",
+      "loose_parts": {
+        "bearing": 1
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Fit the complementary printed halves, aligning the bearing seats and joining recesses.",
+      "action": "Fit the complementary printed halves, aligning the bearing seats and joining recesses.",
+      "loose_parts": {
+        "hub": 1
+      }
+    }
+  ],
+  "physical_item_count": 3,
+  "source_sha256": "7a670d16fae71764ba30fd9199d8011907b7f9e380683fd9e3e5f9d3d62576e0",
+  "book": {
+    "cover_title": "6704 bearing holder",
+    "cover_subtitle": "3 \u00d7 3 OOBB / 12 mm",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5",
+    "project_name": "oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws",
+    "details_title": "Print and assembly",
+    "details": [
+      "Lay the lower printed pieces with their bearing seats facing up. Load any shown captive nuts.",
+      "Seat the shown bearing rings in their matching printed pieces.",
+      "Fit the complementary printed halves, aligning the bearing seats and joining recesses.",
+      "Additional interface items, not illustrated: servo standard 01 motor / mating shaft; M3 threaded inserts; M3 insert mounting screws; M2.5 servo retaining screw; M2 self-tapping horn screws.",
+      "See the part README for fit notes and hardware details.",
+      "Physical fit and load testing remain unverified.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Bearing and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "hub",
+        "id": "oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws",
+        "name": "Hub piece",
+        "quantity": 2
+      }
+    ],
+    "hardware": [
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "name": "6704 bearing",
+        "quantity": 1,
+        "md5": "7edd1090264a248f9e6140547bebe5c5",
+        "md5_6_alpha": "4y780",
+        "short_url": "https://oom.lt/a/4y780",
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

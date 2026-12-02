@@ -1,0 +1,12 @@
+part,quantity,identity,md5,md5_6_alpha,short_url,identity_source
+Corner half,2,oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth,,,,
+Hub disc,4,oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth,,,,
+30-tooth gear,2,oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_12_mm_depth,,,,
+6704 bearing,2,hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth,7edd1090264a248f9e6140547bebe5c5,4y780,https://oom.lt/a/4y780,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth
+M3 × 25 socket screw,3,hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length,4eda3c10af8ed62f6ff6ae92e8c3f41e,32rek,https://oom.lt/a/32rek,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+M3 nut,3,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+M3 × 8 countersunk screw,4,hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length,e91880b617c6f217bb01f9803b4bc21d,93f5s,https://oom.lt/a/93f5s,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length
+M3 nut,4,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+M3 × 30 socket screw,8,hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length,7e252fca70adce3700f60f1c0b0bd9dc,4x6wf,https://oom.lt/a/4x6wf,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length
+M3 nut,8,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+M3 washer,16,hardware_washer_m3,723ab6c63a09d9a8c4eb81703da86eb6,4ggc6,https://oom.lt/a/4ggc6,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m3

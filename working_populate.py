@@ -1,10 +1,15 @@
 import copy
+from nested_bearings import plate as nested_plate
 
 from oomp_populate_helper import build_oomp_id, write_extras
 
 
 def main(**kwargs):
     options = get_options(**kwargs)
+    part_filter = kwargs.get("filter")
+    if part_filter:
+        options = [option for option in options
+                   if part_filter in option["id"] or part_filter in option["oobb_details"]["oobb_name"]]
 
     import working_oomp_populate_extra_detail
     working_oomp_populate_extra_detail.main(extras=options)
@@ -622,6 +627,8 @@ def get_options(**kwargs):
     }
     options.append(copy.deepcopy(option))
 
+    options.append(nested_plate(width=7, height=5, depth=15, sizes=["6810", "6704"]))
+
     for option in options:
         # These centres either lacked joins or used off-grid joins.
         # Use actual M3 half-grid positions, never the M6 grid corners.
@@ -661,6 +668,9 @@ def get_options(**kwargs):
         oobb_details["holder_type"] = holder_type
         oobb_details["mounting_minimum_web"] = option.get("mounting_minimum_web", 0.3)
         oobb_details["bearing_size"] = bearing_size
+        if "nested_bearings" in option:
+            oobb_details["nested_bearings"] = option["nested_bearings"].copy()
+            oobb_details["outer_joining_positions"] = copy.deepcopy(option["outer_joining_positions"])
         if "bearing_positions" in option:
             oobb_details["bearing_positions"] = copy.deepcopy(option["bearing_positions"])
         oobb_details["width"] = width

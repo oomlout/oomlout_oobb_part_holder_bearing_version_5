@@ -1,0 +1,68 @@
+{
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length": {
+    "sha": "f5260dbbdef8a7ccd8150773da07d39a06b19bd0",
+    "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length": {
+    "sha": "8373dc8eb18300b0c10866b47a0044b26b32237a",
+    "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m3_diameter_10_mm_length": {
+    "sha": "2514714851c7e9a14490e8d3949eda8cd0ac96a5",
+    "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_10_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length": {
+    "sha": "63c6ebb8384a79e95e2bb183ad37db73cc8eb7a9",
+    "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length": {
+    "sha": "6f9a3a40a5fdd1c903d495910da46b2778ce3858",
+    "url": "https://github.com/oomlout/oomp_hardware_screw_version_5/blob/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_nut_m3": {
+    "sha": "6f311ae32e3eb2f1c543f1da22aa85b91423647f",
+    "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/blob/main/parts/hardware_nut_m3/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_nut_m6": {
+    "sha": "550f01a9b0284e035d455a4a9fddd35054b1b65c",
+    "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/blob/main/parts/hardware_nut_m6/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_washer_m3": {
+    "sha": "075d3fb9cc02a429a3cff4d420115e45565c7a03",
+    "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/blob/main/parts/hardware_washer_m3/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_washer_m6": {
+    "sha": "5dfb1b463cde593259d5957a1004bdf53ed7abf1",
+    "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/blob/main/parts/hardware_washer_m6/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "hardware_set_screw_m6_45_mm_length": {
+    "sha": "6fc2aac53118319291ecbadc18e4d09aa651cbbe",
+    "url": "https://github.com/oomlout/oomp_hardware_bolt_version_5/blob/main/parts/hardware_set_screw_m6_45_mm_length/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  },
+  "mechanical_coupler_flange_name_5_mm_bore": {
+    "sha": "5f991babbecf0c5a7c99884bb068e0ed13064dcc",
+    "url": "https://github.com/oomlout/oomp_mechanical_version_5/blob/main/parts/mechanical_coupler_flange_name_5_mm_bore/working.yaml",
+    "checked_on": "2026-11-16",
+    "method": "GitHub file API; full blob SHA matched to the LF-normalized local OOMP record"
+  }
+}

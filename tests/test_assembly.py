@@ -1,5 +1,6 @@
 """Check inventory exceptions and the inverse production-print transform."""
 from collections import Counter
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -67,6 +68,30 @@ def test_double_holder_has_two_bearings_and_four_hub_pieces():
     assert rows['joining_nuts']['quantity'] == 8
 
 
+def test_nested_plate_inventory_follows_both_races():
+    rows, objects, _ = inventory('bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704')
+    assert Counter(o['role'] for o in objects) == {
+        'frame': 2, 'carrier': 2, 'hub': 2, 'bearing': 2, 'screw': 8, 'nut': 8}
+    for key, size in [('bearing', '6810'), ('bearing_6704', '6704')]:
+        assert rows[key]['quantity'] == 1
+        assert f'_{size}_size_' in rows[key]['github']
+    assert rows['joining_12_False']['quantity'] == rows['joining_nuts']['quantity'] == 8
+
+
+def test_nested_printed_halves_clear_nominal_bearings_through_rotation():
+    folder, part = record('bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704')
+    pieces = assembly.restore_print_mesh(folder/'3dpr.stl', part['oobb_details'])
+    bearings = [('6810', assembly.ring(25, 32.5, 7, 360)), ('6704', assembly.ring(10, 13.5, 4, 360))]
+    turns = {'frame': 0, 'carrier': 1, 'hub': 2}
+    for angle in np.linspace(0, 2*np.pi, 17, endpoint=False):
+        posed = [(role, assembly.transform(mesh, axis=(0, 0, 1), angle=angle * turns[role]))
+                 for mesh, role, _ in pieces]
+        for (role, mesh), (other_role, other_mesh) in combinations(posed + bearings, 2):
+            if role != other_role:
+                overlap = trimesh.boolean.intersection([mesh, other_mesh], engine='manifold')
+                assert not len(overlap.faces) or abs(overlap.volume) < 1e-5
+
+
 def test_captive_counts_come_from_fitted_pockets_not_variant_name():
     rows, _, _ = inventory('bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts')
     assert 'embedded_m3' not in rows
@@ -108,10 +133,56 @@ def test_every_holder_manifest_has_exact_identity_and_source_mesh():
         assert all(isinstance(row['quantity'], int) and row['quantity'] > 0 for row in data['bom'])
         readme = (folder/'README.md').read_text(encoding='utf-8')
         assert '(assembly.png)' in readme
-        assert '| Part | Quantity | Type | Use |' in readme
+        assert '| Part | Quantity | OOMP code | Details / use |' in readme
     leaves = list((ROOT/'navigation_oobb').rglob('oomp_id.txt'))
     assert len(leaves) == len(PARTS)
     for leaf in leaves:
         readme = leaf.with_name('README.md').read_text(encoding='utf-8')
         assert '/assembly.png)' in readme
-        assert '| Part | Quantity | Type | Use |' in readme
+        assert '| Part | Quantity | OOMP code | Details / use |' in readme
+
+
+@pytest.mark.parametrize('identity', [identity for identity, (_, p) in PARTS.items() if p['oobb_details']['depth'] == 9])
+def test_every_9_mm_holder_uses_8_mm_axial_joining_screws(identity):
+    folder, part = PARTS[identity]
+    data, objects = assembly.inventory(part, folder)
+    rows = {r['key']:r for r in data['bom']}
+    if 'corner' in part['oobb_details']:
+        assert rows['hub_screws']['oomp_id'].endswith('_8_mm_length')
+        assert rows['seam']['oomp_id'].endswith('_25_mm_length')
+        assert rows['gear_screws']['oomp_id'].endswith('_30_mm_length')
+    else:
+        assert rows['joining_8_False']['oomp_id'].endswith('_8_mm_length')
+        for obj in objects:
+            if obj['role'] == 'screw':
+                assert obj['mesh'].extents[2] == pytest.approx(8)
+                assert sorted(abs(obj['mesh'].bounds[:,2])) == pytest.approx([3.5,4.5])
+
+
+def test_oomp_specs_and_pending_bearing_links():
+    import oomp_bom
+    records = oomp_bom.load()
+    for r in records.values():
+        if r['status'] == 'local_catalogue':
+            assert r['remote_check']['sha'] == r['git_blob_sha']
+    for size in oomp_bom.SIZES:
+        record = oomp_bom.bearing(size)
+        assert record['status'] == 'github_verified'
+        assert record['github'] == 'https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/'+record['id']
+    rows, _, _ = inventory('bearing_6810_bearing_size_7_width_5_height_15_depth')
+    assert rows['bearing']['oomp_code'] == '7xku1'
+    assert rows['joining_nuts']['oomp_code'] == '3vb5b'
+    assert rows['joining_12_False']['oomp_id'].endswith('_12_mm_length')
+    assert all(r['github'] for r in rows.values())
+
+
+def test_every_bom_row_links_to_a_known_record_or_is_explicitly_application_specific():
+    import oomp_bom
+    for folder, part in PARTS.values():
+        data, _ = assembly.inventory(part, folder)
+        for row in data['bom']:
+            if not row['github']:
+                assert row['source_status'] == 'application_specific'
+                assert row['kind'] == 'Interface'
+            else:
+                assert row['oomp_id'] in oomp_bom.load() or row['oomp_id'] == part['id']

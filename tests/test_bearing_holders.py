@@ -61,8 +61,8 @@ def render(folder, **kwargs):
 
 
 def test_catalogue_and_taxonomy():
-    assert len(ALL_OPTIONS) == 44
-    assert len({option["id"] for option in ALL_OPTIONS}) == 44
+    assert len(ALL_OPTIONS) == 45
+    assert len({option["id"] for option in ALL_OPTIONS}) == 45
     assert len({option["legacy_id"] for option in OPTIONS if "legacy_id" in option}) == 14
     extras_6704 = {option["extra"] for option in OPTIONS if option["bearing_size"] == "6704"}
     extras_6705 = {option["extra"] for option in OPTIONS if option["bearing_size"] == "6705"}
@@ -150,6 +150,30 @@ def test_print_switch_does_not_split_other_modes(tmp_path, mode):
     assert mesh.bounds[1, 2] == pytest.approx(6)
 
 
+@pytest.mark.parametrize('option', [p for p in OPTIONS if p['depth'] == 15], ids=lambda p:p['id'])
+@pytest.mark.parametrize('mode', ['3dpr','true'])
+def test_all_15_mm_saved_meshes_have_accessible_recessed_12_mm_joins(option, mode):
+    """Audit the delivered meshes, as well as the separately rendered recipes."""
+    import assembly
+    folder = Path(__file__).resolve().parents[1]/'parts'/option['id']
+    if mode == '3dpr':
+        mesh = trimesh.util.concatenate([m for m, _, _ in assembly.restore_print_mesh(folder/'3dpr.stl', option['oobb_details'])])
+    else:
+        mesh = trimesh.load_mesh(folder/'true.stl')
+    contains = section_checker(mesh)
+    joins = working_scad.get_joining_positions(**dict(option['oobb_details'],mode=mode))
+    assert len(joins) == 6 + 2 * len(option.get("nested_bearings", []))
+    for join in joins:
+        x,y = join['screw_x'],join['screw_y']
+        face = -1 if join['screw_face'] == 180 else 1
+        assert not contains([[x+2.5,y]], face*7.4).any()
+        assert not contains([[x+2.5,y]], face*5.9).any()
+        assert contains([[x+2.5,y]], face*3).all()
+        assert not contains([[x+2.5,y]], -face*7.4).any()
+        assert not contains([[x+2.5,y]], -face*4.5).any()
+        assert contains([[x+2.5,y]], -face*2).all()
+
+
 def test_runtime_print_override():
     parts = working_scad.get_parts({"prepare_print": False, "modes": ["3dpr"]}, "project")
     assert len(parts) == len(ALL_OPTIONS)
@@ -208,10 +232,11 @@ def test_608_and_6810_catalogue_scope():
     assert small[0]["extra"] == ""
     assert (small[0]["width"], small[0]["height"], small[0]["depth"]) == (3, 3, 12)
     large = [p for p in OPTIONS if p["bearing_size"] == "6810"]
-    assert {p["extra"] for p in large} == {"", "inside_embedded_m3_nuts", "inside_embedded_m6_nuts", "inside_hole_30_mm"}
+    assert {p["extra"] for p in large} == {"", "inside_embedded_m3_nuts", "inside_embedded_m6_nuts", "inside_hole_30_mm", "nested_6704"}
     assert all((p["width"], p["height"]) == (7, 5) for p in large)
     assert {p["depth"] for p in large if p["extra"] == ""} == {12, 15}
-    assert all(p["depth"] == 12 for p in large if p["extra"])
+    assert all(p["depth"] == 12 for p in large if p["extra"].startswith("inside_"))
+    assert [p["depth"] for p in large if p.get("nested_bearings")] == [15]
 
 
 @pytest.mark.parametrize("mode", ["3dpr", "true", "laser"])
@@ -466,6 +491,74 @@ def test_double_6704_centers_seats_and_hubs(tmp_path, mode):
         assert not contains([[x + 11.5, 0]], 4).any()  # Continuous annular relief.
 
 
+@pytest.mark.parametrize("mode", ["3dpr", "true", "laser"])
+def test_nested_bearing_races_and_lips(tmp_path, mode):
+    option = next(o for o in OPTIONS if o["extra"] == "nested_6704")
+    mesh = render(tmp_path, **dict(option["oobb_details"], mode=mode, prepare_print=False))
+    assert len(mesh.split()) == 3
+    contains = section_checker(mesh)
+    for bore, outside, half_width in [(25, 32.5, 3.5), (10, 13.5, 2)]:
+        # Test both lips and the continuous running gap on both sides.
+        radii = np.array([bore + .4, (bore + outside)/2, outside - .4])
+        probes = np.column_stack([radii, np.zeros(3)])
+        for sign in [-1, 1]:
+            assert not contains(probes, sign*(half_width - .02)).any()
+            assert contains(probes, sign*(half_width + .12)).tolist() == [True, False, True]
+    assert contains([[0, 0], [5, 0], [18, 0]], 0).tolist() == [False, True, True]
+
+
+def test_add_another_nest_from_bearing_sizes():
+    import nested_bearings
+    option = nested_bearings.plate(7, 5, 15, ["6810", "6705"])
+    assert option["extra"] == "nested_6705"
+    assert len(option["inner_joining_positions"]) == 4
+    with pytest.raises(ValueError, match="carrier width"):
+        nested_bearings.plate(7, 5, 15, ["6704", "6810"])
+
+
+def test_nested_plate_standard_oomp_populate(tmp_path, monkeypatch):
+    import working_oomp_populate
+    import catalogue
+    monkeypatch.chdir(tmp_path)
+    [option] = working_oomp_populate.main(filter="nested_6704")
+    catalogue.sync_sources(tmp_path)
+    folder = tmp_path / "parts" / option["id"]
+    record = yaml.safe_load((folder / "working.yaml").read_text(encoding="utf-8"))
+    assert record["oobb_details"]["nested_bearings"] == ["6704"]
+    assert record["oobb_details"]["oobb_name"] == "bearing_holder"
+    assert record["id"] == "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704"
+
+
+def test_nested_joins_preserve_the_grid_and_printed_walls():
+    import assembly
+    option = next(o for o in OPTIONS if o["extra"] == "nested_6704")
+    details = option["oobb_details"]
+    layout = working_scad.get_mounting_layout(**details)
+    unobstructed = working_scad.get_mounting_layout(**dict(details, inner_joining_positions=[], outer_joining_positions=[]))
+    assert layout["holes"] == unobstructed["holes"]
+    assert not layout["omitted"]
+    inner = {(h["x"], h["y"]): h["radius_name"] for h in layout["holes"] if h["region"] == "inside"}
+    expected = {(x, y): "m6" for x in [-15, 15] for y in [-15, 15]}
+    for x, y in [(22.5, 0), (15, 7.5), (7.5, 0)]:
+        for sign_x in [-1, 1]:
+            for sign_y in [-1, 1]:
+                expected[x*sign_x, y*sign_y] = expected[y*sign_y, x*sign_x] = "m3"
+    assert inner == expected
+    radii = sorted(np.hypot(j["screw_x"], j["screw_y"]) for j in layout["joining"])
+    np.testing.assert_allclose(radii, [7.63]*2 + [21.04]*2 + [36.46]*4, atol=.01)
+
+    folder = Path(__file__).resolve().parents[1]/"parts"/option["id"]
+    pieces = assembly.restore_print_mesh(folder/"3dpr.stl", details)
+    contains = section_checker(trimesh.util.concatenate([mesh for mesh, _, _ in pieces]))
+    angles = np.arange(80) * (2*np.pi/80)
+    directions = np.column_stack((np.cos(angles), np.sin(angles)))
+    for z in [-7.3, -5.9, -3.4, -2.85, -.5, .5, 2.85, 3.4, 5.9, 7.3]:
+        for centre, thread in inner.items():
+            radius = oobb.gv("hole_radius_" + thread, "3dpr")
+            assert not contains(centre + directions * (radius - .03), z).any()
+            assert contains(centre + directions * (radius + .25), z).all(), (centre, z)
+
+
 @pytest.mark.parametrize("option", OPTIONS, ids=lambda p: p["id"])
 def test_complete_grid_holes_are_open_and_have_walls(tmp_path, option):
     kwargs = dict(option["oobb_details"], mode="3dpr", prepare_print=False)
@@ -565,7 +658,7 @@ def test_6810_30mm_bore_and_four_m6_corners(tmp_path, mode):
     assert not layout["nuts"]
 
 
-@pytest.mark.parametrize("option", [o for o in OPTIONS if o["bearing_size"] in ["6808", "6810"]], ids=lambda o:o["id"])
+@pytest.mark.parametrize("option", [o for o in OPTIONS if o["bearing_size"] in ["6808", "6810"] and not o.get("nested_bearings")], ids=lambda o:o["id"])
 @pytest.mark.parametrize("mode", ["3dpr", "true", "laser"])
 def test_centres_join_on_m3_grid_with_supported_nuts(tmp_path, option, mode):
     kwargs = dict(option["oobb_details"], mode=mode, prepare_print=False)
@@ -603,3 +696,18 @@ def test_centres_join_on_m3_grid_with_supported_nuts(tmp_path, option, mode):
             assert not contains([[x+2.5,y]], -face * 3.8).any()  # Full-depth nut pocket.
             assert contains([[x+2.5,y]], -face * 2.8).all()  # Material beyond its floor.
             assert contains([[x,y + (3.65 if y > 0 else -3.65)]], -face * 3.8).all()  # Wall before bearing.
+
+
+@pytest.mark.parametrize("fragment", [
+    "608_bearing_size_3_width_3_height_12_depth",
+    "6704_bearing_size_8_width_3_height_9_depth_double",
+    "6810_bearing_size_7_width_5_height_15_depth_nested_6704",
+    "6709_bearing_size_5_width_5_height_12_depth_motor_n20",
+    "90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic",
+])
+def test_regenerated_print_geometry_preserves_published_mesh(tmp_path, fragment):
+    option = next(item for item in OPTIONS if fragment in item["id"])
+    rebuilt = render(tmp_path, **dict(option["oobb_details"], mode="3dpr", prepare_print=True))
+    published = trimesh.load_mesh(Path(__file__).resolve().parents[1] / "parts" / option["id"] / "3dpr.stl")
+    np.testing.assert_allclose(rebuilt.bounds, published.bounds, atol=1e-5)
+    assert rebuilt.volume == pytest.approx(published.volume, rel=1e-6)

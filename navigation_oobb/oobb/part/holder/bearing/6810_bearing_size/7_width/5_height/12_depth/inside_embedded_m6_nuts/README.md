@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric bearing holders with bearing-size, holder-style and mounting variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
-![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr_presentation.png)
+[![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/)
 
 ## Details
 
@@ -447,37 +447,77 @@ width: 7
 
 Quantities for one complete printed holder/adapter, plus its listed interface. Installation fasteners are application-specific.
 
-| Part | Quantity | Type | Use |
+| Part | Quantity | OOMP code | Details / use |
 | --- | ---: | --- | --- |
-| Printed frame halves | 2 | Print | Print all frame pieces in 3dpr.stl once |
-| Printed hub pieces | 2 | Print | Print all hub pieces in 3dpr.stl once; preserve complementary faces |
-| 6810 bearing — 50 × 65 × 7 mm | 1 | Hardware | Bore × outside diameter × width |
-| M3 × 12 mm countersunk screws | 6 | Hardware | Join printed halves; follow the alternating head/nut faces |
-| M3 hex nuts | 6 | Hardware | Opposite-face joining pockets |
-| M6 hex nuts | 4 | Hardware | Captive mounting pockets at the split; additional to joining nuts |
-| M3 hex nuts | 2 | Hardware | Captive mounting pockets at the split; additional to joining nuts |
+| [Printed frame halves](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts) | 2 | j44c | Print. Component of the linked holder print layout. Print all frame pieces in 3dpr.stl once |
+| [Printed hub pieces](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts) | 2 | j44c | Print. Component of the linked holder print layout. Print all hub pieces in 3dpr.stl once; preserve complementary faces |
+| [6810 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth) | 1 | 7xku1 | Hardware. 50 × 65 × 7 mm (ID × OD × width). Bore × outside diameter × width |
+| [Countersunk screw / M3 / 12 mm / Hex socket / Black](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length) | 6 | 1qf1u | Hardware. M3 × 12 mm; 0.5 mm pitch; 2 mm hex key; black finish. Join printed halves; follow the alternating head/nut faces |
+| [Nut / M3](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | 6 | 3vb5b | Hardware. 5.5 mm across flats × 2.4 mm thick; 0.5 mm pitch. Opposite-face joining pockets |
+| [Nut / M6](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) | 4 | hcps | Hardware. 10 mm across flats × 5.2 mm thick; 1 mm pitch. Captive mounting pockets at the split; additional to joining nuts |
+| [Nut / M3](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | 2 | 3vb5b | Hardware. 5.5 mm across flats × 2.4 mm thick; 0.5 mm pitch. Captive mounting pockets at the split; additional to joining nuts |
+
+OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly.json) · [CSV parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly_parts.csv)
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | oobb part holder bearing 6810 bearing size 7 width 5 height 12 depth inside embedded m6 nuts | 4 | Print one complete layout in its supplied orientation; retain matching halves. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/plates.yaml)
+
 ## Assembly
 
-![AI-generated assembled and exploded CAD diagram](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly.png)
+[Open hosted assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/assembly_instructions.html) · [Download PDF](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/assembly_instructions.pdf) · [Offline HTML](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/assembly_instructions.html)
 
 
 
-1. Print one complete 3dpr.stl layout. Keep the complementary frame and hub pieces in their matching orientation.
+![Assembled and exploded CAD diagram](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly.png)
 
-2. Load any captive nuts, coupler nuts or inserts while their pockets are accessible. Seat each bearing between its matching hub and frame pieces.
 
-3. Close the complementary pieces and fit the listed joining screws and nuts, following the alternating head and nut recesses.
 
-4. Fit the specified shaft or motor interface. Check free rotation before fastening the holder to the surrounding structure.
+1. **Lay the lower printed pieces with their bearing seats facing up. Load any shown captive nuts.**
+
+
+
+   [![CAD assembly step 1](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/thumbnails/step_01.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/cards/step_01.png)
+
+
+
+2. **Seat the shown bearing rings in their matching printed pieces.**
+
+
+
+   [![CAD assembly step 2](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/thumbnails/step_02.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/cards/step_02.png)
+
+
+
+3. **Fit the complementary printed halves, aligning the bearing seats and joining recesses.**
+
+
+
+   [![CAD assembly step 3](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/thumbnails/step_03.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/cards/step_03.png)
+
+
+
+4. **Fit the shown screws and nuts in their matching head and nut recesses.**
+
+
+
+   [![CAD assembly step 4](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/thumbnails/step_04.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/assembly/cards/step_04.png)
 
 
 
 Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly.
 
-
+Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub.
 
 [Variant assembly notes](../../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

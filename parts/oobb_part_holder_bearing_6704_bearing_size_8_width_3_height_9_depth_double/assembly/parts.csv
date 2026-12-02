@@ -1,0 +1,6 @@
+part,quantity,identity,md5,md5_6_alpha,short_url,identity_source
+Frame half,2,oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double,,,,
+Hub piece,4,oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double,,,,
+6704 bearing,2,hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth,7edd1090264a248f9e6140547bebe5c5,4y780,https://oom.lt/a/4y780,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth
+M3 × 8 countersunk screw,8,hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length,e91880b617c6f217bb01f9803b4bc21d,93f5s,https://oom.lt/a/93f5s,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length
+M3 nut,8,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3

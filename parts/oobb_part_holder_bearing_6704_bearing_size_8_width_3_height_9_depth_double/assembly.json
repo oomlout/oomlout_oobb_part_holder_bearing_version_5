@@ -17,40 +17,76 @@
       "part": "Printed frame halves",
       "quantity": 2,
       "kind": "Print",
-      "purpose": "Print all frame pieces in 3dpr.stl once"
+      "purpose": "Print all frame pieces in 3dpr.stl once",
+      "diagram_label": "Printed frame halves",
+      "oomp_id": "oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double",
+      "oomp_name": "Oobb Part Holder Bearing 6704 Bearing Size 8 Width 3 Height 9 Depth Double",
+      "oomp_code": "eg8p",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "hub",
       "part": "Printed hub pieces",
       "quantity": 4,
       "kind": "Print",
-      "purpose": "Print all hub pieces in 3dpr.stl once; preserve complementary faces"
+      "purpose": "Print all hub pieces in 3dpr.stl once; preserve complementary faces",
+      "diagram_label": "Printed hub pieces",
+      "oomp_id": "oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double",
+      "oomp_name": "Oobb Part Holder Bearing 6704 Bearing Size 8 Width 3 Height 9 Depth Double",
+      "oomp_code": "eg8p",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "bearing",
-      "part": "6704 bearing \u2014 20 \u00d7 27 \u00d7 4 mm",
+      "part": "6704 bearing",
       "quantity": 2,
       "kind": "Hardware",
-      "purpose": "Bore \u00d7 outside diameter \u00d7 width"
+      "purpose": "Bore \u00d7 outside diameter \u00d7 width",
+      "diagram_label": "6704 bearing \u2014 20 \u00d7 27 \u00d7 4 mm",
+      "oomp_id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "oomp_name": "6704 bearing",
+      "oomp_code": "4y780",
+      "github": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "catalogue_details": "20 \u00d7 27 \u00d7 4 mm (ID \u00d7 OD \u00d7 width)",
+      "source_status": "github_verified"
     },
     {
-      "key": "joining_10_False",
-      "part": "M3 \u00d7 10 mm countersunk screws",
+      "key": "joining_8_False",
+      "part": "Countersunk screw / M3 / 8 mm / Hex socket / Black",
       "quantity": 8,
       "kind": "Hardware",
-      "purpose": "Join printed halves; follow the alternating head/nut faces"
+      "purpose": "Join printed halves; follow the alternating head/nut faces",
+      "diagram_label": "M3 \u00d7 8 mm countersunk screws",
+      "oomp_id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+      "oomp_name": "Hardware Screw Countersunk Hex Head Black M3 Diameter 8 Mm Length",
+      "oomp_code": "93f5s",
+      "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+      "catalogue_details": "M3 \u00d7 8 mm; 0.5 mm pitch; 2 mm hex key; black finish",
+      "source_status": "local_catalogue"
     },
     {
       "key": "joining_nuts",
-      "part": "M3 hex nuts",
+      "part": "Nut / M3",
       "quantity": 8,
       "kind": "Hardware",
-      "purpose": "Opposite-face joining pockets"
+      "purpose": "Opposite-face joining pockets",
+      "diagram_label": "M3 hex nuts",
+      "oomp_id": "hardware_nut_m3",
+      "oomp_name": "Hardware Nut M3",
+      "oomp_code": "3vb5b",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "catalogue_details": "5.5 mm across flats \u00d7 2.4 mm thick; 0.5 mm pitch",
+      "source_status": "local_catalogue"
     }
   ],
   "notes": [
-    "Joining screw length is a nominal stock selection; check protrusion against the recessed head and nut stack before tightening.",
-    "Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly."
+    "Use M3 \u00d7 8 mm countersunk screws for all frame and hub joins. Seat the heads in the existing countersinks and the M3 nuts fully in their opposite-face pockets; the screw tips stop 1 mm short of the opposite outer face.",
+    "Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly.",
+    "Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub."
   ],
   "steps": [
     "Print one complete 3dpr.stl layout. Keep the complementary frame and hub pieces in their matching orientation.",
@@ -62,12 +98,14 @@
   "sources": {
     "parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl": "40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe",
     "parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/working.yaml": "578f548696cea87854998f17e4111ac43814d7b08a59384479cf258fd2379b6b",
-    "assembly.py": "035f819c8d71b7d4efdad7193de171c907c79e55ac8504671a57199ad7df5ed7",
-    "working_scad.py": "65528aa41ea7fb3d1d996360022460a51b556bf710caaab529374b2c5757434f",
+    "assembly.py": "2cada8e74f58e17f2a6dd68f46617a7305cb67c9f81666f9dbfd580db9463a25",
+    "working_scad.py": "b8c73600d9a74ade8859744a6a49d9c6b4b2eaf452eb53064b16eb9e18fdc5b6",
     "render_parts.py": "6b0311ac356a2dee7c0dadbfe23b5edf02509e8eb47a0767c7157101dc993b03",
+    "oomp_bom.py": "fcfb5ff190e144cf74292ea800829de5541530c3d93e86a4c68a22b6e5945756",
+    "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
     "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
     "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001"
   },
-  "build_key": "fbcda82817f2c533da3354dc0f67fd3d74ce91ce83b4781345c2ae092057f8de",
-  "image_sha256": "7fca7de1e44f5de2e4342eae6186c3a55600fb564cc7beb02739f50bb9b97dd6"
+  "build_key": "95086c500b13915410514562eb1f68894898fac0f9026c4db513cd3446593f3c",
+  "image_sha256": "c53752e45313623ebba36cc356179da25242c4f004eba44fa89cbedf2dc818c4"
 }

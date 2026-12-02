@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric bearing holders with bearing-size, holder-style and mounting variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
-![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/3dpr_presentation.png)
+[![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/)
 
 ## Details
 
@@ -387,27 +387,58 @@ width: 3
 
 Quantities for one complete printed holder/adapter, plus its listed interface. Installation fasteners are application-specific.
 
-| Part | Quantity | Type | Use |
+| Part | Quantity | OOMP code | Details / use |
 | --- | ---: | --- | --- |
-| Printed hub pieces | 1 | Print | Print all hub pieces in 3dpr.stl once; preserve complementary faces |
-| 6704 bearing — 20 × 27 × 4 mm | 1 | Hardware | Bore × outside diameter × width |
-| building block large 01 motor / mating shaft | 1 | Interface | Use the specified shaft interface; motor and mounting hardware are not shown |
-| M3 threaded inserts | 2 | Interface | CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit |
-| M3 insert mounting screws | 2 | Interface | Length depends on the mating component and selected insert; do not bottom out |
+| [Printed hub pieces](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01) | 1 | 8soh0 | Print. Component of the linked holder print layout. Print all hub pieces in 3dpr.stl once; preserve complementary faces |
+| [6704 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth) | 1 | 4y780 | Hardware. 20 × 27 × 4 mm (ID × OD × width). Bore × outside diameter × width |
+
+**Application-specific interface items**
+
+These quantities remain part of the assembly, but no exact OOMP item is selected because the motor model, insert specification or mating stack is not fixed:
+
+- 1 × building block large 01 motor / mating shaft: Use the specified shaft interface; motor and mounting hardware are not shown.
+- 2 × M3 threaded inserts: CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit.
+- 2 × M3 insert mounting screws: Length depends on the mating component and selected insert; do not bottom out.
+
+OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly.json) · [CSV parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly_parts.csv)
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor building block large 01 | 1 | Print one complete layout in its supplied orientation; retain matching halves. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/plates.yaml)
+
 ## Assembly
 
-![AI-generated assembled and exploded CAD diagram](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly.png)
+[Open hosted assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.html) · [Download PDF](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.pdf) · [Offline HTML](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.html)
 
 
 
-1. Print the single adapter and clear its shaft and insert openings.
+![Assembled and exploded CAD diagram](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly.png)
 
-2. Slide the adapter into the bearing from the open end. Fit the matching motor shaft and interface hardware.
 
-3. Retain the outer bearing in a separate support and check that the adapter rotates freely.
+
+1. **Lay the lower printed pieces with their bearing seats facing up. Load any shown captive nuts.**
+
+
+
+   [![CAD assembly step 1](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/thumbnails/step_01.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/cards/step_01.png)
+
+
+
+2. **Seat the shown bearing rings in their matching printed pieces.**
+
+
+
+   [![CAD assembly step 2](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/thumbnails/step_02.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/cards/step_02.png)
 
 
 
@@ -417,7 +448,7 @@ No separate hub joining screws are modelled. Retain the hub with the mating shaf
 
 Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly.
 
-
+Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub.
 
 [Variant assembly notes](../../../../../../../../../../PROJECT_GUIDE.md)
 <!-- oobb-presentation:end -->

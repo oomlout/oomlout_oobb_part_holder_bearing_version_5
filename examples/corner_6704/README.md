@@ -83,7 +83,7 @@ Suggested hardware:
 
 - Two 6704 bearings and two matching 30-tooth bevel gears.
 - Three M3×25 socket-cap screws and nuts for the corner seam.
-- Four M3×10 countersunk screws and 2.4 mm-thick M3 nuts for the hub joins.
+- Four [M3×8 countersunk screws](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) and [2.4 mm-thick M3 nuts](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) for the 9 mm hub joins.
 - Eight M3×30 screws, washers and nuts for the gear-to-hub connections.
 
 Sandwich each bearing's inner race between its two hub discs and secure the

@@ -31,6 +31,16 @@ class CatalogueTests(unittest.TestCase):
         self.assertIn('navigation_oobb/oobb/part/',(self.root/'README.md').read_text())
         for p in nav.rglob('oomp_id.txt'):
             self.assertIn(p.read_text().strip(),p.with_name('README.md').read_text())
+    def test_navigation_copies_and_refreshes_the_canonical_mesh(self):
+        source = self.root/'parts/sample_2/3dpr.stl'
+        source.write_bytes(b'first production mesh')
+        catalogue.navigation(self.root)
+        leaf = self.root/'navigation_oobb/oobb/part/2_width/3dpr.stl'
+        self.assertEqual(leaf.read_bytes(), source.read_bytes())
+        source.write_bytes(b'updated production mesh')
+        catalogue.navigation(self.root)
+        self.assertEqual(leaf.read_bytes(), source.read_bytes())
+
     def test_manual_notes_survive_repeated_generation(self):
         path=self.root/'parts/sample_2/README.md';path.write_text('Manual fit note\n')
         catalogue.navigation(self.root);first=path.read_text();catalogue.navigation(self.root)

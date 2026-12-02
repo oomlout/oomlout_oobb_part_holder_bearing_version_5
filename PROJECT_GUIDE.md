@@ -40,6 +40,11 @@ The screw heads and nuts are inset 1.5 mm from their respective outer faces,
 using the screw primitive's top and bottom clearance for access. This applies
 to both the frame and centre joining screws; the assembled thickness stays 15 mm.
 
+The 9 mm thick holders use **M3 × 8 mm countersunk joining screws**, including
+the 6704 corner's hub sandwiches. The corner's transverse seam and gear screws
+retain their separate 25 mm and 30 mm lengths. The parts tables use exact OOMP
+records, including the bearing catalogue's verified public links.
+
 All source names below have the prefix `oobb_bearing_plate_` and refer to
 `C:/gh/oomlout_oobb_version_3/things`. Each generated record retains its complete
 `legacy_id` and `legacy_source`.
@@ -61,11 +66,11 @@ All source names below have the prefix `oobb_bearing_plate_` and refer to
 | `jack_03_03_12_606` | 606 | 3 | 3 | 12 | `holder_90_degree`, no extra |
 | `jack_basic_03_03_12_606` | 606 | 3 | 3 | 12 | `holder_90_degree`, `basic` |
 
-The catalogue now contains **44 variants**: the 14 migrations above, seven
+The catalogue includes 45 variants covering the 14 migrations above, seven
 6705 equivalents, two smaller embedded-nut variants, ten 6709 variants,
 one standard 608, two 6810 captive-nut variants, a 6810 centre with a 30 mm bore,
 a 9 mm single 6704, a 9 mm double 6704, and two-bearing 6810 and 6704 bevel corners,
-plus the 5 × 3 × 9 mm 6704 and 6705 holders and the 7 × 5 × 15 mm 6810 holder.
+plus the 5 × 3 × 9 mm 6704 and 6705 holders and the standard and nested 7 × 5 × 15 mm 6810 holders.
 The new designs do not claim a
 legacy source. Both 6704 and 6705 have these eight choices of `extra`:
 
@@ -243,6 +248,16 @@ and resolved into project-specific named radii. The initial print allowance is
 0.2 mm radially on the outside recess, giving a 55.4 mm recess diameter;
 bearing-seat depth remains 6 mm. No shared library variables are changed.
 Physical bearing/coupler fit remains untested.
+
+## Nested mounting plates
+
+The [7 × 5 nested plate](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/) seats the 6810 in the frame. A split carrier fits the 6810 bore and holds the 6704. The centre hub turns in the 6704 and accepts an M6 axle. The print layout supplies both halves of all three members. Four recessed M3 × 12 mm screws join the frame, two join the carrier and two join the hub.
+
+The carrier has four M6 through-holes at the corners of a 30 mm square and twelve M3 through-holes on the 7.5 mm half-grid. The hub has four M3 through-holes 7.5 mm from the axle. The frame and carrier screw circles sit immediately outside and inside the 6810, at radii of 36.46 mm and 21.04 mm. The recipe rotates each screw pattern independently to leave the mounting holes open.
+
+To add a nest, add a `nested_plate` entry in `working_populate.get_options()` with the grid width, height, assembled depth and bearing sizes ordered from outside to inside. Each size needs a dimensional record in the OOMP snapshot. The recipe derives the seats, carrier joins, part ID, assembly views and parts table from that list. It checks the carrier width available for the M3 fasteners and the room around the centre axle.
+
+Rebuild this variant with `python catalogue.py build --populate --filter nested_6704`.
 
 ## Building and editing
 

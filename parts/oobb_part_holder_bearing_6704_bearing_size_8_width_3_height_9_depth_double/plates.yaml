@@ -1,0 +1,75 @@
+project: oobb part holder bearing 6704 bearing size 8 width 3 height 9 depth double
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: f97a3bc585429b34cbb8f87ae060963d3fa25f42655753ba5221f7e8dc715ada
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+    name: oobb part holder bearing 6704 bearing size 8 width 3 height 9 depth double
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    source_sha256:
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    - name: Holder piece 5
+      filament: 1
+    - name: Holder piece 6
+      filament: 1
+    printed_pieces: 6
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: f97a3bc585429b34cbb8f87ae060963d3fa25f42655753ba5221f7e8dc715ada
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5294551
+    warnings: ''

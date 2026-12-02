@@ -1,0 +1,1637 @@
+project: OOBB bearing holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 49
+files:
+- file: working.3mf
+  sha256: f6bb791f2d551ba7d23dfe7d4cac408f192007f2231eaa78d5baa73f0833bc71
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder 90 degree bearing 606 bearing size 3 width 3 height 12
+      depth
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+    - 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+    - 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+    - 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic
+    name: oobb part holder 90 degree bearing 606 bearing size 3 width 3 height 12
+      depth basic
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+    - parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+    source_sha256:
+    - 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+    - 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+    - 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+    - 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+    name: '6704 corner: Frame halves'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_frame_negative.stl
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_frame_positive.stl
+    source_sha256:
+    - 7df4cd683f5c8ba6ace4798904737f89a76d80a96d7a4c266342c3add1451337
+    - 51352ba830dde0da4ad36621ba294ec764e9420718c2ffdb9b8642b6e2298936
+    objects:
+    - name: frame negative
+      filament: 1
+    - name: frame positive
+      filament: 1
+    printed_pieces: 2
+    notes: Print both corner halves with saddle openings upward.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+    name: '6704 corner: Hub discs'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_gear.stl
+    - parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_gear.stl
+    source_sha256:
+    - a19b6a64801f1f7b9984a83c56b7a571e6af0d4056badab02f68e37e4ffd0448
+    - a19b6a64801f1f7b9984a83c56b7a571e6af0d4056badab02f68e37e4ffd0448
+    - a67538c6ee523dcb63174e680e393c61bbebbcfdde6873892be51a3d4fd67ef2
+    - a67538c6ee523dcb63174e680e393c61bbebbcfdde6873892be51a3d4fd67ef2
+    objects:
+    - name: hub outer 1
+      filament: 1
+    - name: hub outer 2
+      filament: 1
+    - name: hub gear 1
+      filament: 1
+    - name: hub gear 2
+      filament: 1
+    printed_pieces: 4
+    notes: Use the supplied orientation. Support the gear-facing hub lip locally.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+    name: '6704 corner: two bevel gears'
+    source_stls:
+    - examples/corner_6704/components/gear.stl
+    - examples/corner_6704/components/gear.stl
+    source_sha256:
+    - e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658
+    - e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658
+    objects:
+    - name: Bevel gear 1
+      filament: 1
+    - name: Bevel gear 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print two retained companion gears with their flat backs on the bed.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: Frame halves'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_negative.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_positive.stl
+    source_sha256:
+    - c6ea568df9da3054d3e2cbe3b8af01d11c59a8ac3db95134a19ed74d8cc468ac
+    - 922d8dd8ff9f715ac35ad06618b90ff0348e77530957ff8627c3c3820c877c8c
+    objects:
+    - name: frame negative
+      filament: 1
+    - name: frame positive
+      filament: 1
+    printed_pieces: 2
+    notes: Print both corner halves with saddle openings upward.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: Hub discs'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl
+    source_sha256:
+    - 46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b
+    - 46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b
+    - eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8
+    - eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8
+    objects:
+    - name: hub outer 1
+      filament: 1
+    - name: hub outer 2
+      filament: 1
+    - name: hub gear 1
+      filament: 1
+    - name: hub gear 2
+      filament: 1
+    printed_pieces: 4
+    notes: Use the supplied orientation. Support the gear-facing hub lip locally.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: two bevel gears'
+    source_stls:
+    - examples/corner_6810/components/gear.stl
+    - examples/corner_6810/components/gear.stl
+    source_sha256:
+    - 5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75
+    - 5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75
+    objects:
+    - name: Bevel gear 1
+      filament: 1
+    - name: Bevel gear 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print two retained companion gears with their flat backs on the bed.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 606 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - 5e2824a6e87f8b7c95df07bae12112815f912920bddd5692df6e5966fc6bcdaf
+    - 5e2824a6e87f8b7c95df07bae12112815f912920bddd5692df6e5966fc6bcdaf
+    - 5e2824a6e87f8b7c95df07bae12112815f912920bddd5692df6e5966fc6bcdaf
+    - 5e2824a6e87f8b7c95df07bae12112815f912920bddd5692df6e5966fc6bcdaf
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+- file: working_2.3mf
+  sha256: f14a6c402aa505e2454b25dd9c1585088556a7369995b5467a7b086141e9863d
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 608 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - 1cfbd23ac0117ac2acd9056a7c1da44bfe2ab0b30c5e0dd414b8cd466feb8d47
+    - 1cfbd23ac0117ac2acd9056a7c1da44bfe2ab0b30c5e0dd414b8cd466feb8d47
+    - 1cfbd23ac0117ac2acd9056a7c1da44bfe2ab0b30c5e0dd414b8cd466feb8d47
+    - 1cfbd23ac0117ac2acd9056a7c1da44bfe2ab0b30c5e0dd414b8cd466feb8d47
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - 32e20609748068213273a81560329c2ac08420adc3bb444d3947aa64403a1617
+    - 32e20609748068213273a81560329c2ac08420adc3bb444d3947aa64403a1617
+    - 32e20609748068213273a81560329c2ac08420adc3bb444d3947aa64403a1617
+    - 32e20609748068213273a81560329c2ac08420adc3bb444d3947aa64403a1617
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth inside
+      embedded m3 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    source_sha256:
+    - b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+    - b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+    - b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+    - b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      building block large 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/3dpr.stl
+    source_sha256:
+    - 9cb77a856afb955cf33291495600f868e4089a01d49b46e25e57cf27a30a8258
+    objects:
+    - name: Holder piece
+      filament: 1
+    printed_pieces: 1
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      gearmotor 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    source_sha256:
+    - 58d1e2da4f025afbcffc42cf838a4cd79d9d6abe3f5ad7996a723339b1bdc1f1
+    - 58d1e2da4f025afbcffc42cf838a4cd79d9d6abe3f5ad7996a723339b1bdc1f1
+    - 58d1e2da4f025afbcffc42cf838a4cd79d9d6abe3f5ad7996a723339b1bdc1f1
+    - 58d1e2da4f025afbcffc42cf838a4cd79d9d6abe3f5ad7996a723339b1bdc1f1
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_n20
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      n20
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_n20/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_n20/3dpr.stl
+    source_sha256:
+    - 36b6f1de37fe33aafdc98d069108cd8a096ba1b8af69382c57188eb5a5ddfac2
+    - 36b6f1de37fe33aafdc98d069108cd8a096ba1b8af69382c57188eb5a5ddfac2
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      servo micro 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    source_sha256:
+    - dda0cb477008c8dc63c8c88fa499385d1466fa48d6ff6b7e25e583f3eee82167
+    - dda0cb477008c8dc63c8c88fa499385d1466fa48d6ff6b7e25e583f3eee82167
+    - dda0cb477008c8dc63c8c88fa499385d1466fa48d6ff6b7e25e583f3eee82167
+    - dda0cb477008c8dc63c8c88fa499385d1466fa48d6ff6b7e25e583f3eee82167
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      servo standard 01 horn adapter printed
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    source_sha256:
+    - 4cd50c2e11f89bfef71e188c3d29ee9c75841c8c3286b3219d0b7d1dee6c153e
+    - 4cd50c2e11f89bfef71e188c3d29ee9c75841c8c3286b3219d0b7d1dee6c153e
+    - 4cd50c2e11f89bfef71e188c3d29ee9c75841c8c3286b3219d0b7d1dee6c153e
+    - 4cd50c2e11f89bfef71e188c3d29ee9c75841c8c3286b3219d0b7d1dee6c153e
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 12 depth motor
+      servo standard 01 horn adapter screws
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    source_sha256:
+    - 7a670d16fae71764ba30fd9199d8011907b7f9e380683fd9e3e5f9d3d62576e0
+    - 7a670d16fae71764ba30fd9199d8011907b7f9e380683fd9e3e5f9d3d62576e0
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+- file: working_3.3mf
+  sha256: d0c91bfdab8f0e61d841ab9317d4584d9ebd97624ecd831cea82b4fd3c29d036
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth
+    name: oobb part holder bearing 6704 bearing size 3 width 3 height 9 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth/3dpr.stl
+    source_sha256:
+    - 055e1a66f3603c7d0997803fd705d4a9dbac710546714a3a1fb3e045d5d5df45
+    - 055e1a66f3603c7d0997803fd705d4a9dbac710546714a3a1fb3e045d5d5df45
+    - 055e1a66f3603c7d0997803fd705d4a9dbac710546714a3a1fb3e045d5d5df45
+    - 055e1a66f3603c7d0997803fd705d4a9dbac710546714a3a1fb3e045d5d5df45
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth
+    name: oobb part holder bearing 6704 bearing size 5 width 3 height 9 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    source_sha256:
+    - 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+    - 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+    - 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+    - 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+    name: oobb part holder bearing 6704 bearing size 8 width 3 height 9 depth double
+    source_stls:
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    - parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+    source_sha256:
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    - 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    - name: Holder piece 5
+      filament: 1
+    - name: Holder piece 6
+      filament: 1
+    printed_pieces: 6
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - a9016b4b2e60928f227e2947ae25990036988a5ef0d27f4bdfc726ceab0fad9b
+    - a9016b4b2e60928f227e2947ae25990036988a5ef0d27f4bdfc726ceab0fad9b
+    - a9016b4b2e60928f227e2947ae25990036988a5ef0d27f4bdfc726ceab0fad9b
+    - a9016b4b2e60928f227e2947ae25990036988a5ef0d27f4bdfc726ceab0fad9b
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth inside
+      embedded m3 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    source_sha256:
+    - f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db
+    - f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db
+    - f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db
+    - f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      building block large 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/3dpr.stl
+    source_sha256:
+    - 3e810917ee3e1543ae02912c718b780cab85de73dacc917d78e7878442c8f3cf
+    objects:
+    - name: Holder piece
+      filament: 1
+    printed_pieces: 1
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      gearmotor 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+    source_sha256:
+    - ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e
+    - ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e
+    - ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e
+    - ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_n20
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      n20
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_n20/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_n20/3dpr.stl
+    source_sha256:
+    - 5709ba5f4f654a84f30bd7647cadb45b904082b36ca041e8263f6499ffca40d0
+    - 5709ba5f4f654a84f30bd7647cadb45b904082b36ca041e8263f6499ffca40d0
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      servo micro 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+    source_sha256:
+    - b7c52cf4d95fae35067e0e1074fe70e1f8e6b579db09adb4a163a317b92394af
+    - b7c52cf4d95fae35067e0e1074fe70e1f8e6b579db09adb4a163a317b92394af
+    - b7c52cf4d95fae35067e0e1074fe70e1f8e6b579db09adb4a163a317b92394af
+    - b7c52cf4d95fae35067e0e1074fe70e1f8e6b579db09adb4a163a317b92394af
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+- file: working_4.3mf
+  sha256: 499a0229c28c5ef35b490e1c62252c44a17c7bfb4dcca84f6447e7be94506acc
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      servo standard 01 horn adapter printed
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    source_sha256:
+    - a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+    - a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+    - a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+    - a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws
+    name: oobb part holder bearing 6705 bearing size 3 width 3 height 12 depth motor
+      servo standard 01 horn adapter screws
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    source_sha256:
+    - 83773ba2e8c643c453d56277338935c7276472af94a8133a933d59a9d97b3f6e
+    - 83773ba2e8c643c453d56277338935c7276472af94a8133a933d59a9d97b3f6e
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_holder_bearing_6705_bearing_size_5_width_3_height_9_depth
+    name: oobb part holder bearing 6705 bearing size 5 width 3 height 9 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6705_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6705_bearing_size_5_width_3_height_9_depth/3dpr.stl
+    source_sha256:
+    - 2a0c8de00d2202935816e21524eda50f0aae7a56ac86db9fc8b7d8203eb7deb7
+    - 2a0c8de00d2202935816e21524eda50f0aae7a56ac86db9fc8b7d8203eb7deb7
+    - 2a0c8de00d2202935816e21524eda50f0aae7a56ac86db9fc8b7d8203eb7deb7
+    - 2a0c8de00d2202935816e21524eda50f0aae7a56ac86db9fc8b7d8203eb7deb7
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    source_sha256:
+    - a99618819e405f8709bfc4c1837f3af27ec6cf00b147911e963f1c6b908d1f4d
+    - a99618819e405f8709bfc4c1837f3af27ec6cf00b147911e963f1c6b908d1f4d
+    - a99618819e405f8709bfc4c1837f3af27ec6cf00b147911e963f1c6b908d1f4d
+    - a99618819e405f8709bfc4c1837f3af27ec6cf00b147911e963f1c6b908d1f4d
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth inside
+      embedded m3 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    source_sha256:
+    - 8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94
+    - 8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94
+    - 8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94
+    - 8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth inside
+      embedded m6 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    source_sha256:
+    - 02eb0ecaf04a19286523ad890f73e3d8d91a87cca04cb30d7cda57263409cb57
+    - 02eb0ecaf04a19286523ad890f73e3d8d91a87cca04cb30d7cda57263409cb57
+    - 02eb0ecaf04a19286523ad890f73e3d8d91a87cca04cb30d7cda57263409cb57
+    - 02eb0ecaf04a19286523ad890f73e3d8d91a87cca04cb30d7cda57263409cb57
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth inside
+      mechanical coupler flange name 5 mm bore
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore/3dpr.stl
+    source_sha256:
+    - 2ffbb7a87605b5a4b8166c0e24494ba7557571419e1c222bafe688ee8faf3765
+    - 2ffbb7a87605b5a4b8166c0e24494ba7557571419e1c222bafe688ee8faf3765
+    - 2ffbb7a87605b5a4b8166c0e24494ba7557571419e1c222bafe688ee8faf3765
+    - 2ffbb7a87605b5a4b8166c0e24494ba7557571419e1c222bafe688ee8faf3765
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_building_block_large_01
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      building block large 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_building_block_large_01/3dpr.stl
+    source_sha256:
+    - 0914bab88878338b46cfaf9421277e91af384b39c9c13d2490744b0e4d558e3a
+    objects:
+    - name: Holder piece
+      filament: 1
+    printed_pieces: 1
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      gearmotor 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+    source_sha256:
+    - b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+    - b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+    - b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+    - b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+- file: working_5.3mf
+  sha256: 0b6dc76fa8fcaf923bd6c3f604e54c40a07d2252daed0d02d19ff79af19db153
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      n20
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20/3dpr.stl
+    source_sha256:
+    - c5d836c1312767c27360d3e070817695a0b24f00ec6a8fde4b62640cfe9ba7a8
+    - c5d836c1312767c27360d3e070817695a0b24f00ec6a8fde4b62640cfe9ba7a8
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      servo micro 01
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl
+    source_sha256:
+    - 25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e
+    - 25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e
+    - 25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e
+    - 25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      servo standard 01 horn adapter printed
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+    source_sha256:
+    - 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+    - 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+    - 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+    - 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 4
+    catalogue_plate: 40
+    part_id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_screws
+    name: oobb part holder bearing 6709 bearing size 5 width 5 height 12 depth motor
+      servo standard 01 horn adapter screws
+    source_stls:
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    - parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+    source_sha256:
+    - 596dc23978f8b30f7e49dcc3c2aa7816e7fd35ec2d6c65461cfd0362fe03723a
+    - 596dc23978f8b30f7e49dcc3c2aa7816e7fd35ec2d6c65461cfd0362fe03723a
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 5
+    catalogue_plate: 41
+    part_id: oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 6803 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - 818c9125866bc4b95935916744d3c2992e9f80cd1756a43141d096684fea7fac
+    - 818c9125866bc4b95935916744d3c2992e9f80cd1756a43141d096684fea7fac
+    - 818c9125866bc4b95935916744d3c2992e9f80cd1756a43141d096684fea7fac
+    - 818c9125866bc4b95935916744d3c2992e9f80cd1756a43141d096684fea7fac
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 6
+    catalogue_plate: 42
+    part_id: oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth
+    name: oobb part holder bearing 6804 bearing size 3 width 3 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+    source_sha256:
+    - ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+    - ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+    - ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+    - ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 7
+    catalogue_plate: 43
+    part_id: oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth
+    name: oobb part holder bearing 6808 bearing size 5 width 5 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+    source_sha256:
+    - ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+    - ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+    - ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+    - ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 8
+    catalogue_plate: 44
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 12 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+    source_sha256:
+    - 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+    - 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+    - 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+    - 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 9
+    catalogue_plate: 45
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 12 depth inside
+      embedded m3 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+    source_sha256:
+    - 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+    - 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+    - 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+    - 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+- file: working_6.3mf
+  sha256: 7e6b1b10b856055a29995deff09bbde3bc583bd2a27ca13a99235ca2eb350450
+  plates:
+  - plate: 1
+    catalogue_plate: 46
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 12 depth inside
+      embedded m6 nuts
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+    source_sha256:
+    - 6568f02d39dbeedf2ca1f37eaafd6c3d04d5e5fb19624be7939301ef299549a6
+    - 6568f02d39dbeedf2ca1f37eaafd6c3d04d5e5fb19624be7939301ef299549a6
+    - 6568f02d39dbeedf2ca1f37eaafd6c3d04d5e5fb19624be7939301ef299549a6
+    - 6568f02d39dbeedf2ca1f37eaafd6c3d04d5e5fb19624be7939301ef299549a6
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 2
+    catalogue_plate: 47
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 12 depth inside
+      hole 30 mm
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+    source_sha256:
+    - 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+    - 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+    - 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+    - 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 3
+    catalogue_plate: 48
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 15 depth
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl
+    source_sha256:
+    - 1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb
+    - 1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb
+    - 1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb
+    - 1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    printed_pieces: 4
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+  - plate: 4
+    catalogue_plate: 49
+    part_id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704
+    name: oobb part holder bearing 6810 bearing size 7 width 5 height 15 depth nested
+      6704
+    source_stls:
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    - parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+    source_sha256:
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    - 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+    objects:
+    - name: Holder piece 1
+      filament: 1
+    - name: Holder piece 2
+      filament: 1
+    - name: Holder piece 3
+      filament: 1
+    - name: Holder piece 4
+      filament: 1
+    - name: Holder piece 5
+      filament: 1
+    - name: Holder piece 6
+      filament: 1
+    printed_pieces: 6
+    notes: Print one complete layout in its supplied orientation; retain matching
+      halves.
+makerworld:
+  design_type: Original
+  model_name: OOBB bearing holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB bearing holders · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB bearing holders · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB bearing holders · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB bearing holders · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB bearing holders · 37–45
+    description: Catalogue plates 37–45. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_6.3mf
+    name: OOBB bearing holders · 46–49
+    description: Catalogue plates 46–49. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: f6bb791f2d551ba7d23dfe7d4cac408f192007f2231eaa78d5baa73f0833bc71
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2039174
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2295775
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4419661
+    warnings: ''
+  - plate: 4
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2217541
+    warnings: ''
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3474242
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7411410
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7027351
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8841571
+    warnings: ''
+  - plate: 9
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2089489
+    warnings: ''
+- file: working_2.3mf
+  sha256: f14a6c402aa505e2454b25dd9c1585088556a7369995b5467a7b086141e9863d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2324096
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2900620
+    warnings: ''
+  - plate: 3
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3004454
+    warnings: ''
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1218925
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3284233
+    warnings: ''
+  - plate: 6
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1164413
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3281460
+    warnings: ''
+  - plate: 8
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2916969
+    warnings: ''
+  - plate: 9
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 872070
+    warnings: ''
+- file: working_3.3mf
+  sha256: d0c91bfdab8f0e61d841ab9317d4584d9ebd97624ecd831cea82b4fd3c29d036
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2193942
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3226584
+    warnings: ''
+  - plate: 3
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5295435
+    warnings: ''
+  - plate: 4
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2544065
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2662986
+    warnings: ''
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1171902
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2759061
+    warnings: ''
+  - plate: 8
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 975502
+    warnings: ''
+  - plate: 9
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2780292
+    warnings: ''
+- file: working_4.3mf
+  sha256: 499a0229c28c5ef35b490e1c62252c44a17c7bfb4dcca84f6447e7be94506acc
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2588698
+    warnings: ''
+  - plate: 2
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 821439
+    warnings: ''
+  - plate: 3
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2980066
+    warnings: ''
+  - plate: 4
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6045212
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6339827
+    warnings: ''
+  - plate: 6
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5585159
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6190786
+    warnings: ''
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2745156
+    warnings: ''
+  - plate: 9
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6239156
+    warnings: ''
+- file: working_5.3mf
+  sha256: 0b6dc76fa8fcaf923bd6c3f604e54c40a07d2252daed0d02d19ff79af19db153
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2188336
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6236312
+    warnings: ''
+  - plate: 3
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6093034
+    warnings: ''
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2015061
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2211971
+    warnings: ''
+  - plate: 6
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2656444
+    warnings: ''
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6040287
+    warnings: ''
+  - plate: 8
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7392425
+    warnings: ''
+  - plate: 9
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7509950
+    warnings: ''
+- file: working_6.3mf
+  sha256: 7e6b1b10b856055a29995deff09bbde3bc583bd2a27ca13a99235ca2eb350450
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6924034
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 6105297
+    warnings: ''
+  - plate: 3
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 9108880
+    warnings: ''
+  - plate: 4
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10187536
+    warnings: ''

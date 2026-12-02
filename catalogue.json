@@ -5,7 +5,7 @@
   "assembly_pipeline": true,
   "summary": "Parametric bearing holders with bearing-size, holder-style and mounting variants.",
   "parts": "The main example is the 7 × 5 6810 holder with 15 mm assembled depth. It uses two printed frame halves, two printed hub halves, one 6810 bearing, six M3 × 12 mm countersunk screws and six M3 nuts. Each holder page includes its own quantities and downloadable parts list.",
-  "assembly": "Each holder page shows an assembled and exploded CAD diagram, with variant-specific steps and a necessary-parts table. Start with the 7 × 5 6810 example above, or choose another bearing and holder style in navigation.",
+  "assembly": "Each holder page shows an assembled and exploded CAD diagram, with variant-specific steps and an OOMP-linked parts table. The 9 mm frame/hub sandwiches use M3 × 8 mm countersunk joining screws; the 15 mm holder uses M3 × 12 mm screws in recessed seats. Start with the 7 × 5 6810 example above, or choose another bearing and holder style in navigation.",
   "modes": [
     "3dpr",
     "true"

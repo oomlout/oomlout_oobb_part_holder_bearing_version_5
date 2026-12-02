@@ -1,0 +1,114 @@
+project: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 3
+files:
+- file: working.3mf
+  sha256: 32abc7937898cc9ca6acec47b4acfb140bb0b93c60c00b5a9ec86b4d6bbb276d
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: Frame halves'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_negative.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_positive.stl
+    source_sha256:
+    - c6ea568df9da3054d3e2cbe3b8af01d11c59a8ac3db95134a19ed74d8cc468ac
+    - 922d8dd8ff9f715ac35ad06618b90ff0348e77530957ff8627c3c3820c877c8c
+    objects:
+    - name: frame negative
+      filament: 1
+    - name: frame positive
+      filament: 1
+    printed_pieces: 2
+    notes: Print both corner halves with saddle openings upward.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: Hub discs'
+    source_stls:
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl
+    - parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl
+    source_sha256:
+    - 46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b
+    - 46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b
+    - eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8
+    - eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8
+    objects:
+    - name: hub outer 1
+      filament: 1
+    - name: hub outer 2
+      filament: 1
+    - name: hub gear 1
+      filament: 1
+    - name: hub gear 2
+      filament: 1
+    printed_pieces: 4
+    notes: Use the supplied orientation. Support the gear-facing hub lip locally.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+    name: '6810 corner: two bevel gears'
+    source_stls:
+    - examples/corner_6810/components/gear.stl
+    - examples/corner_6810/components/gear.stl
+    source_sha256:
+    - 5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75
+    - 5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75
+    objects:
+    - name: Bevel gear 1
+      filament: 1
+    - name: Bevel gear 2
+      filament: 1
+    printed_pieces: 2
+    notes: Print two retained companion gears with their flat backs on the bed.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 32abc7937898cc9ca6acec47b4acfb140bb0b93c60c00b5a9ec86b4d6bbb276d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7409442
+    warnings: ''
+  - plate: 2
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7027155
+    warnings: ''
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8842842
+    warnings: ''

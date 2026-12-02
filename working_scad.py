@@ -4,6 +4,7 @@ import oobb
 import yaml
 import os
 import scad_help
+import nested_bearings
 
 def main(**kwargs):
     make_scad(**kwargs)
@@ -171,6 +172,10 @@ def add_bearing_features(thing, **kwargs):
                 translated["y"] -= y
                 p2["mounting_layout"]["nuts"].append(translated)
         add_bearing_seat_and_relief(local, **p2)
+        for size in p2.get("nested_bearings", []):
+            stage = dict(p2, bearing_size=size)
+            define_bearing_dimensions(**stage)
+            add_bearing_seat_and_relief(local, **stage)
         add_interior_holes(local, **p2)
         add_shaft_interface(local, **p2)
         oobb.shift(local["components"], [x, y, 0])
@@ -186,7 +191,13 @@ def define_bearing_dimensions(**kwargs):
     mode = kwargs.get("mode", "3dpr")
     name = f"holder_bearing_{bearing_size}"
     dimensions = {}
-    if "bearing_inner_diameter" in kwargs:
+    if kwargs.get("nested_bearings"):
+        bearing = nested_bearings.dimensions(bearing_size)
+        printing = mode == "3dpr"
+        radius_inner = bearing["bore"] / 2 - (0.15 if printing else 0)
+        radius_outer = bearing["outside"] / 2 + (0.2 if printing else 0)
+        bearing_depth = bearing["width"] + (0.16 if printing else 0)
+    elif "bearing_inner_diameter" in kwargs:
         # Catalogue dimensions for bearings not yet in the shared library.
         radius_inner = kwargs["bearing_inner_diameter"] / 2
         radius_outer = kwargs["bearing_outer_diameter"] / 2
@@ -199,11 +210,11 @@ def define_bearing_dimensions(**kwargs):
         bearing_depth = oobb.gv(f"bearing_{bearing_size}_depth", mode)
     clearance = 2
 
-    if bearing_size == "606":
+    if bearing_size == "606" and not kwargs.get("nested_bearings"):
         clearance = 7
         if mode == "3dpr":
             radius_outer = 8.55
-    if bearing_size == "6810":
+    if bearing_size == "6810" and not kwargs.get("nested_bearings"):
         radius_inner = 25
         bearing_depth = 7
 
@@ -213,6 +224,9 @@ def define_bearing_dimensions(**kwargs):
     dimensions[f"{name}_od"] = radius_outer
     dimensions[f"{name}_depth"] = bearing_depth
     dimensions[f"{name}_relief_id"] = radius_inner + relief
+    if kwargs.get("nested_bearings") and bearing_size == kwargs["nested_bearings"][-1]:
+        # Support the two recessed heads beside the four half-grid hub holes.
+        dimensions[f"{name}_relief_id"] += nested_bearings.HUB_LIP_EXTENSION
     dimensions[f"{name}_relief_od"] = radius_outer - relief
 
     # Named interface dimensions. Unusual dimensions remain easy to edit here.
@@ -260,6 +274,10 @@ def add_bearing_holder_body(thing, **kwargs):
     p3["height"] = height
     p3["depth"] = depth
     p3["extra_mm"] = True
+    # Keep the shipped legacy plate holders at 5 mm; the newer nested plate
+    # was authored at 7 mm. Cylinders use their own named adapter radius.
+    if body != "cylinder":
+        p3["r"] = kwargs.get("plate_corner_radius", 7 if kwargs.get("nested_bearings") else 5)
     p3["holes"] = False
     p3["zz"] = "middle"
     p3["pos"] = [0, 0, 0]
@@ -415,14 +433,18 @@ def mounting_gap(first, second):
 
 def mounting_region(footprint, **kwargs):
     bearing_size = kwargs.get("bearing_size", "606")
-    inner = oobb.gv(f"holder_bearing_{bearing_size}_id", kwargs.get("mode", "3dpr"))
-    inner *= math.cos(math.pi / 50)
-    if "bearing_outer_diameter" in kwargs:
-        outer = kwargs["bearing_outer_diameter"] / 2 + kwargs.get("bearing_print_radial_clearance", 0.2)
+    if kwargs.get("nested_bearings"):
+        bands = kwargs.get("rotating_bands") or nested_bearings.rotating_bands([bearing_size, *kwargs["nested_bearings"]])
+        outer = nested_bearings.dimensions(bearing_size)["outside"] / 2 + 0.2
     else:
-        outer = max(oobb.gv(f"bearing_{bearing_size}_od", mode) for mode in ["3dpr", "true", "laser"])
-    if bearing_size == "606":
-        outer = 8.55
+        inner = oobb.gv(f"holder_bearing_{bearing_size}_id", kwargs.get("mode", "3dpr"))
+        bands = [(0, inner * math.cos(math.pi / 50))]
+        if "bearing_outer_diameter" in kwargs:
+            outer = kwargs["bearing_outer_diameter"] / 2 + kwargs.get("bearing_print_radial_clearance", 0.2)
+        else:
+            outer = max(oobb.gv(f"bearing_{bearing_size}_od", mode) for mode in ["3dpr", "true", "laser"])
+        if bearing_size == "606":
+            outer = 8.55
     web = kwargs.get("mounting_minimum_web", 0.3)
     radius = footprint["radius"]
     distances = []
@@ -432,7 +454,8 @@ def mounting_region(footprint, **kwargs):
         furthest = distance + radius
         if "vertices" in footprint:
             furthest = max(math.hypot(v[0] - x, v[1] - y) for v in footprint["vertices"])
-        if furthest + web <= inner:
+        if any(furthest + web <= high and (low == 0 or distance - radius >= low + web)
+               for low, high in bands):
             return "inside"
     if kwargs.get("body", "plate") == "cylinder":
         return None
@@ -449,6 +472,8 @@ def get_mounting_layout(**kwargs):
     # M6 on the 15 mm grid, M3 on the intervening 7.5 mm grid.
     # Fit in the tightest mode, so the same holes exist in every export.
     web = kwargs.get("mounting_minimum_web", 0.3)
+    if kwargs.get("nested_bearings"):
+        kwargs["rotating_bands"] = nested_bearings.rotating_bands([kwargs["bearing_size"], *kwargs["nested_bearings"]])
     shaft = kwargs.get("shaft", "m6")
     inside = kwargs.get("inside", "")
     embedded = inside in ["embedded_m3_nuts", "embedded_m6_nuts"]
@@ -763,6 +788,8 @@ def get_joining_positions(**kwargs):
         positions[2][2] = 180
         positions[3][2] = 0
 
+    if "outer_joining_positions" in kwargs:
+        positions = [[x, y, (i % 2) * 180, 0] for i, (x, y) in enumerate(kwargs["outer_joining_positions"])]
     outer_count = len(positions)
     inner_positions = []
     if bearing_size in ["6704", "6705", "6804"]:
@@ -1096,6 +1123,7 @@ def add_90_degree_extension(thing, **kwargs):
     p3["width"] = width
     p3["height"] = 1
     p3["depth"] = depth
+    p3["r"] = kwargs.get("plate_corner_radius", 5)
     p3["zz"] = "middle"
     p3["pos"] = [0, -15, 0]
     p3["holes"] = False

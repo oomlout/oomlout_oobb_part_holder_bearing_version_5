@@ -1,0 +1,367 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "frame": {
+      "key": "frame",
+      "id": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+      "name": "Corner half",
+      "quantity": 2
+    },
+    "hub": {
+      "key": "hub",
+      "id": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+      "name": "Hub disc",
+      "quantity": 4
+    },
+    "gear": {
+      "key": "gear",
+      "id": "oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_12_mm_depth",
+      "name": "30-tooth gear",
+      "quantity": 2
+    },
+    "bearing": {
+      "key": "bearing",
+      "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+      "name": "6704 bearing",
+      "quantity": 2,
+      "md5": "7edd1090264a248f9e6140547bebe5c5",
+      "md5_6_alpha": "4y780",
+      "short_url": "https://oom.lt/a/4y780",
+      "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth"
+    },
+    "seam": {
+      "key": "seam",
+      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+      "name": "M3 \u00d7 25 socket screw",
+      "quantity": 3,
+      "md5": "4eda3c10af8ed62f6ff6ae92e8c3f41e",
+      "md5_6_alpha": "32rek",
+      "short_url": "https://oom.lt/a/32rek",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length"
+    },
+    "seam_nuts": {
+      "key": "seam_nuts",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 3,
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "hub_screws": {
+      "key": "hub_screws",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+      "name": "M3 \u00d7 8 countersunk screw",
+      "quantity": 4,
+      "md5": "e91880b617c6f217bb01f9803b4bc21d",
+      "md5_6_alpha": "93f5s",
+      "short_url": "https://oom.lt/a/93f5s",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
+    },
+    "hub_nuts": {
+      "key": "hub_nuts",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 4,
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "gear_screws": {
+      "key": "gear_screws",
+      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length",
+      "name": "M3 \u00d7 30 socket screw",
+      "quantity": 8,
+      "md5": "7e252fca70adce3700f60f1c0b0bd9dc",
+      "md5_6_alpha": "4x6wf",
+      "short_url": "https://oom.lt/a/4x6wf",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length"
+    },
+    "gear_nuts": {
+      "key": "gear_nuts",
+      "id": "hardware_nut_m3",
+      "name": "M3 nut",
+      "quantity": 8,
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "gear_washers": {
+      "key": "gear_washers",
+      "id": "hardware_washer_m3",
+      "name": "M3 washer",
+      "quantity": 16,
+      "md5": "723ab6c63a09d9a8c4eb81703da86eb6",
+      "md5_6_alpha": "4ggc6",
+      "short_url": "https://oom.lt/a/4ggc6",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m3"
+    }
+  },
+  "source_hashes": {
+    "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/3dpr.stl": "5860777be26093cea7a0cd82a1e19c6c8815a90993201f3b93503e981a9f5fe4",
+    "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/working.yaml": "36b3e9ba0f0b7fce69df2a4c715d338b843bd63288fedcd808dabd71a0c4211d",
+    "assembly.py": "2cada8e74f58e17f2a6dd68f46617a7305cb67c9f81666f9dbfd580db9463a25",
+    "working_scad.py": "b8c73600d9a74ade8859744a6a49d9c6b4b2eaf452eb53064b16eb9e18fdc5b6",
+    "render_parts.py": "6b0311ac356a2dee7c0dadbfe23b5edf02509e8eb47a0767c7157101dc993b03",
+    "oomp_bom.py": "fcfb5ff190e144cf74292ea800829de5541530c3d93e86a4c68a22b6e5945756",
+    "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
+    "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
+    "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+    "examples/corner_6704/layout.json": "101c0284554f2256756efc7d772ef8097bcedc5a68b3b43889977e030f48e4be",
+    "examples/corner_6704/components/frame_negative.stl": "aa151f0588777947da9b302ec10d7d0741e13a4e1b347e575630b034a7004a24",
+    "examples/corner_6704/components/frame_positive.stl": "83e0e64dac920e958477e5dc595ad59cb4cb10cc98313f185c45cbf65bf48462",
+    "examples/corner_6704/components/hub_outer.stl": "ab8dac6cc51ace3235caeffc736ed10bdee5710397736461b0024f97ed988c65",
+    "examples/corner_6704/components/hub_gear.stl": "dcb1fd2890d47f06fa9c8c3a7d638c039842e919fe533cc0327546a43e6a5136",
+    "examples/corner_6704/components/bearing.stl": "446ef24a78b6413e01238afe9198d92c56b85bbf9a58175f6feb8938eca171cb",
+    "examples/corner_6704/components/gear.stl": "e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658",
+    "working_books.py": "0c920a22c5f0ec41198219eb32ac025673d5a22a8b224770836be1e30a87ff06",
+    "corner_books.py": "3334b6e6273ba48a897500c5069a16bc9cf44fa61f0522b92bda246178422cb8",
+    "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "source_file/oomlt_links_verified.json": "b5e22dd65a0676a4a6ef61c768c98d093337154aaca05ef10b80374797d50340",
+    "source_file/bearing_links_verified.json": "49567375362f7db1eda0b365d1ac1f3a818c83eb5483f91112e52271663e959a",
+    "source_file/assembly_oomp_remote_checks.json": "079a9ca2efa6d10ef00b383ac756713a417d29f9b3149fe182052a2b662b907e",
+    "components/bearing_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
+    "components/bearing_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/bearing_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
+    "components/bearing_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/bearing_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/bearing_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/bearing_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
+    "components/bearing_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "printed_keys": [
+    "frame",
+    "hub",
+    "gear"
+  ],
+  "configuration_title": "6704 bevel corner",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Fit one outer hub disc into each bearing.",
+      "action": "Fit one outer hub disc into each bearing.",
+      "loose_parts": {
+        "hub": 2,
+        "bearing": 2
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Add the gear-facing hub discs and join each hub with two countersunk screws and nuts.",
+      "action": "Add the gear-facing hub discs and join each hub with two countersunk screws and nuts.",
+      "loose_parts": {
+        "hub": 2,
+        "hub_screws": 4,
+        "hub_nuts": 4
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Capture both bearing units between the corner halves; fit the seam screws and nuts.",
+      "action": "Capture both bearing units between the corner halves; fit the seam screws and nuts.",
+      "loose_parts": {
+        "frame": 2,
+        "seam": 3,
+        "seam_nuts": 3
+      }
+    },
+    {
+      "key": "step_04",
+      "title": "Bolt the matching bevel gears to their stand-offs. Mesh them and check free movement.",
+      "action": "Bolt the matching bevel gears to their stand-offs. Mesh them and check free movement.",
+      "loose_parts": {
+        "gear": 2,
+        "gear_screws": 8,
+        "gear_nuts": 8,
+        "gear_washers": 16
+      }
+    }
+  ],
+  "physical_item_count": 56,
+  "source_sha256": "5860777be26093cea7a0cd82a1e19c6c8815a90993201f3b93503e981a9f5fe4",
+  "book": {
+    "cover_title": "6704 bevel corner",
+    "cover_subtitle": "30-tooth matched pair / 90\u00b0",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5",
+    "project_name": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "details_title": "Print and assembly",
+    "details": [
+      "Fit one outer hub disc into each bearing.",
+      "Add the gear-facing hub discs and join each hub with two countersunk screws and nuts.",
+      "Capture both bearing units between the corner halves; fit the seam screws and nuts.",
+      "Bolt the matching bevel gears to their stand-offs. Mesh them and check free movement.",
+      "Fastener illustrations use nominal shapes and suggested lengths; check protrusion and fit.",
+      "Support the gear-facing hub lip locally. Physical fit and load testing remain unverified.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Bearings and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "frame",
+        "id": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+        "name": "Corner half",
+        "quantity": 2
+      },
+      {
+        "key": "hub",
+        "id": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+        "name": "Hub disc",
+        "quantity": 4
+      },
+      {
+        "key": "gear",
+        "id": "oobb_part_gear_big_scale_3_diameter_30_teeth_bevel_style_12_mm_depth",
+        "name": "30-tooth gear",
+        "quantity": 2
+      }
+    ],
+    "hardware": [
+      {
+        "key": "bearing",
+        "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+        "name": "6704 bearing",
+        "quantity": 2,
+        "md5": "7edd1090264a248f9e6140547bebe5c5",
+        "md5_6_alpha": "4y780",
+        "short_url": "https://oom.lt/a/4y780",
+        "identity_source": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth"
+      },
+      {
+        "key": "seam",
+        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+        "name": "M3 \u00d7 25 socket screw",
+        "quantity": 3,
+        "md5": "4eda3c10af8ed62f6ff6ae92e8c3f41e",
+        "md5_6_alpha": "32rek",
+        "short_url": "https://oom.lt/a/32rek",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length"
+      },
+      {
+        "key": "seam_nuts",
+        "id": "hardware_nut_m3",
+        "name": "M3 nut",
+        "quantity": 15,
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "key": "hub_screws",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+        "name": "M3 \u00d7 8 countersunk screw",
+        "quantity": 4,
+        "md5": "e91880b617c6f217bb01f9803b4bc21d",
+        "md5_6_alpha": "93f5s",
+        "short_url": "https://oom.lt/a/93f5s",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
+      },
+      {
+        "key": "gear_screws",
+        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length",
+        "name": "M3 \u00d7 30 socket screw",
+        "quantity": 8,
+        "md5": "7e252fca70adce3700f60f1c0b0bd9dc",
+        "md5_6_alpha": "4x6wf",
+        "short_url": "https://oom.lt/a/4x6wf",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length"
+      },
+      {
+        "key": "gear_washers",
+        "id": "hardware_washer_m3",
+        "name": "M3 washer",
+        "quantity": 16,
+        "md5": "723ab6c63a09d9a8c4eb81703da86eb6",
+        "md5_6_alpha": "4ggc6",
+        "short_url": "https://oom.lt/a/4ggc6",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m3"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 8
+}

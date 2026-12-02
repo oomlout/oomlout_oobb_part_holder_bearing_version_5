@@ -2,3 +2,9 @@ PyYAML
 Pillow
 numpy
 trimesh
+filelock
+scipy
+shapely>=2
+reportlab
+PyMuPDF
+svglib

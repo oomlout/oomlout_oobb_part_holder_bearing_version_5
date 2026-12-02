@@ -25,6 +25,8 @@ Use `--native` to additionally run an available native adapter. Legacy Roboclick
 CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
 automation by default. Existing labels and specialised examples are preserved.
 
+`python working_3mf.py --slice` regenerates the editable per-part and combined P1S projects, then validates each plate with Bambu Studio. The combined projects are in `output/main/` and each part project is in its `parts/<part-id>/` folder. Corner kits use separate frame, hub and bevel-gear plates; enable local support under the gear-facing hub lip.
+
 `python catalogue.py render` refreshes previews and docs. `python catalogue.py docs`
 refreshes documentation alone; `python catalogue.py verify` checks coverage, artifact
 hashes, PNGs and generated local links. `python working_navigation.py` is compatible
@@ -37,6 +39,22 @@ Both `build` and `render` include this assembly stage. `docs` consumes the exist
 assembly outputs; run `assembly` first after changing geometry or assembly code.
 See [assembly pipeline details](presentation/README.md).
 
+Parts tables use a portable OOMP snapshot. Refresh it from the sibling catalogues
+with `python oomp_bom.py --refresh --projects-root C:/gh`, then rebuild assembly
+outputs. Names, codes, dimensions and GitHub part links are retained together.
+Bearing catalogue links have been verified against their public GitHub pages.
+
+Check screw lengths and the delivered 15 mm recess geometry with:
+
+```powershell
+python -m pytest tests/test_assembly.py tests/test_catalogue_refresh.py -q
+python -m pytest tests/test_bearing_holders.py -k "joining_recesses_fit_12_mm or all_15_mm_saved_meshes" -q
+```
+
+The 9 mm axial joins use 8 mm countersunk screws. The 15 mm joins use 12 mm
+countersunk screws with 1.5 mm recesses; tests inspect head/nut access and the
+remaining seating shoulders in both generated geometry and production meshes.
+
 ## Documentation contract
 
 Root READMEs contain Summary, Details, Parts and Assembly, one example and a link
@@ -46,8 +64,8 @@ where printable geometry exists, and links to folders. Purchased hardware is lab
 explicitly and gets no invented mesh. Existing project instructions are retained in
 `PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
 
-Navigation categories contain README files; terminal records contain README.md and
-oomp_id.txt only. Final selection links go directly to the canonical part folder.
+Navigation categories contain README files; terminal records contain README.md,
+oomp_id.txt and a byte-identical copy of the canonical 3dpr.stl. Final selection links go directly to the canonical part folder.
 The generator refuses to silently remove legacy copied assets: archive those first.
 
 ## Rendering and validation
@@ -75,3 +93,8 @@ independent full clone before expiring old local reflogs or collecting objects.
 Do not claim GitHub server storage is reclaimed simply because its branch changed.
 
 [Refresh record](MAINTENANCE.md)
+
+The established plate bodies and the 90-degree extension use an explicit 5 mm
+corner radius. The newer nested-bearing plate retains its authored 7 mm radius.
+These values prevent a shared-library default change from altering delivered geometry;
+the geometry tests compare representative rebuilt meshes with their published STLs.

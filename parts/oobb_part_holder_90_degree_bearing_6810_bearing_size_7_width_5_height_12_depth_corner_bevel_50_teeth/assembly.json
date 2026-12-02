@@ -16,81 +16,160 @@
       "part": "Printed connected corner halves",
       "quantity": 2,
       "kind": "Print",
-      "purpose": "One of each complementary half"
+      "purpose": "One of each complementary half",
+      "diagram_label": "Printed connected corner halves",
+      "oomp_id": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "oomp_name": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "oomp_code": "",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "hub",
       "part": "Printed hub discs",
       "quantity": 4,
       "kind": "Print",
-      "purpose": "Two outer discs and two gear-facing discs; supplied hub files each contain two copies"
+      "purpose": "Two outer discs and two gear-facing discs; supplied hub files each contain two copies",
+      "diagram_label": "Printed hub discs",
+      "oomp_id": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "oomp_name": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "oomp_code": "",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "gear",
       "part": "Matching 50-tooth backed bevel gears",
       "quantity": 2,
       "kind": "Print",
-      "purpose": "Use examples/corner_6810/components/gear.stl; retained companion oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_12_mm_depth"
+      "purpose": "Use examples/corner_6810/components/gear.stl; retained companion oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_12_mm_depth",
+      "diagram_label": "Matching 50-tooth backed bevel gears",
+      "oomp_id": "oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_12_mm_depth",
+      "oomp_name": "50-tooth backed bevel gear, 12 mm depth",
+      "oomp_code": "",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/examples/corner_6810",
+      "catalogue_details": "Retained backed-tooth companion; use the local corner example mesh, not a replacement from the newer gear family",
+      "source_status": "retained_oomp_identity"
     },
     {
       "key": "bearing",
       "part": "6810 bearing",
       "quantity": 2,
       "kind": "Hardware",
-      "purpose": "One on each perpendicular axis"
+      "purpose": "One on each perpendicular axis",
+      "diagram_label": "6810 bearing",
+      "oomp_id": "hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+      "oomp_name": "6810 bearing",
+      "oomp_code": "7xku1",
+      "github": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+      "catalogue_details": "50 \u00d7 65 \u00d7 7 mm (ID \u00d7 OD \u00d7 width)",
+      "source_status": "github_verified"
     },
     {
       "key": "seam",
-      "part": "M3 \u00d7 25 mm socket-cap screws",
+      "part": "Socket cap screw / M3 / 25 mm / Hex socket / Black",
       "quantity": 3,
       "kind": "Hardware",
-      "purpose": "Connected corner seam"
+      "purpose": "Connected corner seam",
+      "diagram_label": "M3 \u00d7 25 mm socket-cap screws",
+      "oomp_id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+      "oomp_name": "Hardware Screw Socket Cap Hex Head Black M3 Diameter 25 Mm Length",
+      "oomp_code": "32rek",
+      "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+      "catalogue_details": "M3 \u00d7 25 mm; 0.5 mm pitch; 2.5 mm hex key; black finish",
+      "source_status": "local_catalogue"
     },
     {
       "key": "seam_nuts",
-      "part": "M3 hex nuts",
+      "part": "Nut / M3",
       "quantity": 3,
       "kind": "Hardware",
-      "purpose": "Seam pockets"
+      "purpose": "Seam pockets",
+      "diagram_label": "M3 hex nuts",
+      "oomp_id": "hardware_nut_m3",
+      "oomp_name": "Hardware Nut M3",
+      "oomp_code": "3vb5b",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "catalogue_details": "5.5 mm across flats \u00d7 2.4 mm thick; 0.5 mm pitch",
+      "source_status": "local_catalogue"
     },
     {
       "key": "hub_screws",
-      "part": "M3 \u00d7 12 mm countersunk screws",
+      "part": "Countersunk screw / M3 / 12 mm / Hex socket / Black",
       "quantity": 4,
       "kind": "Hardware",
-      "purpose": "Two joins per bearing hub"
+      "purpose": "Two joins per bearing hub",
+      "diagram_label": "M3 \u00d7 12 mm countersunk screws",
+      "oomp_id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "oomp_name": "Hardware Screw Countersunk Hex Head Black M3 Diameter 12 Mm Length",
+      "oomp_code": "1qf1u",
+      "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "catalogue_details": "M3 \u00d7 12 mm; 0.5 mm pitch; 2 mm hex key; black finish",
+      "source_status": "local_catalogue"
     },
     {
       "key": "hub_nuts",
-      "part": "M3 hex nuts",
+      "part": "Nut / M3",
       "quantity": 4,
       "kind": "Hardware",
-      "purpose": "Hub joins"
+      "purpose": "Hub joins",
+      "diagram_label": "M3 hex nuts",
+      "oomp_id": "hardware_nut_m3",
+      "oomp_name": "Hardware Nut M3",
+      "oomp_code": "3vb5b",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "catalogue_details": "5.5 mm across flats \u00d7 2.4 mm thick; 0.5 mm pitch",
+      "source_status": "local_catalogue"
     },
     {
       "key": "gear_screws",
-      "part": "M6 \u00d7 45 mm screws",
+      "part": "Set screw / M6 / 45 mm / Hex head / Full thread",
       "quantity": 8,
       "kind": "Hardware",
-      "purpose": "Four per gear; suggested stack from the existing corner guide"
+      "purpose": "Four per gear; suggested stack from the existing corner guide",
+      "diagram_label": "M6 \u00d7 45 mm screws",
+      "oomp_id": "hardware_set_screw_m6_45_mm_length",
+      "oomp_name": "Hardware Set Screw M6 45 Mm Length",
+      "oomp_code": "5xjvf",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_45_mm_length",
+      "catalogue_details": "M6 \u00d7 45 mm; fully threaded hex-head screw (not a grub screw)",
+      "source_status": "local_catalogue"
     },
     {
       "key": "gear_nuts",
-      "part": "M6 hex nuts",
+      "part": "Nut / M6",
       "quantity": 8,
       "kind": "Hardware",
-      "purpose": "Gear connections"
+      "purpose": "Gear connections",
+      "diagram_label": "M6 hex nuts",
+      "oomp_id": "hardware_nut_m6",
+      "oomp_name": "Hardware Nut M6",
+      "oomp_code": "hcps",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6",
+      "catalogue_details": "10 mm across flats \u00d7 5.2 mm thick; 1 mm pitch",
+      "source_status": "local_catalogue"
     },
     {
       "key": "gear_washers",
-      "part": "M6 washers",
+      "part": "Washer / M6",
       "quantity": 16,
       "kind": "Hardware",
-      "purpose": "One under each gear screw head and nut; check final protrusion"
+      "purpose": "One under each gear screw head and nut; check final protrusion",
+      "diagram_label": "M6 washers",
+      "oomp_id": "hardware_washer_m6",
+      "oomp_name": "Hardware Washer M6",
+      "oomp_code": "11t4h",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m6",
+      "catalogue_details": "6.4 \u00d7 12 \u00d7 1.6 mm (ID \u00d7 OD \u00d7 thickness)",
+      "source_status": "local_catalogue"
     }
   ],
   "notes": [
-    "Corner diagram shows printed parts and bearings. Seam, hub and gear fasteners are listed in the table; see the linked corner guide for their insertion paths and suggested lengths."
+    "Corner diagram shows printed parts and bearings. Seam, hub and gear fasteners are listed in the table; see the linked corner guide for their insertion paths and suggested lengths.",
+    "Use M3 \u00d7 12 mm countersunk screws for the 12 mm hub sandwiches. The transverse seam still uses M3 \u00d7 25 mm socket-cap screws.",
+    "Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub."
   ],
   "steps": [
     "Join each bearing between an outer hub disc and a gear-facing hub disc, with the stand-offs facing the gear.",
@@ -101,9 +180,11 @@
   "sources": {
     "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/3dpr.stl": "22d77d744812ab74936e5cc16c462f3a346252891300e513d1175824b818a0ca",
     "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/working.yaml": "52beaa95a3b64122f40c356f65af4c3069c203c0915a531bab85c745f1d89cf8",
-    "assembly.py": "035f819c8d71b7d4efdad7193de171c907c79e55ac8504671a57199ad7df5ed7",
-    "working_scad.py": "65528aa41ea7fb3d1d996360022460a51b556bf710caaab529374b2c5757434f",
+    "assembly.py": "2cada8e74f58e17f2a6dd68f46617a7305cb67c9f81666f9dbfd580db9463a25",
+    "working_scad.py": "b8c73600d9a74ade8859744a6a49d9c6b4b2eaf452eb53064b16eb9e18fdc5b6",
     "render_parts.py": "6b0311ac356a2dee7c0dadbfe23b5edf02509e8eb47a0767c7157101dc993b03",
+    "oomp_bom.py": "fcfb5ff190e144cf74292ea800829de5541530c3d93e86a4c68a22b6e5945756",
+    "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
     "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
     "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
     "examples/corner_6810/layout.json": "83acd6e23ce04701a211c23bf3479414b7659d9f23bd73a7ec015f045b8e3d48",
@@ -114,6 +195,6 @@
     "examples/corner_6810/components/bearing.stl": "e1dd2295296a65f1e6a0ecf046d46b8e25efcad8e114b274dfe2fcb55a78267d",
     "examples/corner_6810/components/gear.stl": "5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75"
   },
-  "build_key": "0e9d3373ab61362fd76cfb58d20ef2aabb455b27dcbb1ffab64cc332fc2e3d8f",
-  "image_sha256": "e14dbdd6966bcc660bd7cbedb5a78c4703523299cbed2307c083b1fdfdfd16e6"
+  "build_key": "bfa1d4976f0d58bcc873b970e3ce62270d41cba5497b3fd81726862cf585de1b",
+  "image_sha256": "d59c1dfbaa184775a928705c64d77752d93a4427223506d8b1b9806cd9f8469f"
 }

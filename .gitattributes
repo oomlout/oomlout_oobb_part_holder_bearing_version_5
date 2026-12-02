@@ -19,3 +19,9 @@
 *.json whitespace=cr-at-eol
 *.yaml whitespace=cr-at-eol
 /examples/** whitespace=cr-at-eol
+
+# Preserve standalone viewer and print-project bytes.
+*.3mf binary
+*.pdf binary
+**/assembly_instructions.html binary
+*.stl binary

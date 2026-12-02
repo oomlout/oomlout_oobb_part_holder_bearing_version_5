@@ -1,8 +1,8 @@
-key,part,quantity,kind,purpose
-hub,Printed hub pieces,2,Print,Print all hub pieces in 3dpr.stl once; preserve complementary faces
-bearing,6705 bearing — 25 × 32 × 4 mm,1,Hardware,Bore × outside diameter × width
-motor,servo standard 01 motor / mating shaft,1,Interface,Use the specified shaft interface; motor and mounting hardware are not shown
-inserts,M3 threaded inserts,2,Interface,CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit
-insert_screws,M3 insert mounting screws,2,Interface,Length depends on the mating component and selected insert; do not bottom out
-servo_center,M2.5 servo retaining screw,1,Interface,Match the servo thread and required engagement; length is servo-specific
-horn_screws,M2 self-tapping horn screws,2,Interface,At y = ±7.375 mm; choose length for the actual horn and hub
+key,part,quantity,kind,purpose,diagram_label,oomp_id,oomp_name,oomp_code,github,catalogue_details,source_status
+hub,Printed hub pieces,2,Print,Print all hub pieces in 3dpr.stl once; preserve complementary faces,Printed hub pieces,oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws,Oobb Part Holder Bearing 6705 Bearing Size 3 Width 3 Height 12 Depth Motor Servo Standard 01 Horn Adapter Screws,24bba,https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws,Component of the linked holder print layout,local_project
+bearing,6705 bearing,1,Hardware,Bore × outside diameter × width,6705 bearing — 25 × 32 × 4 mm,hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth,6705 bearing,37c41,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth,25 × 32 × 4 mm (ID × OD × width),github_verified
+motor,servo standard 01 motor / mating shaft,1,Interface,Use the specified shaft interface; motor and mounting hardware are not shown,servo standard 01 motor / mating shaft,,,,,,application_specific
+inserts,M3 threaded inserts,2,Interface,CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit,M3 threaded inserts,,,,,,application_specific
+insert_screws,M3 insert mounting screws,2,Interface,Length depends on the mating component and selected insert; do not bottom out,M3 insert mounting screws,,,,,,application_specific
+servo_center,M2.5 servo retaining screw,1,Interface,Match the servo thread and required engagement; length is servo-specific,M2.5 servo retaining screw,,,,,,application_specific
+horn_screws,M2 self-tapping horn screws,2,Interface,At y = ±7.375 mm; choose length for the actual horn and hub,M2 self-tapping horn screws,,,,,,application_specific

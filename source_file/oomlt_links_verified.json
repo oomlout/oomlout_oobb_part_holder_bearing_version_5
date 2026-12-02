@@ -1,0 +1,102 @@
+{
+  "6jee9": {
+    "id": "hardware_bearing_600_series_606_size_6_mm_id_17_mm_od_6_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "hcps": {
+    "id": "hardware_nut_m6",
+    "status": 200,
+    "identity_present": true
+  },
+  "1qf1u": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "3vb5b": {
+    "id": "hardware_nut_m3",
+    "status": 200,
+    "identity_present": true
+  },
+  "4y780": {
+    "id": "hardware_bearing_6700_series_6704_size_20_mm_id_27_mm_od_4_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "32rek": {
+    "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "93f5s": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "4x6wf": {
+    "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_30_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "4ggc6": {
+    "id": "hardware_washer_m3",
+    "status": 200,
+    "identity_present": true
+  },
+  "7xku1": {
+    "id": "hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "5xjvf": {
+    "id": "hardware_set_screw_m6_45_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "11t4h": {
+    "id": "hardware_washer_m6",
+    "status": 200,
+    "identity_present": true
+  },
+  "1esdl": {
+    "id": "hardware_bearing_600_series_608_size_8_mm_id_22_mm_od_7_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "2ir94": {
+    "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_10_mm_length",
+    "status": 200,
+    "identity_present": true
+  },
+  "37c41": {
+    "id": "hardware_bearing_6700_series_6705_size_25_mm_id_32_mm_od_4_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "437fn": {
+    "id": "hardware_bearing_6700_series_6709_size_45_mm_id_55_mm_od_6_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "e6lr": {
+    "id": "hardware_bearing_6800_series_6803_size_17_mm_id_26_mm_od_5_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "1ky92": {
+    "id": "hardware_bearing_6800_series_6804_size_20_mm_id_32_mm_od_7_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "8lr6b": {
+    "id": "hardware_bearing_6800_series_6808_size_40_mm_id_52_mm_od_7_mm_depth",
+    "status": 200,
+    "identity_present": true
+  },
+  "eewz": {
+    "id": "mechanical_coupler_flange_name_5_mm_bore",
+    "status": 200,
+    "identity_present": true
+  }
+}

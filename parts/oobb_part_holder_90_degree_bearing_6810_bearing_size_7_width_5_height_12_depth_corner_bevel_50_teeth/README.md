@@ -7,9 +7,9 @@ AI-generated images and instructions. Errors possible.
 
 Parametric bearing holders with bearing-size, holder-style and mounting variants.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -179,39 +179,85 @@ width: 7
 
 Quantities for one complete printed holder/adapter, plus its listed interface. Installation fasteners are application-specific.
 
-| Part | Quantity | Type | Use |
+| Part | Quantity | OOMP code | Details / use |
 | --- | ---: | --- | --- |
-| Printed connected corner halves | 2 | Print | One of each complementary half |
-| Printed hub discs | 4 | Print | Two outer discs and two gear-facing discs; supplied hub files each contain two copies |
-| Matching 50-tooth backed bevel gears | 2 | Print | Use examples/corner_6810/components/gear.stl; retained companion oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_12_mm_depth |
-| 6810 bearing | 2 | Hardware | One on each perpendicular axis |
-| M3 × 25 mm socket-cap screws | 3 | Hardware | Connected corner seam |
-| M3 hex nuts | 3 | Hardware | Seam pockets |
-| M3 × 12 mm countersunk screws | 4 | Hardware | Two joins per bearing hub |
-| M3 hex nuts | 4 | Hardware | Hub joins |
-| M6 × 45 mm screws | 8 | Hardware | Four per gear; suggested stack from the existing corner guide |
-| M6 hex nuts | 8 | Hardware | Gear connections |
-| M6 washers | 16 | Hardware | One under each gear screw head and nut; check final protrusion |
+| [Printed connected corner halves](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth) | 2 | Retained record | Print. Component of the linked holder print layout. One of each complementary half |
+| [Printed hub discs](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth) | 4 | Retained record | Print. Component of the linked holder print layout. Two outer discs and two gear-facing discs; supplied hub files each contain two copies |
+| [Matching 50-tooth backed bevel gears](https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/examples/corner_6810) | 2 | Retained record | Print. Retained backed-tooth companion; use the local corner example mesh, not a replacement from the newer gear family. Use examples/corner_6810/components/gear.stl; retained companion oobb_part_gear_big_scale_5_diameter_50_teeth_bevel_style_12_mm_depth |
+| [6810 bearing](https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6800_series_6810_size_50_mm_id_65_mm_od_7_mm_depth) | 2 | 7xku1 | Hardware. 50 × 65 × 7 mm (ID × OD × width). One on each perpendicular axis |
+| [Socket cap screw / M3 / 25 mm / Hex socket / Black](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length) | 3 | 32rek | Hardware. M3 × 25 mm; 0.5 mm pitch; 2.5 mm hex key; black finish. Connected corner seam |
+| [Nut / M3](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | 3 | 3vb5b | Hardware. 5.5 mm across flats × 2.4 mm thick; 0.5 mm pitch. Seam pockets |
+| [Countersunk screw / M3 / 12 mm / Hex socket / Black](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length) | 4 | 1qf1u | Hardware. M3 × 12 mm; 0.5 mm pitch; 2 mm hex key; black finish. Two joins per bearing hub |
+| [Nut / M3](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) | 4 | 3vb5b | Hardware. 5.5 mm across flats × 2.4 mm thick; 0.5 mm pitch. Hub joins |
+| [Set screw / M6 / 45 mm / Hex head / Full thread](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_45_mm_length) | 8 | 5xjvf | Hardware. M6 × 45 mm; fully threaded hex-head screw (not a grub screw). Four per gear; suggested stack from the existing corner guide |
+| [Nut / M6](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) | 8 | hcps | Hardware. 10 mm across flats × 5.2 mm thick; 1 mm pitch. Gear connections |
+| [Washer / M6](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_washer_m6) | 16 | 11t4h | Hardware. 6.4 × 12 × 1.6 mm (ID × OD × thickness). One under each gear screw head and nut; check final protrusion |
+
+OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](assembly.json) · [CSV parts list](assembly_parts.csv)
 
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | 6810 corner: Frame halves | 2 | Print both corner halves with saddle openings upward. |
+| 2 | 6810 corner: Hub discs | 4 | Use the supplied orientation. Support the gear-facing hub lip locally. |
+| 3 | 6810 corner: two bevel gears | 2 | Print two retained companion gears with their flat backs on the bed. |
+
+[Plate details (YAML)](plates.yaml)
+
 ## Assembly
 
-![AI-generated assembled and exploded CAD diagram](assembly.png)
+[Open hosted assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/assembly/assembly_instructions.html) · [Download PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html)
 
 
 
-1. Join each bearing between an outer hub disc and a gear-facing hub disc, with the stand-offs facing the gear.
+![Assembled and exploded CAD diagram](assembly.png)
 
-2. Capture both bearing/hub units between the connected corner halves; fit the three seam screws and nuts.
 
-3. Bolt on the matching gears, rotate the second hub and gear together to mesh, and check free movement.
+
+1. **Fit one outer hub disc into each bearing.**
+
+
+
+   [![CAD assembly step 1](assembly/thumbnails/step_01.png)](assembly/cards/step_01.png)
+
+
+
+2. **Add the gear-facing hub discs and join each hub with two countersunk screws and nuts.**
+
+
+
+   [![CAD assembly step 2](assembly/thumbnails/step_02.png)](assembly/cards/step_02.png)
+
+
+
+3. **Capture both bearing units between the corner halves; fit the seam screws and nuts.**
+
+
+
+   [![CAD assembly step 3](assembly/thumbnails/step_03.png)](assembly/cards/step_03.png)
+
+
+
+4. **Bolt the matching bevel gears to their stand-offs. Mesh them and check free movement.**
+
+
+
+   [![CAD assembly step 4](assembly/thumbnails/step_04.png)](assembly/cards/step_04.png)
 
 
 
 Corner diagram shows printed parts and bearings. Seam, hub and gear fasteners are listed in the table; see the linked corner guide for their insertion paths and suggested lengths.
 
+Use M3 × 12 mm countersunk screws for the 12 mm hub sandwiches. The transverse seam still uses M3 × 25 mm socket-cap screws.
 
+Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub.
 
 [Variant assembly notes](../../examples/corner_6810/README.md)
 <!-- oobb-presentation:end -->

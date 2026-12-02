@@ -17,11 +17,13 @@ import numpy as np
 import trimesh
 
 import catalogue
+import oomp_bom
 from render_parts import find_blender, font, sha, valid_png, write_json
 
 ROOT = Path(__file__).resolve().parent
 WORKER = ROOT / 'presentation/scripts/render_assembly.py'
 COLOURS = {'frame': '#00b1b7', 'hub': '#121212', 'gear': '#121212',
+           'carrier': '#202020',
            'bearing': '#a8b2bb', 'screw': '#8b969f', 'nut': '#8b969f', 'insert': '#bd944a'}
 
 
@@ -46,6 +48,8 @@ def restore_print_mesh(source, detail):
     gap = max(14, detail['width'] * 4)
     radius = oobb.gv(f"holder_bearing_{detail['bearing_size']}_relief_id", '3dpr')
     centers = cad.get_bearing_centers(**detail)
+    nested = detail.get('nested_bearings', [])
+    stage_limits = [oomp_bom.bearing(size)['dimensions']['outside']/2 for size in nested]
     pieces = []
     original = trimesh.load_mesh(source)
     for mesh in original.split(only_watertight=False):
@@ -56,6 +60,10 @@ def restore_print_mesh(source, detail):
         is_hub = any(np.max(np.linalg.norm(mesh.vertices[:, :2] - [x, y], axis=1)) < radius + .15
                      for x, y in centers)
         role = 'hub' if is_hub else 'frame'
+        if is_hub and nested:
+            extent = np.max(np.linalg.norm(mesh.vertices[:, :2], axis=1))
+            if extent > stage_limits[-1]:
+                role = 'carrier'
         shift = gap if upper else -gap
         if not detail.get('split', True):
             shift = gap  # one-piece hub slides into the bearing from above
@@ -66,13 +74,16 @@ def restore_print_mesh(source, detail):
 
 
 def nominal_bearing(detail):
-    import oobb
-    size = detail['bearing_size']
-    if 'bearing_inner_diameter' in detail:
-        return [detail['bearing_inner_diameter'], detail['bearing_outer_diameter'], detail['bearing_depth']]
-    return [2 * oobb.gv(f'bearing_{size}_id', 'true'),
-            2 * oobb.gv(f'bearing_{size}_od', 'true'),
-            7 if str(size) == '6810' else oobb.gv(f'bearing_{size}_depth', 'true')]
+    dimensions = oomp_bom.bearing(detail['bearing_size'])['dimensions']
+    return [dimensions[k] for k in ('bore','outside','width')]
+
+
+def joining_screw_length(depth, socket=False):
+    if depth == 15:
+        return 12
+    if depth == 9:
+        return 8
+    return 10 if socket and depth == 12 else depth
 
 
 def ring(inner, outer, height, sections=64):
@@ -81,13 +92,16 @@ def ring(inner, outer, height, sections=64):
 
 def screw_mesh(length, socket=False):
     # Simplified unthreaded M3 outline, with the top face at z=0.
-    head_depth = 3 if socket else 1.7
+    record_length = length-3 if socket else length
+    dims = oomp_bom.load()[oomp_bom.screw_id(record_length, 'socket_cap' if socket else 'countersunk')]['dimensions']
+    head_depth = dims['head_height_mm']
+    head_radius = dims['head_diameter_mm']/2
     shaft = transform(trimesh.creation.cylinder(radius=1.5, height=length-head_depth, sections=24),
                       (0, 0, -(length+head_depth)/2))
     if socket:
-        head = transform(trimesh.creation.cylinder(radius=2.75, height=head_depth, sections=32), (0, 0, -head_depth/2))
+        head = transform(trimesh.creation.cylinder(radius=head_radius, height=head_depth, sections=32), (0, 0, -head_depth/2))
     else:
-        head = trimesh.creation.revolve([[0, -head_depth], [1.5, -head_depth], [2.85, 0], [0, 0]], sections=32)
+        head = trimesh.creation.revolve([[0, -head_depth], [1.5, -head_depth], [head_radius, 0], [0, 0]], sections=32)
     return trimesh.util.concatenate([shaft, head])
 
 
@@ -97,6 +111,7 @@ def inventory(part, folder, root=ROOT):
     d = dict(part['oobb_details'], mode='3dpr')
     rows, objects, notes, dependencies = [], [], [], [folder/'3dpr.stl', folder/'working.yaml',
         root/'assembly.py', root/'working_scad.py', root/'render_parts.py',
+        root/'oomp_bom.py', root/'source_file/assembly_oomp.json',
         root/'presentation/scripts/render_assembly.py', root/'presentation/scripts/render_catalogue.py']
 
     def row(key, name, qty, kind, purpose):
@@ -111,10 +126,7 @@ def inventory(part, folder, root=ROOT):
         for j in items:
             socket = j.get('inner_joining', False) and d.get('inner_joining_head') == 'socket_cap'
             face = -1 if j.get('screw_face', 0) == 180 else 1
-            length = 12 if depth == 15 else (10 if depth == 9 else depth)
-            # Socket lengths exclude the head; the recess here occupies 3 mm.
-            if socket:
-                length = 10 if depth == 12 else length
+            length = joining_screw_length(depth, socket)
             counts[(length, socket)] += 1
             top = 6 if depth == 15 else depth/2
             mesh = screw_mesh(length + (3 if socket else 0), socket)
@@ -126,7 +138,7 @@ def inventory(part, folder, root=ROOT):
         for (length, socket), count in counts.items():
             row(f'{prefix}_{length}_{socket}', f'M3 × {length:g} mm {"socket-cap" if socket else "countersunk"} screws', count, 'Hardware', 'Join printed halves; follow the alternating head/nut faces')
         row(prefix+'_nuts', 'M3 hex nuts', len(items), 'Hardware', 'Opposite-face joining pockets')
-        if depth == 9 or any(socket for _, socket in counts):
+        if any(socket for _, socket in counts):
             notes.append('Joining screw length is a nominal stock selection; check protrusion against the recessed head and nut stack before tightening.')
 
     size = str(d['bearing_size'])
@@ -162,13 +174,14 @@ def inventory(part, folder, root=ROOT):
         row('bearing', f'{size} bearing', 2, 'Hardware', 'One on each perpendicular axis')
         row('seam', 'M3 × 25 mm socket-cap screws', 3, 'Hardware', 'Connected corner seam')
         row('seam_nuts', 'M3 hex nuts', 3, 'Hardware', 'Seam pockets')
-        row('hub_screws', f"M3 × {10 if size == '6704' else 12} mm countersunk screws", 4, 'Hardware', 'Two joins per bearing hub')
+        row('hub_screws', f"M3 × {joining_screw_length(d['depth'])} mm countersunk screws", 4, 'Hardware', 'Two joins per bearing hub')
         row('hub_nuts', 'M3 hex nuts' + (' — 2.4 mm thick' if size == '6704' else ''), 4, 'Hardware', 'Hub joins')
         thread, length = ('M3', 30) if size == '6704' else ('M6', 45)
         row('gear_screws', f'{thread} × {length} mm screws', 8, 'Hardware', 'Four per gear; suggested stack from the existing corner guide')
         row('gear_nuts', f'{thread} hex nuts', 8, 'Hardware', 'Gear connections')
         row('gear_washers', f'{thread} washers', 16, 'Hardware', 'One under each gear screw head and nut; check final protrusion')
         notes.append('Corner diagram shows printed parts and bearings. Seam, hub and gear fasteners are listed in the table; see the linked corner guide for their insertion paths and suggested lengths.')
+        notes.append(f"Use M3 × {joining_screw_length(d['depth'])} mm countersunk screws for the {d['depth']} mm hub sandwiches. The transverse seam still uses M3 × 25 mm socket-cap screws.")
         steps = ['Join each bearing between an outer hub disc and a gear-facing hub disc, with the stand-offs facing the gear.',
                  'Capture both bearing/hub units between the connected corner halves; fit the three seam screws and nuts.',
                  'Bolt on the matching gears, rotate the second hub and gear together to mesh, and check free movement.']
@@ -181,12 +194,20 @@ def inventory(part, folder, root=ROOT):
         for mesh, role, shift in pieces:
             obj(mesh, role, shift)
         row('frame', 'Printed frame halves', counts['frame'], 'Print', 'Print all frame pieces in 3dpr.stl once')
+        nested = d.get('nested_bearings', [])
+        if nested:
+            dependencies.append(root/'nested_bearings.py')
+            row('carrier', 'Printed carrier halves', counts['carrier'], 'Print', 'One complementary pair between each adjacent pair of bearings')
         row('hub', 'Printed hub pieces', counts['hub'], 'Print', 'Print all hub pieces in 3dpr.stl once; preserve complementary faces')
         dims = nominal_bearing(d)
         centers = cad.get_bearing_centers(**d)
         for x, y in centers:
             obj(transform(ring(dims[0]/2, dims[1]/2, dims[2]), (x, y, 0)), 'bearing', [0, 0, 0])
         row('bearing', f"{size} bearing — {' × '.join(f'{v:g}' for v in dims)} mm", len(centers), 'Hardware', 'Bore × outside diameter × width')
+        for index, inner_size in enumerate(nested, 1):
+            bore, outside, width = nominal_bearing(dict(bearing_size=inner_size))
+            obj(ring(bore/2, outside/2, width), 'bearing', [0, 0, 0])
+            row('bearing_'+inner_size, f'{inner_size} bearing — {bore:g} × {outside:g} × {width:g} mm', 1, 'Hardware', 'Seat inside the matching rotating carrier')
         joining = list(layout['joining'])
         if d.get('holder_type') == 'holder_90_degree':
             for i in range(d['width']-1):
@@ -198,8 +219,9 @@ def inventory(part, folder, root=ROOT):
         for thread, count in Counter(n['radius_name'] for n in layout['nuts']).items():
             row('embedded_'+thread, thread.upper()+' hex nuts', count, 'Hardware', 'Captive mounting pockets at the split; additional to joining nuts')
         for n in layout['nuts']:
-            dia = int(n['radius_name'][1:]); h = 2.4 if dia == 3 else 5
-            obj(transform(ring(dia/2, 3.175 if dia == 3 else 5.774, h, 6), (n['x'], n['y'], d.get('split_z', 0))), 'nut', [0, 0, 0])
+            dia = int(n['radius_name'][1:])
+            nut_dims = oomp_bom.load()['hardware_nut_'+n['radius_name']]['dimensions']
+            obj(transform(ring(dia/2, nut_dims['across_flats_mm']/math.sqrt(3), nut_dims['height_mm'], 6), (n['x'], n['y'], d.get('split_z', 0))), 'nut', [0, 0, 0])
         if d.get('inside') == 'flange_coupler':
             row('coupler', '5 mm bore metal flange coupler', 1, 'Interface', '22 mm flange, four M3 holes on a 16 mm bolt circle; fits outside the hub')
             row('coupler_nuts', 'M3 hex nuts', d['coupler_mount_count'], 'Hardware', 'Load the four split-face coupler pockets before closing')
@@ -222,8 +244,31 @@ def inventory(part, folder, root=ROOT):
                 row('shaft_retention', 'M6 shaft / axle with hub retainers', len(centers), 'Interface', 'Required to retain the unjoined hub pieces; select length and retainers for the application')
         if d['depth'] == 15:
             notes.append('M3 × 12 mm countersunk joins sit 1.5 mm below each outside face of the 15 mm holder.')
+        elif d['depth'] == 9:
+            notes.append('Use M3 × 8 mm countersunk screws for all frame and hub joins. Seat the heads in the existing countersinks and the M3 nuts fully in their opposite-face pockets; the screw tips stop 1 mm short of the opposite outer face.')
         notes.append('Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly.')
-        if d.get('split', True):
+        if nested:
+            stages = [size, *nested]
+            steps_grid = Counter(h['radius_name'].upper() for h in layout['holes'] if h['region'] == 'inside')
+            grid_counts = ' and '.join(f'{count} {thread}' for thread, count in sorted(steps_grid.items(), reverse=True))
+            if grid_counts:
+                notes.append(f"The rotating pieces provide {grid_counts} through-holes on the OOBB grid, plus the central M6 axle hole. Use the countersunk and hexagonal recesses for the sandwich screws.")
+            steps = ["Print one complete layout. Lay the lower frame, carrier and hub pieces flat with the bearing pockets facing up.",
+                     f"Seat the {size} in the frame. Fit the largest carrier through its bore."]
+            for index, inner_size in enumerate(nested, 1):
+                member = 'centre hub' if index == len(stages)-1 else 'next carrier'
+                steps.append(f"Seat the {inner_size} in the carrier and fit the {member} through its bore.")
+            steps += [f"Close each matching pair. Fit four M3 × {joining_screw_length(d['depth'])} mm screws in the frame and two in each carrier and hub. Fit an M3 nut opposite each head.",
+                      "Hold the frame and turn the carrier. Then hold the carrier and turn the centre hub to check independent rotation before mounting."]
+            # Fan out the coaxial subassemblies horizontally in the camera
+            # plane. Each bearing stays with the member holding its outer race.
+            radii = [oomp_bom.bearing(s)['dimensions']['outside']/2 for s in stages]
+            offsets = np.cumsum([0, *[2*r + 14 for r in radii]])
+            for item in objects:
+                extent = np.linalg.norm(item['mesh'].vertices[:, :2], axis=1).max()
+                stage = sum(extent < r - 0.15 for r in radii)
+                item['explode'][:2] = [0.812 * offsets[stage], 0.584 * offsets[stage]]
+        elif d.get('split', True):
             steps = ['Print one complete 3dpr.stl layout. Keep the complementary frame and hub pieces in their matching orientation.',
                      'Load any captive nuts, coupler nuts or inserts while their pockets are accessible. Seat each bearing between its matching hub and frame pieces.',
                      'Close the complementary pieces and fit the listed joining screws and nuts, following the alternating head and nut recesses.',
@@ -233,6 +278,8 @@ def inventory(part, folder, root=ROOT):
                      'Slide the adapter into the bearing from the open end. Fit the matching motor shaft and interface hardware.',
                      'Retain the outer bearing in a separate support and check that the adapter rotates freely.']
         guide = 'PROJECT_GUIDE.md'
+    oomp_bom.enrich(rows, part)
+    notes.append('Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub.')
     manifest = dict(schema=1, id=part['id'], title=f"{size} bearing holder · {d['width']} × {d['height']} · {d['depth']} mm",
                     variant=(d.get('extra') or 'standard M6 centre').replace('_', ' '),
                     roles=sorted({o['role'] for o in objects}),
@@ -244,12 +291,22 @@ def inventory(part, folder, root=ROOT):
 
 def markdown(manifest, folder, destination):
     rel = catalogue.relative
-    parts = [manifest['scope'], '', '| Part | Quantity | Type | Use |', '| --- | ---: | --- | --- |']
-    for r in manifest['bom']:
-        parts.append('| '+' | '.join(catalogue.safe_text(r[k]) for k in ('part','quantity','kind','purpose'))+' |')
+    parts = [manifest['scope'], '', '| Part | Quantity | OOMP code | Details / use |', '| --- | ---: | --- | --- |']
+    specified = [r for r in manifest['bom'] if r['github']]
+    for r in specified:
+        name = f"[{catalogue.safe_text(r['part'])}]({r['github']})"
+        code = r['oomp_code'] or 'Retained record'
+        details = catalogue.safe_text(f"{r['kind']}. {r['catalogue_details']}. {r['purpose']}")
+        parts.append(f"| {name} | {r['quantity']} | {code} | {details} |")
+    unresolved = [r for r in manifest['bom'] if not r['github']]
+    if unresolved:
+        parts += ['', '**Application-specific interface items**', '', 'These quantities remain part of the assembly, but no exact OOMP item is selected because the motor model, insert specification or mating stack is not fixed:', '']
+        for r in unresolved:
+            parts.append(f"- {r['quantity']} × {r['part']}: {r['purpose']}.")
+    parts += ['', 'OOMP codes, names and dimensions are retained from the linked records.']
     parts += ['', f'[Machine-readable parts list]({rel(folder/"assembly.json", destination)}) · [CSV parts list]({rel(folder/"assembly_parts.csv", destination)})']
-    assembly = [f'![AI-generated assembled and exploded CAD diagram]({rel(folder/"assembly.png", destination)})', '',
-                *[f'{i}. {step}' for i, step in enumerate(manifest['steps'], 1)], '', *manifest['notes'], '',
+    assembly = [f'![AI-generated assembled and exploded CAD diagram]({rel(folder/"assembly.png", destination)})',
+                *[f'{i}. {step}' for i, step in enumerate(manifest['steps'], 1)], *manifest['notes'],
                 f'[Variant assembly notes]({rel(folder.parent.parent/manifest["guide"], destination)})']
     return '\n'.join(parts), '\n\n'.join(assembly)
 
@@ -264,9 +321,12 @@ def publish_sheet(manifest, directory, target):
         with Image.open(directory/(view+'.png')) as raw:
             raw = raw.convert('RGBA')
             canvas.paste(raw, (25+900*i, 100), raw)
-        draw.text((45+900*i, 92), 'Assembled' if i == 0 else 'Exploded along assembly axes', font=font(27), fill='#243a3b')
+        exploded_label = 'Exploded by bearing stage' if 'carrier' in manifest['roles'] else 'Exploded along assembly axes'
+        draw.text((45+900*i, 92), 'Assembled' if i == 0 else exploded_label, font=font(27), fill='#243a3b')
     # The key uses the same functional colours in both views.
     keys = [('frame','Printed frame'), ('hub','Rotating hub'), ('bearing','Bearing'), ('screw','Screws / nuts')]
+    if 'carrier' in manifest['roles']:
+        keys.insert(1, ('carrier', 'Rotating carrier'))
     if any(r['key']=='gear' for r in manifest['bom']):
         keys.append(('gear','Companion gears'))
     keys = [(role, label) for role, label in keys if role in manifest['roles'] or (role == 'screw' and 'nut' in manifest['roles'])]
@@ -276,7 +336,7 @@ def publish_sheet(manifest, directory, target):
         draw.text((x+34, 978), label, font=font(24), fill='#243a3b')
     hardware = [r for r in manifest['bom'] if r['kind'] == 'Hardware']
     import textwrap
-    summary = ' · '.join(f"{r['quantity']} × {r['part']}" for r in hardware)
+    summary = ' · '.join(f"{r['quantity']} × {r['diagram_label']}" for r in hardware)
     for i, line in enumerate(textwrap.wrap(summary, width=132)[:3]):
         draw.text((45, 1030+i*29), line, font=font(23), fill='#3b4b4b')
     detail = 'Corner fasteners are listed, not shown.' if 'gear' in manifest['roles'] else 'Simplified hardware; see the parts table for interface and installation items.'
@@ -327,7 +387,7 @@ def build(part_filter='', force=False, root=ROOT):
         manifest['image_sha256'] = sha(folder/'assembly.png')
         write_json(folder/'assembly.json', manifest)
         with (folder/'assembly_parts.csv').open('w', encoding='utf-8', newline='') as stream:
-            writer = csv.DictWriter(stream, fieldnames=['key','part','quantity','kind','purpose'])
+            writer = csv.DictWriter(stream, fieldnames=list(manifest['bom'][0]))
             writer.writeheader(); writer.writerows(manifest['bom'])
     print(f'Assembly diagrams ready: {len(selected)} holders ({len(pending)} refreshed)', flush=True)
 

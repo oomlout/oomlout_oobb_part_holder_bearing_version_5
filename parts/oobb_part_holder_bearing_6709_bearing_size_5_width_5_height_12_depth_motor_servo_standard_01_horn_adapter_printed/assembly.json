@@ -17,74 +17,145 @@
       "part": "Printed frame halves",
       "quantity": 2,
       "kind": "Print",
-      "purpose": "Print all frame pieces in 3dpr.stl once"
+      "purpose": "Print all frame pieces in 3dpr.stl once",
+      "diagram_label": "Printed frame halves",
+      "oomp_id": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+      "oomp_name": "Oobb Part Holder Bearing 6709 Bearing Size 5 Width 5 Height 12 Depth Motor Servo Standard 01 Horn Adapter Printed",
+      "oomp_code": "2goi2",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "hub",
       "part": "Printed hub pieces",
       "quantity": 2,
       "kind": "Print",
-      "purpose": "Print all hub pieces in 3dpr.stl once; preserve complementary faces"
+      "purpose": "Print all hub pieces in 3dpr.stl once; preserve complementary faces",
+      "diagram_label": "Printed hub pieces",
+      "oomp_id": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+      "oomp_name": "Oobb Part Holder Bearing 6709 Bearing Size 5 Width 5 Height 12 Depth Motor Servo Standard 01 Horn Adapter Printed",
+      "oomp_code": "2goi2",
+      "github": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+      "catalogue_details": "Component of the linked holder print layout",
+      "source_status": "local_project"
     },
     {
       "key": "bearing",
-      "part": "6709 bearing \u2014 45 \u00d7 55 \u00d7 6 mm",
+      "part": "6709 bearing",
       "quantity": 1,
       "kind": "Hardware",
-      "purpose": "Bore \u00d7 outside diameter \u00d7 width"
+      "purpose": "Bore \u00d7 outside diameter \u00d7 width",
+      "diagram_label": "6709 bearing \u2014 45 \u00d7 55 \u00d7 6 mm",
+      "oomp_id": "hardware_bearing_6700_series_6709_size_45_mm_id_55_mm_od_6_mm_depth",
+      "oomp_name": "6709 bearing",
+      "oomp_code": "437fn",
+      "github": "https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_6700_series_6709_size_45_mm_id_55_mm_od_6_mm_depth",
+      "catalogue_details": "45 \u00d7 55 \u00d7 6 mm (ID \u00d7 OD \u00d7 width)",
+      "source_status": "github_verified"
     },
     {
       "key": "joining_12_False",
-      "part": "M3 \u00d7 12 mm countersunk screws",
+      "part": "Countersunk screw / M3 / 12 mm / Hex socket / Black",
       "quantity": 6,
       "kind": "Hardware",
-      "purpose": "Join printed halves; follow the alternating head/nut faces"
+      "purpose": "Join printed halves; follow the alternating head/nut faces",
+      "diagram_label": "M3 \u00d7 12 mm countersunk screws",
+      "oomp_id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "oomp_name": "Hardware Screw Countersunk Hex Head Black M3 Diameter 12 Mm Length",
+      "oomp_code": "1qf1u",
+      "github": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "catalogue_details": "M3 \u00d7 12 mm; 0.5 mm pitch; 2 mm hex key; black finish",
+      "source_status": "local_catalogue"
     },
     {
       "key": "joining_nuts",
-      "part": "M3 hex nuts",
+      "part": "Nut / M3",
       "quantity": 6,
       "kind": "Hardware",
-      "purpose": "Opposite-face joining pockets"
+      "purpose": "Opposite-face joining pockets",
+      "diagram_label": "M3 hex nuts",
+      "oomp_id": "hardware_nut_m3",
+      "oomp_name": "Hardware Nut M3",
+      "oomp_code": "3vb5b",
+      "github": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "catalogue_details": "5.5 mm across flats \u00d7 2.4 mm thick; 0.5 mm pitch",
+      "source_status": "local_catalogue"
     },
     {
       "key": "motor",
       "part": "servo standard 01 motor / mating shaft",
       "quantity": 1,
       "kind": "Interface",
-      "purpose": "Use the specified shaft interface; motor and mounting hardware are not shown"
+      "purpose": "Use the specified shaft interface; motor and mounting hardware are not shown",
+      "diagram_label": "servo standard 01 motor / mating shaft",
+      "oomp_id": "",
+      "oomp_name": "",
+      "oomp_code": "",
+      "github": "",
+      "catalogue_details": "",
+      "source_status": "application_specific"
     },
     {
       "key": "inserts",
       "part": "M3 threaded inserts",
       "quantity": 2,
       "kind": "Interface",
-      "purpose": "CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit"
+      "purpose": "CAD insert pockets: 4 mm diameter; choose compatible insert depth and fit",
+      "diagram_label": "M3 threaded inserts",
+      "oomp_id": "",
+      "oomp_name": "",
+      "oomp_code": "",
+      "github": "",
+      "catalogue_details": "",
+      "source_status": "application_specific"
     },
     {
       "key": "insert_screws",
       "part": "M3 insert mounting screws",
       "quantity": 2,
       "kind": "Interface",
-      "purpose": "Length depends on the mating component and selected insert; do not bottom out"
+      "purpose": "Length depends on the mating component and selected insert; do not bottom out",
+      "diagram_label": "M3 insert mounting screws",
+      "oomp_id": "",
+      "oomp_name": "",
+      "oomp_code": "",
+      "github": "",
+      "catalogue_details": "",
+      "source_status": "application_specific"
     },
     {
       "key": "servo_center",
       "part": "M2.5 servo retaining screw",
       "quantity": 1,
       "kind": "Interface",
-      "purpose": "Match the servo thread and required engagement; length is servo-specific"
+      "purpose": "Match the servo thread and required engagement; length is servo-specific",
+      "diagram_label": "M2.5 servo retaining screw",
+      "oomp_id": "",
+      "oomp_name": "",
+      "oomp_code": "",
+      "github": "",
+      "catalogue_details": "",
+      "source_status": "application_specific"
     },
     {
       "key": "horn_screws",
       "part": "M2 self-tapping horn screws",
       "quantity": 2,
       "kind": "Interface",
-      "purpose": "At y = \u00b17.375 mm; choose length for the actual horn and hub"
+      "purpose": "At y = \u00b17.375 mm; choose length for the actual horn and hub",
+      "diagram_label": "M2 self-tapping horn screws",
+      "oomp_id": "",
+      "oomp_name": "",
+      "oomp_code": "",
+      "github": "",
+      "catalogue_details": "",
+      "source_status": "application_specific"
     }
   ],
   "notes": [
-    "Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly."
+    "Bearing rings and fasteners are simplified nominal illustrations; threads, drive sockets, inserts and motor/interface hardware are omitted. Installation bolts depend on the surrounding assembly.",
+    "Bearing details come from the OOMP bearing catalogue; the linked records were verified on GitHub."
   ],
   "steps": [
     "Print one complete 3dpr.stl layout. Keep the complementary frame and hub pieces in their matching orientation.",
@@ -96,12 +167,14 @@
   "sources": {
     "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl": "568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173",
     "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/working.yaml": "f2eee5a1efd48c7289c62cc5b23052456286525ff63ff35d42ea6ad462183d1a",
-    "assembly.py": "035f819c8d71b7d4efdad7193de171c907c79e55ac8504671a57199ad7df5ed7",
-    "working_scad.py": "65528aa41ea7fb3d1d996360022460a51b556bf710caaab529374b2c5757434f",
+    "assembly.py": "2cada8e74f58e17f2a6dd68f46617a7305cb67c9f81666f9dbfd580db9463a25",
+    "working_scad.py": "b8c73600d9a74ade8859744a6a49d9c6b4b2eaf452eb53064b16eb9e18fdc5b6",
     "render_parts.py": "6b0311ac356a2dee7c0dadbfe23b5edf02509e8eb47a0767c7157101dc993b03",
+    "oomp_bom.py": "fcfb5ff190e144cf74292ea800829de5541530c3d93e86a4c68a22b6e5945756",
+    "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
     "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
     "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001"
   },
-  "build_key": "66a6428185807cc61feff2ebde66832ecf3666fe7cb8d969bde36e2d03663ebe",
-  "image_sha256": "cad4a0551732eddc96805049a02b476af8564ec99610b9f134b4d2776010457f"
+  "build_key": "98fe38ee4d1ef0af3f8afde859ef82bb2deba0c32070f424d935fa9565e124bf",
+  "image_sha256": "6b16dd113adc8f7d09b1ae1faae3a409e996a2fa3253f6f2a182d949d08a71d4"
 }
