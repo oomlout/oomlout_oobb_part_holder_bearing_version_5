@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/3sdnqg_4
+  bip: https://oom.lt/bip/genre_rice_nephew_spot_4
+  md5: https://oom.lt/md5/611726_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_4
+bom_key: hub
+origin_mm:
+- 115.00000381469727
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+source_sha256: 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+stl_sha256: 9026237fdec849d12cfcdb6d87c9ed79f0994172c60d851661d7623c773d80b9

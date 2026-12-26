@@ -1,0 +1,11 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+order: 26
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: motor_servo_standard_01_horn_adapter_printed
+  shaft: motor_servo_standard_01
+  horn_adapter: printed
+  inner_joining_rotation: 45

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7k60as_1
+  bip: https://oom.lt/bip/scrub_battle_purse_please_1
+  md5: https://oom.lt/md5/c1c26a_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+source_sha256: 4cd50c2e11f89bfef71e188c3d29ee9c75841c8c3286b3219d0b7d1dee6c153e
+stl_sha256: b02ca8da6cd94171d12aa62e7323156257f432c86c4b4a0897bb45a2dc13844f

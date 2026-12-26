@@ -9,6 +9,8 @@ Parametric bearing holders with bearing-size, holder-style and mounting variants
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.html) · [PDF](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/assembly/parts.csv)
+
 [![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01/)
 
 ## Details

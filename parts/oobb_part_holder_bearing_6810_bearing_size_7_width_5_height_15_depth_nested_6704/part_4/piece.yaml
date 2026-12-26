@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704
+index: 4
+role: upper_carrier
+name: Upper carrier
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/7e09vm_4
+  bip: https://oom.lt/bip/run_yellow_thing_april_4
+  md5: https://oom.lt/md5/bd5fe3_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704_4
+bom_key: carrier
+origin_mm:
+- 114.99999618530273
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+source_sha256: 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+stl_sha256: f0cbafe8a9404fffab31e63f1e819258abb967f55ac63a10172ae844c66d6f81

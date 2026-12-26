@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4lc4ny_1",
+      "bip": "https://oom.lt/bip/interest_pioneer_strategy_lemon_1",
+      "md5": "https://oom.lt/md5/75b4a7_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db",
+    "stl_sha256": "9a2339e2b22c2ab1602b1690f9e63806cfe9305b28b3d09f18d6313b5cb04099"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4lc4ny_2",
+      "bip": "https://oom.lt/bip/interest_pioneer_strategy_lemon_2",
+      "md5": "https://oom.lt/md5/75b4a7_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db",
+    "stl_sha256": "924d8e14e673a5ba25f45e091b00b9f90a0f0f2727e3fbbced6816fa4f3814a9"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4lc4ny_3",
+      "bip": "https://oom.lt/bip/interest_pioneer_strategy_lemon_3",
+      "md5": "https://oom.lt/md5/75b4a7_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db",
+    "stl_sha256": "2641694a0aa8ab1b0241f4bc25f1bccf64a056ee9d29e275c8a55a2a0bb7f93a"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/4lc4ny_4",
+      "bip": "https://oom.lt/bip/interest_pioneer_strategy_lemon_4",
+      "md5": "https://oom.lt/md5/75b4a7_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      54.99999809265137,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "f737166a2d4628cf783283bb5b0f5c376c3f94239caef43d99a732a5186ff7db",
+    "stl_sha256": "de45c8efe481b1ccc538b5a275c42a274559a6feaf8106e35403beeb09261df5"
+  }
+]

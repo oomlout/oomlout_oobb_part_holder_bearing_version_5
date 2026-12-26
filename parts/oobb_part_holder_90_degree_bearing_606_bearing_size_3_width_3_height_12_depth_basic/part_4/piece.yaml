@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/1p5f6r_4
+  bip: https://oom.lt/bip/clog_easily_oil_flock_4
+  md5: https://oom.lt/md5/2b88b2_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+source_sha256: 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+stl_sha256: 9f53f88b1a563a372c80f72ede0efea4031d2f55cc4a24fd415f9ab1621599c1

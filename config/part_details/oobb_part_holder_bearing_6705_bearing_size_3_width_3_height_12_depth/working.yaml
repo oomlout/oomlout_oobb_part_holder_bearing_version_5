@@ -1,0 +1,9 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth
+order: 19
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: ''
+  inner_joining_rotation: 45

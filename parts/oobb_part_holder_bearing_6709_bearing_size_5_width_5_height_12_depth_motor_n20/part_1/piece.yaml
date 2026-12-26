@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20
+index: 1
+role: lower_hub
+name: Lower hub
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/oaqioo_1
+  bip: https://oom.lt/bip/bacon_glare_resemble_diagram_1
+  md5: https://oom.lt/md5/114c5a_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20_1
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_n20/3dpr.stl
+source_sha256: c5d836c1312767c27360d3e070817695a0b24f00ec6a8fde4b62640cfe9ba7a8
+stl_sha256: b23e2131e97f4ddcdf492d0cfc5e594f1ccc9bac2c7966a3887909c6363d02d0

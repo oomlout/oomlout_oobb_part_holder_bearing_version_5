@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/77oqai_1
+  bip: https://oom.lt/bip/rhythm_zebra_lunar_surprise_1
+  md5: https://oom.lt/md5/b8dff2_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+stl_sha256: d50ac00aaeaa08200288bb9813baae27f8b01054929d4d66d7c0e0f036b39bf8

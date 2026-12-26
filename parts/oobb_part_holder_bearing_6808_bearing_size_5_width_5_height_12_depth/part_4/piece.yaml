@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/9zf44o_4
+  bip: https://oom.lt/bip/zoo_acquire_amount_interest_4
+  md5: https://oom.lt/md5/ffe044_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth_4
+bom_key: hub
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+source_sha256: ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+stl_sha256: eda43ec5a7a831b01cbdb4c6fc4e774b0b5fd1c1e09390b70b43e2c203a02d69

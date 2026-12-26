@@ -1,5 +1,7 @@
 """Catalogue-wide checks for published books and editable print projects."""
 from collections import Counter
+import csv
+import fitz
 import hashlib
 import json
 from pathlib import Path
@@ -49,6 +51,38 @@ class RolloutTests(unittest.TestCase):
                 for n in range(1, len(data['steps'])+1):
                     self.assertTrue((book/'cards'/f'step_{n:02d}.png').is_file())
                     self.assertTrue((book/'thumbnails'/f'step_{n:02d}.png').is_file())
+
+    def test_numbered_pieces_match_steps_files_and_links(self):
+        for folder, _ in catalogue.records():
+            with self.subTest(part=folder.name):
+                book = folder / 'assembly'
+                data = json.loads((book / 'assembly_manifest.json').read_bytes())
+                refs = []
+                for key in data['printed_keys']:
+                    item = data['parts'][key]
+                    self.assertEqual(len(item['pieces']), item['quantity'])
+                    consumed = []
+                    for step in data['steps']:
+                        selected = step['pieces'].get(key, [])
+                        self.assertEqual(len(selected), step['loose_parts'].get(key, 0))
+                        consumed.extend(selected)
+                    self.assertEqual(consumed, item['pieces'])
+                    refs.extend(consumed)
+                self.assertEqual(sorted(r['index'] for r in refs), list(range(1, len(refs)+1)))
+                with (book / 'parts.csv').open(encoding='utf-8', newline='') as stream:
+                    ids = {row['identity']: row['identity_source'] for row in csv.DictReader(stream)}
+                with fitz.open(book / 'assembly_instructions.pdf') as pdf:
+                    links = [{link.get('uri') for link in page.get_links()} for page in pdf]
+                for ref in refs:
+                    leaf = ROOT / 'parts' / ref['id']
+                    self.assertEqual(ids[ref['id']], ref['url'])
+                    self.assertIn(ref['url'], links[2])
+                    self.assertIn(ref['url'], set.union(*links[3:]))
+                    self.assertTrue((leaf / 'README.md').is_file())
+                    if leaf != folder:
+                        row = yaml.safe_load((leaf / 'piece.yaml').read_bytes())
+                        self.assertEqual(row['source_sha256'], digest(ROOT / row['source']))
+                        self.assertEqual(row['stl_sha256'], digest(leaf / '3dpr.stl'))
 
     def test_print_projects_cover_all_parts_and_each_plate_was_sliced(self):
         parts = {folder.name for folder,_ in catalogue.records()}

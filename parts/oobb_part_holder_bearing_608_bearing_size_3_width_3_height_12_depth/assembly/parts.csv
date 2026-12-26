@@ -1,6 +1,8 @@
 part,quantity,identity,md5,md5_6_alpha,short_url,identity_source
-Frame half,2,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth,,,,
-Hub piece,2,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth,,,,
+P1 Lower frame,1,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_1,,,https://oom.lt/a/3sqw9l_1,https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_1
+P3 Upper frame,1,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_3,,,https://oom.lt/a/3sqw9l_3,https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_3
+P2 Lower hub,1,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_2,,,https://oom.lt/a/3sqw9l_2,https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_2
+P4 Upper hub,1,oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_4,,,https://oom.lt/a/3sqw9l_4,https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/part_4
 608 bearing,1,hardware_bearing_600_series_608_size_8_mm_id_22_mm_od_7_mm_depth,242829ad58331ef00619ca18af30cab3,1esdl,https://oom.lt/a/1esdl,https://github.com/oomlout/oomp_bearing_version_5/tree/main/parts/hardware_bearing_600_series_608_size_8_mm_id_22_mm_od_7_mm_depth
 M3 × 12 countersunk screw,4,hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length,2c6fb230ab08b4e2319686abe673d7e1,1qf1u,https://oom.lt/a/1qf1u,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
 M3 nut,4,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3

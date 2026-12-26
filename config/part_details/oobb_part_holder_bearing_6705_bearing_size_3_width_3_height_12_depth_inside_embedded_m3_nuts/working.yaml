@@ -1,0 +1,21 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+order: 21
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: inside_embedded_m3_nuts
+  inside: embedded_m3_nuts
+  embedded_nut_positions:
+  - - -7.5
+    - 0
+  - - 7.5
+    - 0
+  - - 0
+    - -7.5
+  - - 0
+    - 7.5
+  embedded_nut_rotation: 30
+  embedded_nut_rotation_radial: true
+  inner_joining_rotation: 45

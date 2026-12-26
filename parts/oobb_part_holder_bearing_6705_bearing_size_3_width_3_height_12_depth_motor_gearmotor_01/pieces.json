@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/50vpkt_1",
+      "bip": "https://oom.lt/bip/liar_clump_confirm_remind_1",
+      "md5": "https://oom.lt/md5/80c588_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl",
+    "source_sha256": "ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e",
+    "stl_sha256": "1e87906726c38741da822188833f3b74d41a9c56187f6659a58b25681176bf00"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/50vpkt_2",
+      "bip": "https://oom.lt/bip/liar_clump_confirm_remind_2",
+      "md5": "https://oom.lt/md5/80c588_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl",
+    "source_sha256": "ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e",
+    "stl_sha256": "095eb2b3c15aa51e018c44e90a292e0af53bb235758f1e6e0640d2e63432ae2e"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/50vpkt_3",
+      "bip": "https://oom.lt/bip/liar_clump_confirm_remind_3",
+      "md5": "https://oom.lt/md5/80c588_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl",
+    "source_sha256": "ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e",
+    "stl_sha256": "8333cb6f29a1b115c761853e8276388128fe8b2732314f6c3e25d1422060b602"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/50vpkt_4",
+      "bip": "https://oom.lt/bip/liar_clump_confirm_remind_4",
+      "md5": "https://oom.lt/md5/80c588_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      54.99999809265137,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl",
+    "source_sha256": "ce2f272dc742907967cfd97cce2762c5921e33a5cfa836d0f0c5cff7cd7b431e",
+    "stl_sha256": "4ccef60022680336c3bd13803274e26c6560c94fbf0e247b098f64d0a6f8cdad"
+  }
+]

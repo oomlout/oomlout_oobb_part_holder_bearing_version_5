@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/7i7xvy_3
+  bip: https://oom.lt/bip/scare_work_twelve_hat_3
+  md5: https://oom.lt/md5/c05fb3_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01_3
+bom_key: frame
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+source_sha256: b7c52cf4d95fae35067e0e1074fe70e1f8e6b579db09adb4a163a317b92394af
+stl_sha256: c9298956faa586339eef544810f3a65f70868e61329595b34dc8ee0f9d477d5b

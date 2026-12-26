@@ -1,0 +1,9 @@
+# oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_n20
+
+[Editable YAML](../../config/part_details/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_n20/working.yaml) · [Materialised record](working.yaml) · [Assembly manifest](assembly/assembly_manifest.json)
+
+Use the 6704 bearing specification and [illustrated build](README.md). Check the [parts list](assembly/parts.csv) and [print layout](plates.yaml) together.
+
+Check the bearing seat, bolt lengths and nut access in the build sequence before printing.
+
+The [rebuild instructions](../../README_AI.md) apply to this design. Physical fit remains unverified.

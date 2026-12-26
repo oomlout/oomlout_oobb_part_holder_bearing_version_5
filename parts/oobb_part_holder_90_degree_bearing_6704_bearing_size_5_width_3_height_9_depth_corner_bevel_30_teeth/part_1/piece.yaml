@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+index: 1
+role: frame_negative
+name: Frame negative
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/bmj4al_1
+  bip: https://oom.lt/bip/analyst_custom_able_slam_1
+  md5: https://oom.lt/md5/0846d0_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_1
+bom_key: frame
+origin_mm:
+- -2.25
+- 2.25
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_frame_negative.stl
+source_sha256: 7df4cd683f5c8ba6ace4798904737f89a76d80a96d7a4c266342c3add1451337
+stl_sha256: 267641b438663519c587626fc4525b98112831c6ab6c28d4b29135054c6a21a2

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+index: 6
+role: upper_hub_2
+name: Upper hub 2
+folder: part_6
+plate: 1
+links:
+  a: https://oom.lt/a/eg8pgd_6
+  bip: https://oom.lt/bip/apart_evidence_drum_indoor_6
+  md5: https://oom.lt/md5/0a49b9_6
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double_6
+bom_key: hub
+origin_mm:
+- 152.5
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+source_sha256: 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+stl_sha256: 979b945d9d6c09065ac23fa6238d2a150dd8dc1020400bf0903ee36ac83cfa14

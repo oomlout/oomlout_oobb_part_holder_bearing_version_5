@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+index: 8
+role: bevel_gear_2
+name: Bevel gear 2
+folder: part_8
+plate: 3
+links:
+  a: https://oom.lt/a/bmj4al_8
+  bip: https://oom.lt/bip/analyst_custom_able_slam_8
+  md5: https://oom.lt/md5/0846d0_8
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_8
+bom_key: gear
+origin_mm:
+- 0.0
+- 0.0
+- -6.0
+source: examples/corner_6704/components/gear.stl
+source_sha256: e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658
+stl_sha256: 1d8fe7dd7717102775d2569cb59aeeed68953c664952b5abbb4619c676de5546

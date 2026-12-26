@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/25vr2u_1",
+      "bip": "https://oom.lt/bip/danger_morning_menu_alcohol_1",
+      "md5": "https://oom.lt/md5/3771fe_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl",
+    "source_sha256": "9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c",
+    "stl_sha256": "64c4c984a9f2114524ea6e9eb12e69476f948be89202752221646de5fcbf43ce"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/25vr2u_2",
+      "bip": "https://oom.lt/bip/danger_morning_menu_alcohol_2",
+      "md5": "https://oom.lt/md5/3771fe_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl",
+    "source_sha256": "9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c",
+    "stl_sha256": "f2f90418894a2fc774f75ef4a3f3c9a3fd32915c56be8a0298fc5af7c5ab4a22"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/25vr2u_3",
+      "bip": "https://oom.lt/bip/danger_morning_menu_alcohol_3",
+      "md5": "https://oom.lt/md5/3771fe_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl",
+    "source_sha256": "9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c",
+    "stl_sha256": "193bc2af2a44c308b86dfed097e41545c06c3258dc600a7c12e08ea87c9f5163"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/25vr2u_4",
+      "bip": "https://oom.lt/bip/danger_morning_menu_alcohol_4",
+      "md5": "https://oom.lt/md5/3771fe_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl",
+    "source_sha256": "9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c",
+    "stl_sha256": "b27a95cd818d4c7e2e68158a2aeb0cf6502b1d8afbacfa7d92c0278e3326fac6"
+  }
+]

@@ -185,6 +185,7 @@ def main(samples=16, bearing_size="6810"):
               "tooth_cycle_degrees": 360 / c["gear_teeth"],
               "fit": "CAD clearance validated; physical fit and load testing pending"}
     sources = [ROOT / n for n in ("working_corner.py", "working_scad.py", "working_populate.py", "action_make_corner.py", "validate_corner.py")]
+    sources.append(ROOT / "config" / "part_details" / print_path.parent.name / "working.yaml")
     sources += [examples / "assembly.scad", examples / "exploded.scad", examples / "layout.json", print_path]
     sources += list((examples / "components").glob("*.stl"))
     report["sha256"] = {str(p.relative_to(ROOT)).replace("\\", "/"): hashlib.sha256(p.read_bytes()).hexdigest()

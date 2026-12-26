@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/4cnipe_4
+  bip: https://oom.lt/bip/hurdle_correct_height_fan_4
+  md5: https://oom.lt/md5/6f8611_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth/3dpr.stl
+source_sha256: 055e1a66f3603c7d0997803fd705d4a9dbac710546714a3a1fb3e045d5d5df45
+stl_sha256: 72212f9e81efe20ed2f54eb2cd946019a7807420b172ad3325e22db88539a89c

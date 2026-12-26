@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4adkto_1
+  bip: https://oom.lt/bip/hospital_delay_hire_crucial_1
+  md5: https://oom.lt/md5/6de73d_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+source_sha256: 02eb0ecaf04a19286523ad890f73e3d8d91a87cca04cb30d7cda57263409cb57
+stl_sha256: 957f77f4a6a7731ff9b5743285f7ddeb73e1cce966bb5bfe21d5b9df3bcf76e8

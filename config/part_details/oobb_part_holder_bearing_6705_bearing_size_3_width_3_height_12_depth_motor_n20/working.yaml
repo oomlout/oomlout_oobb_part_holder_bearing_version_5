@@ -1,0 +1,14 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_n20
+order: 24
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: motor_n20
+  shaft: motor_n20
+  body: cylinder
+  shaft_radius: 0.95
+  shaft_cut_depth: 0
+  design_note: Uses the migrated 6704 circular N20 opening. Physical shaft fit unverified.
+  inner_joining_rotation: 45

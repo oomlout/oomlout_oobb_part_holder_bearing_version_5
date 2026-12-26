@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7by3ir_1",
+      "bip": "https://oom.lt/bip/room_drill_mango_portion_1",
+      "md5": "https://oom.lt/md5/bbe85e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891",
+    "stl_sha256": "8f0c62bb42cb4e30bbbb9672940b32060a0a980ff566d200cd2873cfc236ed1f"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7by3ir_2",
+      "bip": "https://oom.lt/bip/room_drill_mango_portion_2",
+      "md5": "https://oom.lt/md5/bbe85e_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891",
+    "stl_sha256": "8859f2396f8fd16d7561801275b62a984fca8ef8b8d1c77069b8965ad0d3bd99"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7by3ir_3",
+      "bip": "https://oom.lt/bip/room_drill_mango_portion_3",
+      "md5": "https://oom.lt/md5/bbe85e_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891",
+    "stl_sha256": "7de18a6cff00b27c4cad7eafc321d69de2961404a7e6c345150ce9b4c6328224"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/7by3ir_4",
+      "bip": "https://oom.lt/bip/room_drill_mango_portion_4",
+      "md5": "https://oom.lt/md5/bbe85e_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      54.99999809265137,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891",
+    "stl_sha256": "eb0e9d86aa38047eeb64dcc51d49aa12d508e0292ea3265077a5efed30cbfd91"
+  }
+]

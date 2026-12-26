@@ -1,0 +1,27 @@
+id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts
+order: 29
+design:
+  bearing_size: '6709'
+  width: 5
+  height: 5
+  depth: 12
+  extra: inside_embedded_m3_nuts
+  inside: embedded_m3_nuts
+  embedded_nut_radius_name: m3
+  embedded_nut_positions:
+  - - -15
+    - 0
+  - - 15
+    - 0
+  - - 0
+    - -15
+  - - 0
+    - 15
+  embedded_nut_rotation_radial: true
+  embedded_nut_rotation: 30
+  bearing_inner_diameter: 45
+  bearing_outer_diameter: 55
+  bearing_depth: 6
+  bearing_print_radial_clearance: 0.2
+  bearing_dimension_source: https://www.cxnjs.com/content/150.html
+  inner_joining_rotation: 45

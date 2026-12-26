@@ -81,6 +81,10 @@ def page(part, source, destination, cfg):
     title = part.get('name_proper') or part['id'].replace('_', ' ').title()
     lines = [f'# {safe_text(title)}', '', NOTICE, '', '## Summary', '',
              ('Purchased hardware referenced by this project.' if purchased else cfg['summary']), '', ORIGIN, '']
+    book = source / 'assembly'
+    if cfg.get("assembly_pipeline") and (book/"assembly_manifest.json").is_file():
+        hosted = PAGES + 'parts/' + source.name + '/assembly/assembly_instructions.html'
+        lines += [f'[Open guide]({hosted}) · [Offline HTML]({relative(book/"assembly_instructions.html",destination)}) · [PDF]({relative(book/"assembly_instructions.pdf",destination)}) · [Parts CSV]({relative(book/"parts.csv",destination)})','']
     preview = source / '3dpr_presentation.png'
     if preview.exists():
         lines += [f'[![CAD preview]({relative(preview, destination)})]({relative(source, destination)}/)', '']
@@ -114,6 +118,14 @@ def page(part, source, destination, cfg):
             lines_for_assembly.extend(manifest['notes'])
             lines_for_assembly.append(f'[Variant assembly notes]({relative(root/manifest["guide"], destination)})')
             assembly_text = '\n\n'.join(lines_for_assembly)
+            if (source/"pieces.json").is_file():
+                rows=json.loads((source/"pieces.json").read_bytes())
+                links=["### Individual printed pieces","","The P numbers match the parts page and step insets. Follow the supplied printer project for orientation and supports.","",
+                       "Piece | Description | Plate | Download","---|---|---:|---"]
+                for row in rows:
+                    piece=source/row["folder"]
+                    links.append(f'P{row["index"]} | [{row["name"]}]({relative(piece,destination)}/) | {row["plate"]} | [STL]({relative(piece/"3dpr.stl",destination)})')
+                parts_text+="\n\n"+"\n".join(links)
     if not purchased:
         print_summary = render_part_print_summary(source, destination.parent, root)
         if print_summary:
@@ -196,7 +208,7 @@ def navigation(root=ROOT):
         for ref, label, hosted, pdf in versions:
             version_section.append(f'| [![{label}]({ref}/assembly/thumbnail.png)]({ref}/) | {label} | [Files]({ref}/) | [Read online]({hosted}) | [Download]({pdf}) |')
         version_section.append('')
-    lines=['# '+cfg['title'],'',cfg['summary'],'','The mounting patterns use the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout).','',NOTICE,'',ORIGIN,'',*hero,*version_section,'## Details','',
+    lines=['# '+cfg['title'],'',cfg['summary'],'','The mounting patterns use the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout).','',NOTICE,'',ORIGIN,'',*(['[Browse all assembly guides](#versions) · [Print projects](output/main/)',''] if versions else []),*hero,*version_section,'## Details','',
            f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
            'Each part has one canonical folder, its full OOMP ID and complete metadata. Navigation links open folders; use GitHub’s file pane to browse the available files.','',
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
@@ -208,6 +220,27 @@ def navigation(root=ROOT):
             lines.append(f'| [{label}]({ref}/) | [Open illustrated guide]({hosted}) | [Download PDF]({pdf}) |')
         lines.append('')
     pages[dest]=generated(dest,'\n'.join(lines))
+    if versions:
+        pages[root/'README_AI.md']=(
+            "# Bearing holders\n\n"
+            "Edit one [design definition](config/part_details/) and retain its full taxonomy ID. Plate order is explicit. The nested design uses the ordered bearing sizes to recompute its joining positions. "
+            "Run `python action_make_all.py` to populate, materialise and rebuild. "
+            "Run `python action_generate_readmes.py` only when geometry, poses and cached assembly renders still match. "
+            "Check the individual and combined projects with `python working_3mf.py --slice` after printer changes. "
+            "See [build notes](CATALOGUE_BUILD.md) for verification.\n")
+        for source,part in active:
+            detail=part["oobb_details"]
+            key=part["id"]
+            lines=[f"# {key}",f'[Editable YAML](../../config/part_details/{key}/working.yaml) · [Materialised record](working.yaml) · [Assembly manifest](assembly/assembly_manifest.json)',
+                   f'Use the {detail["bearing_size"]} bearing specification and [illustrated build](README.md). Check the [parts list](assembly/parts.csv) and [print layout](plates.yaml) together.']
+            if "corner" in detail:
+                lines.append("Keep the outer and gear-facing discs separate. Two printed bevel gears complete the third plate.")
+            elif detail.get("nested_bearings"):
+                lines.append("Fit the carrier between the outer bearing and the nested bearing. Retain both carrier halves.")
+            else:
+                lines.append("Check the bearing seat, bolt lengths and nut access in the build sequence before printing.")
+            lines.append("The [rebuild instructions](../../README_AI.md) apply to this design. Physical fit remains unverified.")
+            pages[source/"README_AI.md"]="\n\n".join(lines)+"\n"
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
         p.parent.mkdir(parents=True,exist_ok=True)
@@ -262,7 +295,7 @@ def sync_sources(root=ROOT, part_filter=''):
         target=root/'parts'/p.parent.name/'working.yaml';target.parent.mkdir(parents=True,exist_ok=True)
         existing=yaml.safe_load(target.read_text(encoding='utf-8')) if target.exists() else {}
         existing.update(data);existing['id']=p.parent.name
-        existing.setdefault('name_proper',p.parent.name.replace('_',' ').title())
+        if not target.exists():existing.setdefault('name_proper',p.parent.name.replace('_',' ').title())
         target.write_text(yaml.safe_dump(existing,sort_keys=False,allow_unicode=True),encoding='utf-8')
 
 def openscad():
@@ -276,7 +309,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     if populate:
         import working_oomp_populate
         working_oomp_populate.main(filter=part_filter)
-    sync_sources(root,part_filter)
+    import working_oomp
+    working_oomp.main(catalogue_only=True,root=root,filter=part_filter)
     import working_scad
     modes=config(root).get('modes',['3dpr'])
     working_scad.main(filter=part_filter,typ='fast',save_type='none',navigation=False,overwrite=True,modes=modes,oomp_run=False,generate_stl=False)
@@ -341,6 +375,10 @@ def verify(root=ROOT):
             if sha(root/r[pathkey])!=r[hashkey]:raise ValueError('Stale artifact: '+r[pathkey])
         if not valid_png(root/r['image'],(1600,1000)):raise ValueError('Invalid PNG')
     pages=[root/'README.md',*(s/'README.md' for s,_ in parts),*(root/'navigation_oobb').rglob('README.md')]
+    pages.extend((root/"parts").glob("*/part_*/README.md"))
+    pages.extend((root/"parts").glob("*/README_AI.md"))
+    if (root/"README_AI.md").exists():
+        pages.append(root/"README_AI.md")
     links=0
     for p in pages:
         content=p.read_text(encoding='utf-8')
@@ -361,14 +399,14 @@ def verify(root=ROOT):
     print(json.dumps(result),flush=True)
     return result
 
-def cli():
+def cli(populate_default=False):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=['build','docs','render','assembly','verify'],nargs='?',default='build')
     parser.add_argument('--filter',default='')
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--populate',action='store_true',default=populate_default,help='Explicitly rerun the catalogue definition before building')
     a=parser.parse_args()
     if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
     elif a.command=='docs':navigation()

@@ -9,6 +9,8 @@ Parametric bearing holders with bearing-size, holder-style and mounting variants
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 [![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
@@ -429,6 +431,15 @@ These quantities remain part of the assembly, but no exact OOMP item is selected
 OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](assembly.json) · [CSV parts list](assembly_parts.csv)
+
+### Individual printed pieces
+
+The P numbers match the parts page and step insets. Follow the supplied printer project for orientation and supports.
+
+Piece | Description | Plate | Download
+---|---|---:|---
+P1 | [Lower hub](part_1/) | 1 | [STL](part_1/3dpr.stl)
+P2 | [Upper hub](part_2/) | 1 | [STL](part_2/3dpr.stl)
 
 ### Print plates
 

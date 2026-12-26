@@ -1,0 +1,186 @@
+[
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 1,
+    "role": "frame_negative",
+    "name": "Frame negative",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_1",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_1",
+      "md5": "https://oom.lt/md5/42e246_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      -6.75,
+      6.75,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_negative.stl",
+    "source_sha256": "c6ea568df9da3054d3e2cbe3b8af01d11c59a8ac3db95134a19ed74d8cc468ac",
+    "stl_sha256": "590cc77e8564c3f53762a1d2e05a38559a8302cd5c91047d1d477ff7fafca588"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 2,
+    "role": "frame_positive",
+    "name": "Frame positive",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_2",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_2",
+      "md5": "https://oom.lt/md5/42e246_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_2"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      121.75,
+      -6.75,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_positive.stl",
+    "source_sha256": "922d8dd8ff9f715ac35ad06618b90ff0348e77530957ff8627c3c3820c877c8c",
+    "stl_sha256": "6486e86da1c7111e09f0facfec7bdd86f583bb6208250c91e5ed5f2137160e92"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 3,
+    "role": "hub_outer_1",
+    "name": "Hub outer 1",
+    "folder": "part_3",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_3",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_3",
+      "md5": "https://oom.lt/md5/42e246_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_3"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      128.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl",
+    "source_sha256": "46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b",
+    "stl_sha256": "e4840a41120a5fdb3d45cb1f1a6f6d44cff3a11ee1b43c79c47b724cd1751ac5"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 4,
+    "role": "hub_outer_2",
+    "name": "Hub outer 2",
+    "folder": "part_4",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_4",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_4",
+      "md5": "https://oom.lt/md5/42e246_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      128.5,
+      128.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl",
+    "source_sha256": "46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b",
+    "stl_sha256": "392c555069cddf31085a15cc681985fe56017c8563c5969ebbdd07e20417189c"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 5,
+    "role": "hub_gear_1",
+    "name": "Hub gear 1",
+    "folder": "part_5",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_5",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_5",
+      "md5": "https://oom.lt/md5/42e246_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_5"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      66.7,
+      128.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl",
+    "source_sha256": "eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8",
+    "stl_sha256": "e20a25a3ee10ea93480acd7c1f0d75bbf3809456abc4cccc6d9368e357dffd3d"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 6,
+    "role": "hub_gear_2",
+    "name": "Hub gear 2",
+    "folder": "part_6",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_6",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_6",
+      "md5": "https://oom.lt/md5/42e246_6",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_6"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      195.2,
+      128.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_gear.stl",
+    "source_sha256": "eeb229e4f05de70db0167e91c1553dc72cb4a2e8622c12956f357ebf0a1b9fe8",
+    "stl_sha256": "5e0b251a18077c5772584ada620a8cc2119179713cc6986383e32b0ef98066f2"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 7,
+    "role": "bevel_gear_1",
+    "name": "Bevel gear 1",
+    "folder": "part_7",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_7",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_7",
+      "md5": "https://oom.lt/md5/42e246_7",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_7"
+    },
+    "bom_key": "gear",
+    "origin_mm": [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    "source": "examples/corner_6810/components/gear.stl",
+    "source_sha256": "5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75",
+    "stl_sha256": "eb27ef339a71bc5a73efccba2ac6acb3c153b8df621a6f242229de80a7754609"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth",
+    "index": 8,
+    "role": "bevel_gear_2",
+    "name": "Bevel gear 2",
+    "folder": "part_8",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/2ly6ep_8",
+      "bip": "https://oom.lt/bip/drill_banana_pizza_caution_8",
+      "md5": "https://oom.lt/md5/42e246_8",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_8"
+    },
+    "bom_key": "gear",
+    "origin_mm": [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    "source": "examples/corner_6810/components/gear.stl",
+    "source_sha256": "5ecdfd36f68bdab0efe62ba424f85dc5d7f39aa55ed663d7a8b25cfe40f2bf75",
+    "stl_sha256": "eb27ef339a71bc5a73efccba2ac6acb3c153b8df621a6f242229de80a7754609"
+  }
+]

@@ -9,6 +9,8 @@ Parametric bearing holders with bearing-size, holder-style and mounting variants
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly/assembly_instructions.html) · [PDF](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly/parts.csv)
+
 [![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/)
 
 ## Details
@@ -390,6 +392,17 @@ Quantities for one complete printed holder/adapter, plus its listed interface. I
 OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly.json) · [CSV parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/assembly_parts.csv)
+
+### Individual printed pieces
+
+The P numbers match the parts page and step insets. Follow the supplied printer project for orientation and supports.
+
+Piece | Description | Plate | Download
+---|---|---:|---
+P1 | [Lower frame](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_1/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_1/3dpr.stl)
+P2 | [Lower hub](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_2/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_2/3dpr.stl)
+P3 | [Upper frame](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_3/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_3/3dpr.stl)
+P4 | [Upper hub](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_4/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/part_4/3dpr.stl)
 
 ### Print plates
 

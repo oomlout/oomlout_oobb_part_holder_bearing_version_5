@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/92tqth_3
+  bip: https://oom.lt/bip/trim_gaze_giggle_swap_3
+  md5: https://oom.lt/md5/e8ac15_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+source_sha256: b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+stl_sha256: 21a65a6b37c85a0b0335637b52ffdca5c17c531b3536dbd15da05b89ff8f13d9

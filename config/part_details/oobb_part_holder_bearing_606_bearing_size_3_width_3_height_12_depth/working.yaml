@@ -1,0 +1,9 @@
+id: oobb_part_holder_bearing_606_bearing_size_3_width_3_height_12_depth
+order: 1
+design:
+  bearing_size: '606'
+  width: 3
+  height: 3
+  depth: 12
+  extra: ''
+  legacy_id: oobb_bearing_plate_03_03_12_606

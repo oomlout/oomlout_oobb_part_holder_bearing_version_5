@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/5px5sv_4
+  bip: https://oom.lt/bip/myth_simple_coin_demise_4
+  md5: https://oom.lt/md5/929920_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+stl_sha256: 17c4b6e8dd80a172d321695d744c91d377421b7f2946f923e67c2ee707f7fb75

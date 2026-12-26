@@ -1,0 +1,9 @@
+id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704
+order: 45
+design:
+  width: 7
+  height: 5
+  depth: 15
+  bearing_size: '6810'
+  nested_bearings:
+  - '6704'

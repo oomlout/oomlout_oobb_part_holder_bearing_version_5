@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1lu9mq_1
+  bip: https://oom.lt/bip/circle_hint_orphan_crowd_1
+  md5: https://oom.lt/md5/292d7a_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl
+source_sha256: 1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb
+stl_sha256: fdeb99575fabaf660c144a6e9b99af1c4d89c8a7266193424fbed46c7ca1ca7e

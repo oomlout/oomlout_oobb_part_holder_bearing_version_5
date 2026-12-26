@@ -9,6 +9,8 @@ Parametric bearing holders with bearing-size, holder-style and mounting variants
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly/assembly_instructions.html) · [Offline HTML](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly/assembly_instructions.html) · [PDF](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly/parts.csv)
+
 [![CAD preview](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr_presentation.png)](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/)
 
 ## Details
@@ -407,6 +409,15 @@ These quantities remain part of the assembly, but no exact OOMP item is selected
 OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly.json) · [CSV parts list](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/assembly_parts.csv)
+
+### Individual printed pieces
+
+The P numbers match the parts page and step insets. Follow the supplied printer project for orientation and supports.
+
+Piece | Description | Plate | Download
+---|---|---:|---
+P1 | [Lower hub](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/part_1/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/part_1/3dpr.stl)
+P2 | [Upper hub](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/part_2/) | 1 | [STL](../../../../../../../../../../parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/part_2/3dpr.stl)
 
 ### Print plates
 

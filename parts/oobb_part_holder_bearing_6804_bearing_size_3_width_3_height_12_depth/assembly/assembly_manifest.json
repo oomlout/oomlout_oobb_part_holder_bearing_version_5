@@ -45,13 +45,45 @@
       "key": "frame",
       "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
       "name": "Frame half",
-      "quantity": 2
+      "quantity": 2,
+      "pieces": [
+        {
+          "index": 1,
+          "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+          "name": "Lower frame",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+          "code": "https://oom.lt/a/9yi4ey_1"
+        },
+        {
+          "index": 3,
+          "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+          "name": "Upper frame",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+          "code": "https://oom.lt/a/9yi4ey_3"
+        }
+      ]
     },
     "hub": {
       "key": "hub",
       "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
       "name": "Hub piece",
-      "quantity": 2
+      "quantity": 2,
+      "pieces": [
+        {
+          "index": 2,
+          "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+          "name": "Lower hub",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+          "code": "https://oom.lt/a/9yi4ey_2"
+        },
+        {
+          "index": 4,
+          "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+          "name": "Upper hub",
+          "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+          "code": "https://oom.lt/a/9yi4ey_4"
+        }
+      ]
     },
     "bearing": {
       "key": "bearing",
@@ -94,19 +126,22 @@
     "source_file/assembly_oomp.json": "832fcd69e59cf5683572d211e8954435d821c1206d63b45dae2725f78fca79f7",
     "presentation/scripts/render_assembly.py": "4b2a2ae1649e043f63e62698b719b50fd143a718c874b96d67861189c94c296b",
     "presentation/scripts/render_catalogue.py": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
-    "working_books.py": "0c920a22c5f0ec41198219eb32ac025673d5a22a8b224770836be1e30a87ff06",
+    "working_books.py": "34b1b5e2cd861f18bb0f7972298547e90dddfa0d2dbb476c4ee532ef18dd39ba",
     "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
     "source_file/oomlt_links_verified.json": "b5e22dd65a0676a4a6ef61c768c98d093337154aaca05ef10b80374797d50340",
     "source_file/bearing_links_verified.json": "49567375362f7db1eda0b365d1ac1f3a818c83eb5483f91112e52271663e959a",
     "source_file/assembly_oomp_remote_checks.json": "079a9ca2efa6d10ef00b383ac756713a417d29f9b3149fe182052a2b662b907e",
     "components/bearing_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
     "components/bearing_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
-    "components/bearing_book/assembly_booklet.py": "44e05690b99c04a8cca542060d84bfc419088973a23ab3c5ea7d91831808100d",
-    "components/bearing_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/bearing_book/assembly_booklet.py": "86cff9ecdd17ec27eb86f2923a716c6614bb4e994e4906fa3e98a8cc85e38e3f",
+    "components/bearing_book/assembly_book_sheets.py": "e1e9fd7e591ebca5eaaa5fffa5b35c86aa72671370de66e803dcff22c2260bdb",
     "components/bearing_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
-    "components/bearing_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/bearing_book/assembly_viewer.py": "c6de02b0ab69b1e89277fc4be1a64a00856edc50c1a78608eda84f5bd2c81165",
     "components/bearing_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
-    "components/bearing_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+    "components/bearing_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09",
+    "working_pieces.py": "c4517dbf9b205646bb0b135de4baafbc434ab33cd641ed72356f2df50f761aa3",
+    "presentation/scripts/lib/assembly_offline.py": "34c8f79a4f612a3f526c4c4983176810b74e2b788aa5164ddf6bde93092f6b04",
+    "presentation/templates/assembly_page_viewer.html": "025d6f0d9be4100846e8f6c67496d22a947685113333d4dd6d91f9262973744d"
   },
   "printed_keys": [
     "frame",
@@ -121,6 +156,26 @@
       "loose_parts": {
         "frame": 1,
         "hub": 1
+      },
+      "pieces": {
+        "frame": [
+          {
+            "index": 1,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+            "name": "Lower frame",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+            "code": "https://oom.lt/a/9yi4ey_1"
+          }
+        ],
+        "hub": [
+          {
+            "index": 2,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+            "name": "Lower hub",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+            "code": "https://oom.lt/a/9yi4ey_2"
+          }
+        ]
       }
     },
     {
@@ -129,7 +184,8 @@
       "action": "Seat the shown bearing rings in their matching printed pieces.",
       "loose_parts": {
         "bearing": 1
-      }
+      },
+      "pieces": {}
     },
     {
       "key": "step_03",
@@ -138,6 +194,26 @@
       "loose_parts": {
         "frame": 1,
         "hub": 1
+      },
+      "pieces": {
+        "frame": [
+          {
+            "index": 3,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+            "name": "Upper frame",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+            "code": "https://oom.lt/a/9yi4ey_3"
+          }
+        ],
+        "hub": [
+          {
+            "index": 4,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+            "name": "Upper hub",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+            "code": "https://oom.lt/a/9yi4ey_4"
+          }
+        ]
       }
     },
     {
@@ -147,7 +223,8 @@
       "loose_parts": {
         "joining_12_False": 6,
         "joining_nuts": 6
-      }
+      },
+      "pieces": {}
     }
   ],
   "physical_item_count": 17,
@@ -175,7 +252,8 @@
     "summary_view": "book_cover",
     "signature_pages": 4,
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-01"
+    "viewer_start": "page-01",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth"
   },
   "summary_inventory": {
     "printed": [
@@ -183,13 +261,45 @@
         "key": "frame",
         "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
         "name": "Frame half",
-        "quantity": 2
+        "quantity": 2,
+        "pieces": [
+          {
+            "index": 1,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+            "name": "Lower frame",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_1",
+            "code": "https://oom.lt/a/9yi4ey_1"
+          },
+          {
+            "index": 3,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+            "name": "Upper frame",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_3",
+            "code": "https://oom.lt/a/9yi4ey_3"
+          }
+        ]
       },
       {
         "key": "hub",
         "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
         "name": "Hub piece",
-        "quantity": 2
+        "quantity": 2,
+        "pieces": [
+          {
+            "index": 2,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+            "name": "Lower hub",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_2",
+            "code": "https://oom.lt/a/9yi4ey_2"
+          },
+          {
+            "index": 4,
+            "id": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+            "name": "Upper hub",
+            "url": "https://github.com/oomlout/oomlout_oobb_part_holder_bearing_version_5/tree/main/parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/part_4",
+            "code": "https://oom.lt/a/9yi4ey_4"
+          }
+        ]
       }
     ],
     "hardware": [

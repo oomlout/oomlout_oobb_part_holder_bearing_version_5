@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/5px5sv_1
+  bip: https://oom.lt/bip/myth_simple_coin_demise_1
+  md5: https://oom.lt/md5/929920_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_1
+bom_key: frame
+origin_mm:
+- 0.0
+- -3.0049333572387695
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: 84f4f6e6c338e7a5bd567193dda2d10ed7fd5a5689d777387ed31adb736f725a
+stl_sha256: 43e03d0815335decdb9121f0b220dc72bd65c68de851eb19090929697cd6fca8

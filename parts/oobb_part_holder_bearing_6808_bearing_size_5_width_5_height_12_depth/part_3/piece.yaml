@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/9zf44o_3
+  bip: https://oom.lt/bip/zoo_acquire_amount_interest_3
+  md5: https://oom.lt/md5/ffe044_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6808_bearing_size_5_width_5_height_12_depth/3dpr.stl
+source_sha256: ab52fc4e343246b364c2631e333eba88ee2d9bf0839dc9545b0b0ff8384b28f4
+stl_sha256: eab75a29ba402cbafa35b57a6b73692f4a4826f69d7cd30f0f9ad330fb2fd9a4

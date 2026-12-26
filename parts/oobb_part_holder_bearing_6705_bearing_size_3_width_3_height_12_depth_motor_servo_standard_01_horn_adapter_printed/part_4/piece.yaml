@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/7by3ir_4
+  bip: https://oom.lt/bip/room_drill_mango_portion_4
+  md5: https://oom.lt/md5/bbe85e_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_4
+bom_key: hub
+origin_mm:
+- 54.99999809265137
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+source_sha256: a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+stl_sha256: eb0e9d86aa38047eeb64dcc51d49aa12d508e0292ea3265077a5efed30cbfd91

@@ -9,6 +9,8 @@ AI-generated images and instructions. Errors possible.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Browse all assembly guides](#versions) · [Print projects](output/main/)
+
 [![AI-generated example CAD diagram](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly.png)](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/)
 
 [7 × 5 6810 holder — 15 mm depth](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/)

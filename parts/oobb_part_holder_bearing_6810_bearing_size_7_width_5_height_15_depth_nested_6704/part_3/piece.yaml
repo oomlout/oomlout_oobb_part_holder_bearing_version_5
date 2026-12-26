@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704
+index: 3
+role: lower_hub
+name: Lower hub
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/7e09vm_3
+  bip: https://oom.lt/bip/run_yellow_thing_april_3
+  md5: https://oom.lt/md5/bd5fe3_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704_3
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_nested_6704/3dpr.stl
+source_sha256: 571e316a04484f9c0189088b2b961fdfd2e9dca92d6f1d29dfef0f482da58505
+stl_sha256: 8f32e3c101c698706fc62b701d7779cad0cb1c1182b69c740604b4e50cf7f4f7

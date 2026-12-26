@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/j44cdn_4
+  bip: https://oom.lt/bip/assault_table_awkward_beyond_4
+  md5: https://oom.lt/md5/0d9b9c_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts_4
+bom_key: hub
+origin_mm:
+- 115.00000381469727
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m6_nuts/3dpr.stl
+source_sha256: 6568f02d39dbeedf2ca1f37eaafd6c3d04d5e5fb19624be7939301ef299549a6
+stl_sha256: c097ab1662932a8515a8a5c69edaf2293fd7e3464a24712f8986da705fc786bb

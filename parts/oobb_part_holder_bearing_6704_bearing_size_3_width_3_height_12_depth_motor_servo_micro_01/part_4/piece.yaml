@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/48m73g_4
+  bip: https://oom.lt/bip/hole_cream_spoil_gesture_4
+  md5: https://oom.lt/md5/6ca65f_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_servo_micro_01/3dpr.stl
+source_sha256: dda0cb477008c8dc63c8c88fa499385d1466fa48d6ff6b7e25e583f3eee82167
+stl_sha256: efbe6f8d4748891a43ab8c7905a1ac6d615cd5beaa64abc4f768056e543a6e15

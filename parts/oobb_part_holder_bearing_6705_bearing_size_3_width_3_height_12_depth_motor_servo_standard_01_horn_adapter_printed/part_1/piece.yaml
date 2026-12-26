@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7by3ir_1
+  bip: https://oom.lt/bip/room_drill_mango_portion_1
+  md5: https://oom.lt/md5/bbe85e_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+source_sha256: a9d3edf8f749c514dacb0f5af2171a19face78a98b4ff2f315bce54e2d635891
+stl_sha256: 8f0c62bb42cb4e30bbbb9672940b32060a0a980ff566d200cd2873cfc236ed1f

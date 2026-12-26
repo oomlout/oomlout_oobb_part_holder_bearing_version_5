@@ -1,0 +1,13 @@
+id: oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth
+order: 38
+design:
+  bearing_size: '608'
+  width: 3
+  height: 3
+  depth: 12
+  extra: ''
+  bearing_inner_diameter: 8
+  bearing_outer_diameter: 22
+  bearing_depth: 7
+  bearing_print_radial_clearance: 0.2
+  bearing_dimension_source: https://www.emarketplace.in.skf.com/industrial/bearings?search=608-RSH

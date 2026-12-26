@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth
+index: 2
+role: lower_hub
+name: Lower hub
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/3sqw9l_2
+  bip: https://oom.lt/bip/genuine_spend_good_box_2
+  md5: https://oom.lt/md5/615a29_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth_2
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_608_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: 1cfbd23ac0117ac2acd9056a7c1da44bfe2ab0b30c5e0dd414b8cd466feb8d47
+stl_sha256: cb720cf3b6a3f6e57cecfb5d93d205c9d81c5d7c9d6ca2ec6059b6a628550f75

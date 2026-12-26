@@ -25,3 +25,7 @@
 *.pdf binary
 **/assembly_instructions.html binary
 *.stl binary
+
+/presentation/templates/assembly_page_viewer.html -text whitespace=cr-at-eol
+/components/bearing_book/assembly_viewer.html -text whitespace=cr-at-eol
+/source_file/assembly/oomlout-logo.svg -text whitespace=cr-at-eol

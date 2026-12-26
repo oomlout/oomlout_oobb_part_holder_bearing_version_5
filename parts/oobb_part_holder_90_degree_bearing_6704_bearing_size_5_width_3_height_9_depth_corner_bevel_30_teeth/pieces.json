@@ -1,0 +1,186 @@
+[
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 1,
+    "role": "frame_negative",
+    "name": "Frame negative",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_1",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_1",
+      "md5": "https://oom.lt/md5/0846d0_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      -2.25,
+      2.25,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_frame_negative.stl",
+    "source_sha256": "7df4cd683f5c8ba6ace4798904737f89a76d80a96d7a4c266342c3add1451337",
+    "stl_sha256": "267641b438663519c587626fc4525b98112831c6ab6c28d4b29135054c6a21a2"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 2,
+    "role": "frame_positive",
+    "name": "Frame positive",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_2",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_2",
+      "md5": "https://oom.lt/md5/0846d0_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_2"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      87.25,
+      -2.25,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_frame_positive.stl",
+    "source_sha256": "51352ba830dde0da4ad36621ba294ec764e9420718c2ffdb9b8642b6e2298936",
+    "stl_sha256": "894a20a5431130d1cc7cc9b0795c3b0150331c551cf3c32331f758bf795031b7"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 3,
+    "role": "hub_outer_1",
+    "name": "Hub outer 1",
+    "folder": "part_3",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_3",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_3",
+      "md5": "https://oom.lt/md5/0846d0_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_3"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      89.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_outer.stl",
+    "source_sha256": "a19b6a64801f1f7b9984a83c56b7a571e6af0d4056badab02f68e37e4ffd0448",
+    "stl_sha256": "f9e47e7ed639ccfdc7502271bbd850ee2d1a0f16f11455d868814ae07bd8f295"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 4,
+    "role": "hub_outer_2",
+    "name": "Hub outer 2",
+    "folder": "part_4",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_4",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_4",
+      "md5": "https://oom.lt/md5/0846d0_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      89.5,
+      89.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_outer.stl",
+    "source_sha256": "a19b6a64801f1f7b9984a83c56b7a571e6af0d4056badab02f68e37e4ffd0448",
+    "stl_sha256": "cf3145b758202896930116e6631a6f553950a75e4f695ee7651b3879e7d45a89"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 5,
+    "role": "hub_gear_1",
+    "name": "Hub gear 1",
+    "folder": "part_5",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_5",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_5",
+      "md5": "https://oom.lt/md5/0846d0_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_5"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      32.7,
+      89.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_gear.stl",
+    "source_sha256": "a67538c6ee523dcb63174e680e393c61bbebbcfdde6873892be51a3d4fd67ef2",
+    "stl_sha256": "364667b38b88c44f34569ff90c162bf4beca86b181a461ad580aed2bf9c6c3ac"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 6,
+    "role": "hub_gear_2",
+    "name": "Hub gear 2",
+    "folder": "part_6",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_6",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_6",
+      "md5": "https://oom.lt/md5/0846d0_6",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_6"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      122.20000000000002,
+      89.5,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_gear.stl",
+    "source_sha256": "a67538c6ee523dcb63174e680e393c61bbebbcfdde6873892be51a3d4fd67ef2",
+    "stl_sha256": "083e2dd1bfd3990d3828899531bc4739a123c6d932951365fbcf9744dd594697"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 7,
+    "role": "bevel_gear_1",
+    "name": "Bevel gear 1",
+    "folder": "part_7",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_7",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_7",
+      "md5": "https://oom.lt/md5/0846d0_7",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_7"
+    },
+    "bom_key": "gear",
+    "origin_mm": [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    "source": "examples/corner_6704/components/gear.stl",
+    "source_sha256": "e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658",
+    "stl_sha256": "1d8fe7dd7717102775d2569cb59aeeed68953c664952b5abbb4619c676de5546"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth",
+    "index": 8,
+    "role": "bevel_gear_2",
+    "name": "Bevel gear 2",
+    "folder": "part_8",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/bmj4al_8",
+      "bip": "https://oom.lt/bip/analyst_custom_able_slam_8",
+      "md5": "https://oom.lt/md5/0846d0_8",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_8"
+    },
+    "bom_key": "gear",
+    "origin_mm": [
+      0.0,
+      0.0,
+      -6.0
+    ],
+    "source": "examples/corner_6704/components/gear.stl",
+    "source_sha256": "e4ce304696b259cb7e6719f2ac0f5af06a205fefba0a7beebe57e295bfb2a658",
+    "stl_sha256": "1d8fe7dd7717102775d2569cb59aeeed68953c664952b5abbb4619c676de5546"
+  }
+]

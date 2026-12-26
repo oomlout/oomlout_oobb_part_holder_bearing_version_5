@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/57s14s_1",
+      "bip": "https://oom.lt/bip/mad_inspire_column_trophy_1",
+      "md5": "https://oom.lt/md5/85aea8_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94",
+    "stl_sha256": "6226f8dc2e8d5966029683b7d4b7c0d14611a41af21148797b1aadd2f8088126"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/57s14s_2",
+      "bip": "https://oom.lt/bip/mad_inspire_column_trophy_2",
+      "md5": "https://oom.lt/md5/85aea8_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94",
+    "stl_sha256": "6ebea5a9e2fde970511fd8d589f58dba82e5b18ad5b0b5c6099c9f2f6d4c4ab7"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/57s14s_3",
+      "bip": "https://oom.lt/bip/mad_inspire_column_trophy_3",
+      "md5": "https://oom.lt/md5/85aea8_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94",
+    "stl_sha256": "9d6f3c1de8db89ed5bd27c5edcc34f731e1e14cf1f1fa9ae2a571f41a7682e6f"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/57s14s_4",
+      "bip": "https://oom.lt/bip/mad_inspire_column_trophy_4",
+      "md5": "https://oom.lt/md5/85aea8_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl",
+    "source_sha256": "8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94",
+    "stl_sha256": "c77adaf5de4e1a7d4b778b37c0ea3db3b1f442c4944311ab67bf797438579161"
+  }
+]

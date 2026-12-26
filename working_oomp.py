@@ -4,6 +4,9 @@ import copy
 import oomlout_roboclick
 
 def main(**kwargs):
+    if kwargs.get("catalogue_only"):
+        import catalogue
+        return catalogue.sync_sources(kwargs.get("root",catalogue.ROOT),kwargs.get("filter",""))
     load_parts(**kwargs)
 
 def load_parts(**kwargs):
@@ -243,5 +246,5 @@ def create_generic(**kwargs):
 
 if __name__ == "__main__":
     # run the function
-    load_parts()    
+    load_parts()
     

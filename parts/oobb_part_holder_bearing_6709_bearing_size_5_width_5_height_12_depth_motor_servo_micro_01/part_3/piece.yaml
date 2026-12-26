@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/38hm3w_3
+  bip: https://oom.lt/bip/fancy_image_zone_math_3
+  md5: https://oom.lt/md5/52ee2b_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl
+source_sha256: 25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e
+stl_sha256: f03730fb9a22d1724cfe47670ab446e3da4403a3fc84e7a356011034f4e59a1b

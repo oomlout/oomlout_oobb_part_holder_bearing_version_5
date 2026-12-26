@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws
+index: 1
+role: lower_hub
+name: Lower hub
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/24bbap_1
+  bip: https://oom.lt/bip/curve_peasant_orient_museum_1
+  md5: https://oom.lt/md5/365446_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws_1
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_servo_standard_01_horn_adapter_screws/3dpr.stl
+source_sha256: 83773ba2e8c643c453d56277338935c7276472af94a8133a933d59a9d97b3f6e
+stl_sha256: 7ccc5114052dc20470b4cedb84446d9280e124759093d38e923d303428e62fa9

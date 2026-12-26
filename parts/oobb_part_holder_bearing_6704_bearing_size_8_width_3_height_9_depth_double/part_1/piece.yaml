@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/eg8pgd_1
+  bip: https://oom.lt/bip/apart_evidence_drum_indoor_1
+  md5: https://oom.lt/md5/0a49b9_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+source_sha256: 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+stl_sha256: 04d7b9281e86a8c1ee7e58e3a31b8726b5d27d6244178c248e2529f66891dbb2

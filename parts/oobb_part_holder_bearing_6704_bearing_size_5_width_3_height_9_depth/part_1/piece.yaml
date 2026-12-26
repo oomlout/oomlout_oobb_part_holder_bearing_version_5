@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/25vr2u_1
+  bip: https://oom.lt/bip/danger_morning_menu_alcohol_1
+  md5: https://oom.lt/md5/3771fe_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+source_sha256: 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+stl_sha256: 64c4c984a9f2114524ea6e9eb12e69476f948be89202752221646de5fcbf43ce

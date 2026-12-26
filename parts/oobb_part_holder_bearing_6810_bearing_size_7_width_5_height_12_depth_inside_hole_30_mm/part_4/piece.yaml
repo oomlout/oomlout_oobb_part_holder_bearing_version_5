@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/4l2hrj_4
+  bip: https://oom.lt/bip/intact_bus_sniff_kidney_4
+  md5: https://oom.lt/md5/7583df_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm_4
+bom_key: hub
+origin_mm:
+- 115.00000381469727
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+source_sha256: 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+stl_sha256: a98ed17577fffdeb4d3b3c5489f44c2592c2de277f665e181a3818821dfdcac6

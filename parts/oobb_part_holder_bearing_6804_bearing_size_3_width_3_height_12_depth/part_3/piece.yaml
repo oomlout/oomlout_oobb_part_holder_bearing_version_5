@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/9yi4ey_3
+  bip: https://oom.lt/bip/you_size_pepper_soft_3
+  md5: https://oom.lt/md5/ff393e_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_3
+bom_key: frame
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+stl_sha256: ee7831895f59bf1180d6f65705d304d7b3449fa5df54dcc7757ca5dd81ec705b

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/2goi2i_4
+  bip: https://oom.lt/bip/dish_aware_reward_grass_4
+  md5: https://oom.lt/md5/3f220a_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_4
+bom_key: hub
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+source_sha256: 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+stl_sha256: 9805deef661a8c193cf1b5a66bacadf3dd864089da27da2458ef41d68d91ee9a

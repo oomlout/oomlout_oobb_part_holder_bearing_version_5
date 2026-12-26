@@ -1,0 +1,10 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01
+order: 23
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: motor_gearmotor_01
+  shaft: motor_gearmotor_01
+  inner_joining_rotation: 45

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/577woe_4
+  bip: https://oom.lt/bip/luxury_edge_clump_earth_4
+  md5: https://oom.lt/md5/8548c8_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore_4
+bom_key: hub
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore/3dpr.stl
+source_sha256: 2ffbb7a87605b5a4b8166c0e24494ba7557571419e1c222bafe688ee8faf3765
+stl_sha256: 77cc3e19eabd33ff117b5e3d20dcdd94147604835e92a35f2460e465dd606a04

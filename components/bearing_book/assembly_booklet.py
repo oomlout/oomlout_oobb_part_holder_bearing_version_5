@@ -19,7 +19,7 @@ from reportlab.platypus import Paragraph
 
 
 from .assembly_book_pages import page_plan
-from .assembly_book_sheets import draw_parts_page, draw_workshop_page
+from .assembly_book_sheets import draw_parts_page, draw_workshop_page, piece_links
 
 
 def fonts():
@@ -177,7 +177,10 @@ def publish(**kwargs):
             baseline = name_top-used-0.65*mm-style["font_code_pt"]*.75
             if baseline < item_top-19.8*mm:
                 raise ValueError("Part URL outside its row: "+key)
-            part_url(part, box_x+2*mm, baseline)
+            if key in step.get("pieces",{}):
+                piece_links(pdf,step["pieces"][key],box_x+2*mm,baseline,mono_bold)
+            else:
+                part_url(part, box_x+2*mm, baseline)
         picture(step["key"], x+2*mm, y+3*mm, box_x-x-4*mm, card_h-15*mm)
         # No arrows, captions, titles, footer or explanatory text on step panels.
 
@@ -185,6 +188,7 @@ def publish(**kwargs):
         kind = page["kind"]
         pdf.setFillColor(ink)
         if kind == "cover":
+            pdf.linkURL(book.get("holder_url",book["project_url"]), (18*mm,page_h-42*mm,258*mm,page_h-12*mm), thickness=0)
             border(10*mm, 10*mm, page_w-20*mm, page_h-20*mm)
             logo(18*mm, page_h-39*mm, 22*mm, 22*mm)
             text(book["cover_title"], 48*mm, page_h-18*mm, 190*mm, 17*mm, 30, medium)

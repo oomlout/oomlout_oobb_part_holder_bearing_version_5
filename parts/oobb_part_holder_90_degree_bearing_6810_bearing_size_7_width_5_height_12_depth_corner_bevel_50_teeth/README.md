@@ -9,6 +9,8 @@ Parametric bearing holders with bearing-size, holder-style and mounting variants
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can modify it with their own AI tools.
 
+[Open guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv)
+
 [![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
@@ -196,6 +198,21 @@ Quantities for one complete printed holder/adapter, plus its listed interface. I
 OOMP codes, names and dimensions are retained from the linked records.
 
 [Machine-readable parts list](assembly.json) · [CSV parts list](assembly_parts.csv)
+
+### Individual printed pieces
+
+The P numbers match the parts page and step insets. Follow the supplied printer project for orientation and supports.
+
+Piece | Description | Plate | Download
+---|---|---:|---
+P1 | [Frame negative](part_1/) | 1 | [STL](part_1/3dpr.stl)
+P2 | [Frame positive](part_2/) | 1 | [STL](part_2/3dpr.stl)
+P3 | [Hub outer 1](part_3/) | 2 | [STL](part_3/3dpr.stl)
+P4 | [Hub outer 2](part_4/) | 2 | [STL](part_4/3dpr.stl)
+P5 | [Hub gear 1](part_5/) | 2 | [STL](part_5/3dpr.stl)
+P6 | [Hub gear 2](part_6/) | 2 | [STL](part_6/3dpr.stl)
+P7 | [Bevel gear 1](part_7/) | 3 | [STL](part_7/3dpr.stl)
+P8 | [Bevel gear 2](part_8/) | 3 | [STL](part_8/3dpr.stl)
 
 ### Print plates
 

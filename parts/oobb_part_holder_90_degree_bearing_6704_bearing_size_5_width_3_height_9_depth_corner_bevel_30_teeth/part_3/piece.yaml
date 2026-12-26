@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+index: 3
+role: hub_outer_1
+name: Hub outer 1
+folder: part_3
+plate: 2
+links:
+  a: https://oom.lt/a/bmj4al_3
+  bip: https://oom.lt/bip/analyst_custom_able_slam_3
+  md5: https://oom.lt/md5/0846d0_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth_3
+bom_key: hub
+origin_mm:
+- 0.0
+- 89.5
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth/print_hub_outer.stl
+source_sha256: a19b6a64801f1f7b9984a83c56b7a571e6af0d4056badab02f68e37e4ffd0448
+stl_sha256: f9e47e7ed639ccfdc7502271bbd850ee2d1a0f16f11455d868814ae07bd8f295

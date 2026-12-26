@@ -1,0 +1,14 @@
+id: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+order: 42
+design:
+  bearing_size: '6704'
+  width: 8
+  height: 3
+  depth: 9
+  extra: double
+  bearing_positions:
+  - - 3
+    - 2
+  - - 6
+    - 2
+  inner_joining_rotation: 45

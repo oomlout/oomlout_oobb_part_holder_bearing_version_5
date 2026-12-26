@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/4l2hrj_3
+  bip: https://oom.lt/bip/intact_bus_sniff_kidney_3
+  md5: https://oom.lt/md5/7583df_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm_3
+bom_key: frame
+origin_mm:
+- 115.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_hole_30_mm/3dpr.stl
+source_sha256: 39b56a9c4d9923278497dfc713bbb77fd5fd0697b1684d1d28b0e73db2c37f9c
+stl_sha256: 0dd9437aeef747e97d7160c7a79f5c21a3b41bd4f718247a8a978dca5eb7e2d7

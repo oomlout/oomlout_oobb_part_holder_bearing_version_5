@@ -1,0 +1,35 @@
+id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts
+order: 39
+design:
+  bearing_size: '6810'
+  width: 7
+  height: 5
+  depth: 12
+  extra: inside_embedded_m3_nuts
+  inside: embedded_m3_nuts
+  embedded_nut_radius_name: m3
+  embedded_nut_positions:
+  - - -15
+    - 0
+  - - 15
+    - 0
+  - - 0
+    - -15
+  - - 0
+    - 15
+  - - -15
+    - -15
+  - - -15
+    - 15
+  - - 15
+    - -15
+  - - 15
+    - 15
+  embedded_nut_rotation: 30
+  embedded_nut_rotation_radial: true
+  inner_joining_rotation: 45
+  inner_joining_positions:
+  - - -7.5
+    - 7.5
+  - - 7.5
+    - -7.5

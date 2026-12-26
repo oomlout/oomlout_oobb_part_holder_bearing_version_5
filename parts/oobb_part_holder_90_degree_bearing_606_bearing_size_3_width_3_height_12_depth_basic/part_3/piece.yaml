@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/1p5f6r_3
+  bip: https://oom.lt/bip/clog_easily_oil_flock_3
+  md5: https://oom.lt/md5/2b88b2_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_3
+bom_key: frame
+origin_mm:
+- 55.0
+- 3.0049333572387695
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+source_sha256: 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+stl_sha256: fd090a11467e0cb845155cd716b6d6d3a2b1af83de88114b47f5410359d5d281

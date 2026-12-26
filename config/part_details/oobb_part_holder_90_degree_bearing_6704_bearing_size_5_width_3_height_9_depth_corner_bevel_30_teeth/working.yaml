@@ -1,0 +1,40 @@
+id: oobb_part_holder_90_degree_bearing_6704_bearing_size_5_width_3_height_9_depth_corner_bevel_30_teeth
+order: 44
+design:
+  bearing_size: '6704'
+  width: 5
+  height: 3
+  depth: 9
+  extra: corner_bevel_30_teeth
+  holder_type: holder_90_degree
+  corner:
+    bearing_inner_diameter: 20
+    bearing_outer_diameter: 27
+    bearing_depth: 4
+    radial_clearance: 0.15
+    axial_clearance: 0.2
+    split_gap: 0.2
+    joining_screw_length: 25
+    axis_pitch: 7.5
+    hub_nut_depth: 2.4
+    gear_teeth: 30
+    gear_module: 1.5
+    gear_depth: 12
+    gear_face_width: 6
+    gear_backlash: 0.2
+    minimum_gear_gap: 1
+    mounting_row: 30
+    gear_mounts:
+    - - -7.5
+      - 0
+    - - 7.5
+      - 0
+    - - 0
+      - -7.5
+    - - 0
+      - 7.5
+    gear_mount_radius_name: m3
+    gear_pad_radius: 3
+    gear_join_access: true
+    gear_repo: ../oomlout_oobb_gear_version_5
+  inner_joining_rotation: 45

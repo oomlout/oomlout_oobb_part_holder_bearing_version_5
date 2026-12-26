@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/9k9aur_4
+  bip: https://oom.lt/bip/vital_post_notice_burst_4
+  md5: https://oom.lt/md5/f51516_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_gearmotor_01/3dpr.stl
+source_sha256: 58d1e2da4f025afbcffc42cf838a4cd79d9d6abe3f5ad7996a723339b1bdc1f1
+stl_sha256: 2786375355cdfdfc9bc78ef536f3fda109c252a45fd9d8904c4d36f005e373d7

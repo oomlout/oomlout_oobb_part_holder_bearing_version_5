@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/3tgwzm_3
+  bip: https://oom.lt/bip/gift_upper_umbrella_confirm_3
+  md5: https://oom.lt/md5/61dde3_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts_3
+bom_key: frame
+origin_mm:
+- 115.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+stl_sha256: 005e00b4111a062f51e563d31e8ab0cfafd4f0ed3809f84aa870d91111ab6697

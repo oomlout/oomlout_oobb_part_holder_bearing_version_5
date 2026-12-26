@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/92tqth_1
+  bip: https://oom.lt/bip/trim_gaze_giggle_swap_1
+  md5: https://oom.lt/md5/e8ac15_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+source_sha256: b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+stl_sha256: f7810b5859e13550170d71dcddc3812e556ef37f11a4ce8502b7c75a209a6306

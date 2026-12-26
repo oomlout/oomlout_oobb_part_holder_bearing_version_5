@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3sdnqg_1
+  bip: https://oom.lt/bip/genre_rice_nephew_spot_1
+  md5: https://oom.lt/md5/611726_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth/3dpr.stl
+source_sha256: 7065f4f5346dee743e1ad77ea988d4b24afa4448aabf3b4a2f0e04a037c6ff6f
+stl_sha256: 529fe2a361732893148c6aacf30ee5481b12e3e900286406b4936d3085bc2473

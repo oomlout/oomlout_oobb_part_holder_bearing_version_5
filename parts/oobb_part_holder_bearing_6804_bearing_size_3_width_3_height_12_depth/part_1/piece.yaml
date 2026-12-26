@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/9yi4ey_1
+  bip: https://oom.lt/bip/you_size_pepper_soft_1
+  md5: https://oom.lt/md5/ff393e_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8
+stl_sha256: c5e1ace99876e971191851dfbde5c8ca9c9a1718abc9b57bb45db4c248abf610

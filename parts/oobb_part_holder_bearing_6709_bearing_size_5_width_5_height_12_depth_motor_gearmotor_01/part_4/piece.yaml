@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/92tqth_4
+  bip: https://oom.lt/bip/trim_gaze_giggle_swap_4
+  md5: https://oom.lt/md5/e8ac15_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01_4
+bom_key: hub
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_gearmotor_01/3dpr.stl
+source_sha256: b49a7ca9689f317fe6d02b0c2612dcda63b2b288087d6cdab66cad37e54149a5
+stl_sha256: a5765afe6b9bfc48049afaffb3f57c997e36ffef45bb83816f31d9e18b2886e0

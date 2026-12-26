@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/7na8bh_3
+  bip: https://oom.lt/bip/sentence_stairs_select_enroll_3
+  md5: https://oom.lt/md5/c3fa8b_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth_3
+bom_key: frame
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6803_bearing_size_3_width_3_height_12_depth/3dpr.stl
+source_sha256: 818c9125866bc4b95935916744d3c2992e9f80cd1756a43141d096684fea7fac
+stl_sha256: c435ab2d2cb8fd83c63382e4052bd6626e6d70417d86ab1d3d16033924ccf2ce

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/2goi2i_3
+  bip: https://oom.lt/bip/dish_aware_reward_grass_3
+  md5: https://oom.lt/md5/3f220a_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl
+source_sha256: 568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173
+stl_sha256: b686fd69e6d483eaf58b84bd2c0c12f3363c1a07c76be60db99f6fa9882e2681

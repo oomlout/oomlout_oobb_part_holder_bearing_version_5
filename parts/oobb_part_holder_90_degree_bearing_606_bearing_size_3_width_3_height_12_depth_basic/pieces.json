@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1p5f6r_1",
+      "bip": "https://oom.lt/bip/clog_easily_oil_flock_1",
+      "md5": "https://oom.lt/md5/2b88b2_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      -3.0049333572387695,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl",
+    "source_sha256": "94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70",
+    "stl_sha256": "28c5649d16a74577ae25da78678581ce6e7fa7bba181d3eba7882b772eff095e"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1p5f6r_2",
+      "bip": "https://oom.lt/bip/clog_easily_oil_flock_2",
+      "md5": "https://oom.lt/md5/2b88b2_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl",
+    "source_sha256": "94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70",
+    "stl_sha256": "47182d35f2c362294b8c42e995ebde1d69cd06a3615a3282f5a77e0dc3958e09"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1p5f6r_3",
+      "bip": "https://oom.lt/bip/clog_easily_oil_flock_3",
+      "md5": "https://oom.lt/md5/2b88b2_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      55.0,
+      3.0049333572387695,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl",
+    "source_sha256": "94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70",
+    "stl_sha256": "fd090a11467e0cb845155cd716b6d6d3a2b1af83de88114b47f5410359d5d281"
+  },
+  {
+    "parent": "oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1p5f6r_4",
+      "bip": "https://oom.lt/bip/clog_easily_oil_flock_4",
+      "md5": "https://oom.lt/md5/2b88b2_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl",
+    "source_sha256": "94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70",
+    "stl_sha256": "9f53f88b1a563a372c80f72ede0efea4031d2f55cc4a24fd415f9ab1621599c1"
+  }
+]

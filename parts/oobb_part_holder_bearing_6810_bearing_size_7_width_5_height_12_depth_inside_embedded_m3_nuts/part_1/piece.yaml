@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/3tgwzm_1
+  bip: https://oom.lt/bip/gift_upper_umbrella_confirm_1
+  md5: https://oom.lt/md5/61dde3_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts_1
+bom_key: frame
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: 3930a0a4e3d14b43634ace550b80b3510599d769744ca12d1791f641071dc4d9
+stl_sha256: d4151b8126fceb281ae081103b59cf083707c1688556277a7c05f0840b19981c

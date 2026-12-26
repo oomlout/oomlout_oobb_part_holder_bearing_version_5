@@ -1,0 +1,14 @@
+id: oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth
+order: 9
+design:
+  bearing_size: '6810'
+  width: 7
+  height: 5
+  depth: 15
+  extra: ''
+  inner_joining_positions:
+  - - -7.5
+    - 7.5
+  - - 7.5
+    - -7.5
+  inner_joining_rotation: 45

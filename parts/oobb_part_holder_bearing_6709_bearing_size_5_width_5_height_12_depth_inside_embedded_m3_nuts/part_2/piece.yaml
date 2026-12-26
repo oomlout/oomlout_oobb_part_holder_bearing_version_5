@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts
+index: 2
+role: lower_hub
+name: Lower hub
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/57s14s_2
+  bip: https://oom.lt/bip/mad_inspire_column_trophy_2
+  md5: https://oom.lt/md5/85aea8_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts_2
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: 8e4729e1339e856d71384c4a7ab6c395bf20d138760f8713c6f753b9cf7d0c94
+stl_sha256: 6ebea5a9e2fde970511fd8d589f58dba82e5b18ad5b0b5c6099c9f2f6d4c4ab7

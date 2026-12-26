@@ -1,0 +1,12 @@
+id: oobb_part_holder_bearing_6705_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01
+order: 22
+design:
+  bearing_size: '6705'
+  width: 3
+  height: 3
+  depth: 12
+  extra: motor_building_block_large_01
+  shaft: motor_building_block_large_01
+  body: cylinder
+  split: false
+  inner_joining_rotation: 45

@@ -1,0 +1,25 @@
+id: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_inside_mechanical_coupler_flange_name_5_mm_bore
+order: 31
+design:
+  bearing_size: '6709'
+  width: 5
+  height: 5
+  depth: 12
+  extra: inside_mechanical_coupler_flange_name_5_mm_bore
+  shaft: m5
+  inside: flange_coupler
+  coupler_oomp_id: mechanical_coupler_flange_name_5_mm_bore
+  coupler_source: C:/od/OneDrive/docs/oomp_mechanical_coupler/source_file/dimension/flange/dimension.csv
+  coupler_bore: 5
+  coupler_flange_diameter: 22
+  coupler_flange_depth: 2
+  coupler_bolt_circle_diameter: 16
+  coupler_mount_count: 4
+  coupler_mount_radius_name: m3
+  coupler_mount_rotation: 0
+  bearing_inner_diameter: 45
+  bearing_outer_diameter: 55
+  bearing_depth: 6
+  bearing_print_radial_clearance: 0.2
+  bearing_dimension_source: https://www.cxnjs.com/content/150.html
+  inner_joining_rotation: 45

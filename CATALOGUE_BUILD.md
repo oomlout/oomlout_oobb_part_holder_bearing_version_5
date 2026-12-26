@@ -1,9 +1,18 @@
 # Catalogue build and maintenance
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Edit `config/part_details/<OOMP ID>/working.yaml`. Each definition controls one
+design, including the order used in the combined projects. The make-all entry
+runs `working_populate` to refresh `parts_source`, then `working_oomp` writes
+`parts/<OOMP ID>/working.yaml`. Geometry lives in `working_scad.py`. The
+`working_books` stage calls `working_pieces` to export the numbered print pieces
+and uses the same index for the illustrated steps, PDF links and parts CSV.
+The SCAD in a numbered folder imports its adjacent STL for viewing.
+
+Use `python action_generate_readmes.py --markdown-only` on a fresh checkout
+to refresh links and navigation from published books. Omit the flag to rebuild
+the books locally from matching cached views. This fails if a view needs a render.
+Run `python -m playwright install chromium` before `python action_check_viewers.py`.
+Add `--live` to check the hosted copies after Pages deployment.
 
 ## Rebuild
 
@@ -12,15 +21,15 @@ The existing OOBB library must also be importable. OpenSCAD and Blender are requ
 use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain
 their `solidcraft/config.json` helper and Python configuration.
 
-Run `python catalogue.py build` (or the project's make-all entry). All active source
+Run `python action_make_all.py` (equivalent to `python catalogue.py build --populate`). All active source
 records are merged synchronously, CAD is generated using the project's recipes,
 STLs are exported with checked subprocess results, previews are completed, and only
 then are READMEs/navigation generated and validated. A failed export or render
 fails the build. OpenSCAD STLs remain enabled where they are the production source.
-The timing-belt storage adapter uses its native recipe and avoids duplicate STL export.
+
 
 Use `--filter <OOMP-ID-substring>` for a focused build; unchanged parts stay in the
-catalogue. Use `--populate` explicitly to regenerate the source catalogue definitions.
+catalogue. Direct `catalogue.py build` uses existing source records by default.
 Use `--native` to additionally run an available native adapter. Legacy Roboclick/
 CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
 automation by default. Existing labels and specialised examples are preserved.

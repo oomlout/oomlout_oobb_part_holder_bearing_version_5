@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2goi2i_1",
+      "bip": "https://oom.lt/bip/dish_aware_reward_grass_1",
+      "md5": "https://oom.lt/md5/3f220a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173",
+    "stl_sha256": "57564c29b762079c149a2302dd22993b0c50b8e0a261731733db19ffaa4db5bc"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2goi2i_2",
+      "bip": "https://oom.lt/bip/dish_aware_reward_grass_2",
+      "md5": "https://oom.lt/md5/3f220a_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173",
+    "stl_sha256": "30510e2f8d624d67b569eb94cee5031f0efdf48e4eb4cea2b9a3223d3fb46c41"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2goi2i_3",
+      "bip": "https://oom.lt/bip/dish_aware_reward_grass_3",
+      "md5": "https://oom.lt/md5/3f220a_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173",
+    "stl_sha256": "b686fd69e6d483eaf58b84bd2c0c12f3363c1a07c76be60db99f6fa9882e2681"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/2goi2i_4",
+      "bip": "https://oom.lt/bip/dish_aware_reward_grass_4",
+      "md5": "https://oom.lt/md5/3f220a_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_standard_01_horn_adapter_printed/3dpr.stl",
+    "source_sha256": "568b6d989fa1d8f757d717cf008d5fb3efedf6aeff10f67f2839ed849f21e173",
+    "stl_sha256": "9805deef661a8c193cf1b5a66bacadf3dd864089da27da2458ef41d68d91ee9a"
+  }
+]

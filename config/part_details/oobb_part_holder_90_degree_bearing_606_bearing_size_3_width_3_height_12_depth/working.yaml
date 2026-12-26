@@ -1,0 +1,10 @@
+id: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth
+order: 16
+design:
+  bearing_size: '606'
+  width: 3
+  height: 3
+  depth: 12
+  extra: ''
+  holder_type: holder_90_degree
+  legacy_id: oobb_bearing_plate_jack_03_03_12_606

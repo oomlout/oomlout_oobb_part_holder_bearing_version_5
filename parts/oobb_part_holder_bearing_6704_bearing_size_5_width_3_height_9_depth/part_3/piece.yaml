@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/25vr2u_3
+  bip: https://oom.lt/bip/danger_morning_menu_alcohol_3
+  md5: https://oom.lt/md5/3771fe_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_5_width_3_height_9_depth/3dpr.stl
+source_sha256: 9bd3c360d6851de15176eb915de95d36f2f2f6d457fb27ff1548a44afac7a93c
+stl_sha256: 193bc2af2a44c308b86dfed097e41545c06c3258dc600a7c12e08ea87c9f5163

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth
+index: 3
+role: upper_frame
+name: Upper frame
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/23bwnp_3
+  bip: https://oom.lt/bip/cup_amused_what_future_3
+  md5: https://oom.lt/md5/35a107_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_3
+bom_key: frame
+origin_mm:
+- 85.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth/3dpr.stl
+source_sha256: a99618819e405f8709bfc4c1837f3af27ec6cf00b147911e963f1c6b908d1f4d
+stl_sha256: 128d2cf04ffc29ab815cf3aa903cb952ec218f5f94b8f8bd08a08d35b0e0e7d0

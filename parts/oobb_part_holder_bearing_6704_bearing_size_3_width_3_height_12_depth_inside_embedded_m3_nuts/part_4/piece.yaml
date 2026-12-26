@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+index: 4
+role: upper_hub
+name: Upper hub
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/77oqai_4
+  bip: https://oom.lt/bip/rhythm_zebra_lunar_surprise_4
+  md5: https://oom.lt/md5/b8dff2_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_4
+bom_key: hub
+origin_mm:
+- 55.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+stl_sha256: cf31ac67c11791c2520a706769178e5c4e6491a8ad8be7b4f42b369799cedada

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic
+index: 1
+role: lower_frame
+name: Lower frame
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1p5f6r_1
+  bip: https://oom.lt/bip/clog_easily_oil_flock_1
+  md5: https://oom.lt/md5/2b88b2_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic_1
+bom_key: frame
+origin_mm:
+- 0.0
+- -3.0049333572387695
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_606_bearing_size_3_width_3_height_12_depth_basic/3dpr.stl
+source_sha256: 94504d3587976e4ce472422282120b39d0ccd9e86e343f64fdda72740affae70
+stl_sha256: 28c5649d16a74577ae25da78678581ce6e7fa7bba181d3eba7882b772eff095e

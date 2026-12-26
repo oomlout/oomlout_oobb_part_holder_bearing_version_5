@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+index: 3
+role: hub_outer_1
+name: Hub outer 1
+folder: part_3
+plate: 2
+links:
+  a: https://oom.lt/a/2ly6ep_3
+  bip: https://oom.lt/bip/drill_banana_pizza_caution_3
+  md5: https://oom.lt/md5/42e246_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_3
+bom_key: hub
+origin_mm:
+- 0.0
+- 128.5
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_hub_outer.stl
+source_sha256: 46e1b0317e2e82b34124a9852e76b3a659442b7ebae658c47818ff76bce3396b
+stl_sha256: e4840a41120a5fdb3d45cb1f1a6f6d44cff3a11ee1b43c79c47b724cd1751ac5

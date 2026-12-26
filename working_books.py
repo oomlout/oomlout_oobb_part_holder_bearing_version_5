@@ -233,6 +233,11 @@ def prepare_regular(folder, part):
 
 def main(**kwargs):
     selected = kwargs.get("filter", "")
+    import working_pieces
+    kwargs.setdefault("reuse_views",False)
+    kwargs.setdefault("pieces",True)
+    if kwargs["pieces"]:
+        working_pieces.main(filter=selected)
     books = []; jobs = []
     for folder, part in catalogue.records():
         if selected not in folder.name:
@@ -243,11 +248,12 @@ def main(**kwargs):
             output, data, tasks = prepare_corner(folder, part)
         else:
             output, data, tasks = prepare_regular(folder, part)
+        working_pieces.index_book(folder=folder,data=data)
         books.append((output, data)); jobs.extend(tasks)
     if not books:
         raise ValueError("No supported holders match the filter")
     exe = shutil.which("blender")
-    if not exe: raise FileNotFoundError("Blender is required")
+
     previous_file = CACHE / "render_hashes.json"
     previous = json.loads(previous_file.read_bytes()) if previous_file.exists() else {}
     worker = hashlib.sha256((TOOLS / "render.py").read_bytes()).hexdigest()
@@ -256,6 +262,9 @@ def main(**kwargs):
         return hashlib.sha256(contents.encode()).hexdigest()
     hashes = {job["target"]: digest(job) for job in jobs}
     pending = [job for job in jobs if previous.get(job["target"]) != hashes[job["target"]] or not Path(job["target"]).is_file()]
+    if pending and kwargs["reuse_views"]:
+        raise ValueError(f"{len(pending)} changed render inputs. Run working_books.py for {pending[0]['target']}")
+    if pending and not exe: raise FileNotFoundError("Blender is required")
     from concurrent.futures import ThreadPoolExecutor
     def render(batch):
         tasks = pending[batch::2]
@@ -269,10 +278,15 @@ def main(**kwargs):
     for output, data in books:
         assembly_booklet.publish(output=output, data=data)
         assembly_booklet.review_outputs(output=output, data=data)
-        assembly_viewer.publish(output=output, data=data)
         with (output / "parts.csv").open("w", newline="", encoding="utf-8") as stream:
             writer = csv.writer(stream); writer.writerow(["part", "quantity", "identity", "md5", "md5_6_alpha", "short_url", "identity_source"])
-            for item in data["parts"].values(): writer.writerow([item["name"], item["quantity"], item["id"], item.get("md5", ""), item.get("md5_6_alpha", ""), item.get("short_url", ""), item.get("identity_source", "")])
+            for item in data["parts"].values():
+                if "pieces" in item:
+                    for piece in item["pieces"]:
+                        writer.writerow([f'P{piece["index"]} {piece["name"]}',1,piece["id"],"","",piece.get("code",""),piece["url"]])
+                else:
+                    writer.writerow([item["name"],item["quantity"],item["id"],item.get("md5",""),item.get("md5_6_alpha",""),item.get("short_url",""),item.get("identity_source","")])
+        assembly_viewer.publish(output=output,data=data)
         from PIL import Image
         thumbnails = output / "thumbnails"; thumbnails.mkdir(exist_ok=True)
         for number in range(1, len(data["steps"]) + 1):

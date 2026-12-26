@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1lu9mq_1",
+      "bip": "https://oom.lt/bip/circle_hint_orphan_crowd_1",
+      "md5": "https://oom.lt/md5/292d7a_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl",
+    "source_sha256": "1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb",
+    "stl_sha256": "fdeb99575fabaf660c144a6e9b99af1c4d89c8a7266193424fbed46c7ca1ca7e"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1lu9mq_2",
+      "bip": "https://oom.lt/bip/circle_hint_orphan_crowd_2",
+      "md5": "https://oom.lt/md5/292d7a_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl",
+    "source_sha256": "1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb",
+    "stl_sha256": "de1684bc2db0a7b2ce0654048edbba892dce4e60bcb0637dc4b459da80d93a64"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1lu9mq_3",
+      "bip": "https://oom.lt/bip/circle_hint_orphan_crowd_3",
+      "md5": "https://oom.lt/md5/292d7a_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      115.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl",
+    "source_sha256": "1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb",
+    "stl_sha256": "872cd6dfeb08615947fc2aa1e86803b22b3a9f9a3bf239425fc7842b21fce10c"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1lu9mq_4",
+      "bip": "https://oom.lt/bip/circle_hint_orphan_crowd_4",
+      "md5": "https://oom.lt/md5/292d7a_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      115.00000381469727,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl",
+    "source_sha256": "1821bfa41d448f7bc96e7e78c215f4ac589c542dde4b967fc1d1c064d2a79fbb",
+    "stl_sha256": "5e8674e4eef62b72e4993a2688c0bc7f0a15124d70d9a85ef18607b8f0b30a25"
+  }
+]

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+index: 3
+role: lower_hub_2
+name: Lower hub 2
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/eg8pgd_3
+  bip: https://oom.lt/bip/apart_evidence_drum_indoor_3
+  md5: https://oom.lt/md5/0a49b9_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double_3
+bom_key: hub
+origin_mm:
+- 22.499999046325684
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+source_sha256: 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+stl_sha256: 044724f730a7bdb74839b51a14de6c7d1e3bb7a3f51b7d634c8fcecd1bccdadd

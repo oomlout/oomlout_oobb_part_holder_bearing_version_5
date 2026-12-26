@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/38hm3w_1",
+      "bip": "https://oom.lt/bip/fancy_image_zone_math_1",
+      "md5": "https://oom.lt/md5/52ee2b_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl",
+    "source_sha256": "25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e",
+    "stl_sha256": "c260f29e46ff46c483a4232701fb84bc410cccfcdbfcf8a1174890f7dd2974f3"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/38hm3w_2",
+      "bip": "https://oom.lt/bip/fancy_image_zone_math_2",
+      "md5": "https://oom.lt/md5/52ee2b_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl",
+    "source_sha256": "25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e",
+    "stl_sha256": "c7fc6e58637635e67b3e03f35861367da26cf396b606a3f08caab95070a55861"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/38hm3w_3",
+      "bip": "https://oom.lt/bip/fancy_image_zone_math_3",
+      "md5": "https://oom.lt/md5/52ee2b_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl",
+    "source_sha256": "25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e",
+    "stl_sha256": "f03730fb9a22d1724cfe47670ab446e3da4403a3fc84e7a356011034f4e59a1b"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/38hm3w_4",
+      "bip": "https://oom.lt/bip/fancy_image_zone_math_4",
+      "md5": "https://oom.lt/md5/52ee2b_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6709_bearing_size_5_width_5_height_12_depth_motor_servo_micro_01/3dpr.stl",
+    "source_sha256": "25cd79f48eeb1013994e9d390973cf6b0ec502099cf2822da31f3845b2e72f6e",
+    "stl_sha256": "da5f1af15717c1c7b1320c3f8b4166e5cb099afa722b5a76e9ecd7381fb62724"
+  }
+]

@@ -1,0 +1,13 @@
+id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_motor_building_block_large_01
+order: 14
+design:
+  bearing_size: '6704'
+  width: 3
+  height: 3
+  depth: 12
+  extra: motor_building_block_large_01
+  shaft: motor_building_block_large_01
+  body: cylinder
+  split: false
+  legacy_id: oobb_bearing_plate_03_03_12_6704_sh_motor_building_block_large_01
+  inner_joining_rotation: 45

@@ -1,0 +1,19 @@
+parent: oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth
+index: 1
+role: frame_negative
+name: Frame negative
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/2ly6ep_1
+  bip: https://oom.lt/bip/drill_banana_pizza_caution_1
+  md5: https://oom.lt/md5/42e246_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth_1
+bom_key: frame
+origin_mm:
+- -6.75
+- 6.75
+- 0.0
+source: parts/oobb_part_holder_90_degree_bearing_6810_bearing_size_7_width_5_height_12_depth_corner_bevel_50_teeth/print_frame_negative.stl
+source_sha256: c6ea568df9da3054d3e2cbe3b8af01d11c59a8ac3db95134a19ed74d8cc468ac
+stl_sha256: 590cc77e8564c3f53762a1d2e05a38559a8302cd5c91047d1d477ff7fafca588

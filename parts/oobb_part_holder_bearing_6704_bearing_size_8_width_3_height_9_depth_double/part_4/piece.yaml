@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double
+index: 4
+role: upper_frame
+name: Upper frame
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/eg8pgd_4
+  bip: https://oom.lt/bip/apart_evidence_drum_indoor_4
+  md5: https://oom.lt/md5/0a49b9_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double_4
+bom_key: frame
+origin_mm:
+- 130.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_8_width_3_height_9_depth_double/3dpr.stl
+source_sha256: 40bd274608ee60b0dba6a0214fcd6b611337322925d1937b39b810e4ec5425fe
+stl_sha256: 5c6ce9add2ea6120978fde32c07b45db337d58628874709bf43bccece6f066ee

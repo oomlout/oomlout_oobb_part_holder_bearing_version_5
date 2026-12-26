@@ -1,0 +1,19 @@
+parent: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts
+index: 2
+role: lower_hub
+name: Lower hub
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/77oqai_2
+  bip: https://oom.lt/bip/rhythm_zebra_lunar_surprise_2
+  md5: https://oom.lt/md5/b8dff2_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts_2
+bom_key: hub
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_12_depth_inside_embedded_m3_nuts/3dpr.stl
+source_sha256: b9228d0d6067bc37ac7ce108db3cf15a4426183419df31848efb1cfa313d6dd8
+stl_sha256: 6f75d9991dad2b7cef0d8fd08990232b2b7948e10c7ba3a93c20de915f6a9d4c

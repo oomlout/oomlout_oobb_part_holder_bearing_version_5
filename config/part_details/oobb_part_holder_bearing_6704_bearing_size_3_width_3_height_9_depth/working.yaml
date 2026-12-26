@@ -1,0 +1,10 @@
+id: oobb_part_holder_bearing_6704_bearing_size_3_width_3_height_9_depth
+order: 4
+design:
+  bearing_size: '6704'
+  width: 3
+  height: 3
+  depth: 9
+  extra: ''
+  legacy_id: oobb_bearing_plate_03_03_12_6704
+  inner_joining_rotation: 45

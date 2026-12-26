@@ -1,0 +1,94 @@
+[
+  {
+    "parent": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
+    "index": 1,
+    "role": "lower_frame",
+    "name": "Lower frame",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9yi4ey_1",
+      "bip": "https://oom.lt/bip/you_size_pepper_soft_1",
+      "md5": "https://oom.lt/md5/ff393e_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_1"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl",
+    "source_sha256": "ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8",
+    "stl_sha256": "c5e1ace99876e971191851dfbde5c8ca9c9a1718abc9b57bb45db4c248abf610"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
+    "index": 2,
+    "role": "lower_hub",
+    "name": "Lower hub",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9yi4ey_2",
+      "bip": "https://oom.lt/bip/you_size_pepper_soft_2",
+      "md5": "https://oom.lt/md5/ff393e_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_2"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl",
+    "source_sha256": "ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8",
+    "stl_sha256": "02f9566fdbb6aaf6adbb6632df7b1d9114f163cf87597874218e89892b97f725"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
+    "index": 3,
+    "role": "upper_frame",
+    "name": "Upper frame",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9yi4ey_3",
+      "bip": "https://oom.lt/bip/you_size_pepper_soft_3",
+      "md5": "https://oom.lt/md5/ff393e_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_3"
+    },
+    "bom_key": "frame",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl",
+    "source_sha256": "ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8",
+    "stl_sha256": "ee7831895f59bf1180d6f65705d304d7b3449fa5df54dcc7757ca5dd81ec705b"
+  },
+  {
+    "parent": "oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth",
+    "index": 4,
+    "role": "upper_hub",
+    "name": "Upper hub",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9yi4ey_4",
+      "bip": "https://oom.lt/bip/you_size_pepper_soft_4",
+      "md5": "https://oom.lt/md5/ff393e_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth_4"
+    },
+    "bom_key": "hub",
+    "origin_mm": [
+      55.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_holder_bearing_6804_bearing_size_3_width_3_height_12_depth/3dpr.stl",
+    "source_sha256": "ca7f2c563c6fffa5009e5ec5c476b3c9eb45cf7a26331ed96c94c584356a1ec8",
+    "stl_sha256": "db368dddc793f87f195e5828dc873d15a1406f1d1cd585d445dbbb564fdcb434"
+  }
+]
