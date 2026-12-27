@@ -4,7 +4,7 @@
 <!-- workshop:start -->
 Support a rotating shaft with a printed frame and hub. Choose the bearing number first, then select the mounting face.
 
-[Example design](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/) · [Print project](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/working.3mf) · [Print layout](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl) · [Offline guide](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/) · [Print project](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/working.3mf) · [Print layout](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_bearing_version_5/parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a shaft on a bearing carrier](showcase/in-use.jpg)](showcase/workshop.blend)
 
