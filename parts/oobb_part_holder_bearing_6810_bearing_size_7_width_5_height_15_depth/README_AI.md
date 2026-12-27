@@ -39,7 +39,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare bore, outer diameter and thickness with the bearing you have. Check the hub spins without the printed faces rubbing.
+**Check the result** — Compare bore, outer diameter and thickness with the bearing you have. Check the hub spins without the printed faces rubbing. The 6810 is 50 × 65 × 7 mm. The illustrated 15 mm carrier uses alternating M3 countersunk fixings recessed on both faces.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 4 indexed pieces](part_1/)
 <!-- workshop:end -->

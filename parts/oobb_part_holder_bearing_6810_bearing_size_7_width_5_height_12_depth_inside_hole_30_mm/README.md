@@ -2,6 +2,8 @@
 # Oobb Part Holder Bearing 6810 Bearing Size 7 Width 5 Height 12 Depth Inside Hole 30 Mm
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
