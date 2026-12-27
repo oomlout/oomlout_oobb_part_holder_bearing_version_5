@@ -1,0 +1,57 @@
+{
+  "home": "README.md",
+  "id": "oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth",
+  "example": "a shaft on a bearing carrier",
+  "purpose": "Support a rotating shaft with a printed frame and hub. Choose the bearing number first, then select the mounting face.",
+  "caption": "A 6810 bearing sits between the frame and the rotating black hub. The upright shaft and flange show how the output can be carried.",
+  "check": "The 6810 is 50 × 65 × 7 mm. The illustrated 15 mm carrier uses alternating M3 countersunk fixings recessed on both faces.",
+  "verify": "Compare bore, outer diameter and thickness with the bearing you have. Check the hub spins without the printed faces rubbing.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_part_holder_bearing_6810_bearing_size_7_width_5_height_15_depth/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

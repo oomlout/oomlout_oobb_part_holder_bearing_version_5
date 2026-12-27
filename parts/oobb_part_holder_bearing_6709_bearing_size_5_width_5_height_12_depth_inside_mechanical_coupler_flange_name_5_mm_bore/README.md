@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Holder Bearing 6709 Bearing Size 5 Width 5 Height 12 Depth Inside Mechanical Coupler Flange Name 5 Mm Bore
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary

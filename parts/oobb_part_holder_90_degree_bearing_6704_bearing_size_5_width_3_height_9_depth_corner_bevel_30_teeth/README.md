@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Oobb Part Holder 90 Degree Bearing 6704 Bearing Size 5 Width 3 Height 9 Depth Corner Bevel 30 Teeth
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 ## Summary
